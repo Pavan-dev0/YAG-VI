@@ -1,0 +1,157 @@
+schema_version: 1
+datasets:
+  - id: ppg_dalia
+    display_name: PPG-DaLiA
+    version: "not found in dataset folder: verify manually"
+    local_path: ppg-dalia
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: pretraining and physiological supervision
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: wesad
+    display_name: WESAD
+    version: "not found in dataset folder: verify manually"
+    local_path: WSEAD
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: pretraining and physiological supervision
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: mhealth
+    display_name: MHEALTH
+    version: "not found in dataset folder: verify manually"
+    local_path: mhealth
+    source: "Dataset README identifies the authors and the University of Granada, Department of Computer Architecture and Computer Technology; one author name is not cleanly encoded in the local README output."
+    citation: "Banos, O., Garcia, R., Holgado-Terriza, J.A., Damas, M., Pomares, H., Rojas, I., Saez, A., Villalonga, C.: mHealthDroid: a novel framework for agile development of mobile health applications. Proceedings of the 6th International Work-conference on Ambient Assisted Living an Active Ageing (IWAAL 2014), Belfast, United Kingdom, December 2-5 (2014)."
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: pretraining and physiological supervision
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: bidmc
+    display_name: BIDMC PPG and Respiration
+    version: "1.0.0"
+    local_path: BDIMC
+    source: "Dataset README: extracted from the MIMIC II matched waveform Database; the README identifies Beth Israel Deaconess Medical Centre as the hospital source."
+    citation: "Pimentel, M.A.F. et al. Towards a Robust Estimation of Respiratory Rate from Pulse Oximeters, IEEE Transactions on Biomedical Engineering, 64(8), pp.1914-1923, 2016. DOI: 10.1109/TBME.2016.2613124"
+    licence_or_data_use: "Dataset README states that modified files are distributed under the PhysioNet terms for distribution of modified data files (https://www.physionet.org/copying.shtml#data); the archive contains a LICENSE file."
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: physiological supervision
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: d1namo
+    display_name: D1NAMO
+    version: "not found in dataset folder: verify manually"
+    local_path: d1namo
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: glucose-linked
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: cgmacros
+    display_name: CGMacros
+    version: "not found in dataset folder: verify manually"
+    local_path: cgmacros
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: glucose-linked
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: physiocgm
+    display_name: PhysioCGM
+    version: "not found in dataset folder: verify manually"
+    local_path: physiocgm_remaining
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: glucose-linked
+    notes: RAW archives only; processed archives intentionally not downloaded. Registry role is provisional and requires A2 confirmation.
+
+  - id: hupa_ucm
+    display_name: HUPA-UCM
+    version: "1"
+    local_path: hupa_ucm
+    source: "Dataset-local README_DOWNLOAD.txt identifies the official Mendeley dataset page: https://data.mendeley.com/datasets/3hbcscwz44/1"
+    citation: "Official DOI recorded in dataset-local README_DOWNLOAD.txt: 10.17632/3hbcscwz44.1"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: glucose-linked
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: big_ideas_v1_1_3
+    display_name: BIG IDEAs Lab Glycemic Variability and Wearable Device Data v1.1.3
+    version: "1.1.3"
+    local_path: big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "Bundled LICENSE.txt identifies the ODC Attribution License (ODC-By). The license states that database use is subject to its attribution requirements; see the bundled LICENSE.txt for its complete terms."
+    access_status: available
+    integrity_status: verified_by_raw_manifest
+    population: to be filled by A2
+    provisional_role: glucose-linked
+    notes: Registry role is provisional and requires A2 confirmation.
+
+  - id: vitaldb
+    display_name: VitalDB
+    version: "not found in dataset folder: verify manually"
+    local_path: VitalDB
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: metadata_only
+    integrity_status: verified_by_raw_manifest_metadata_files_only
+    population: to be filled by A2
+    provisional_role: registry only
+    notes: Metadata CSVs only. Waveform data must not be processed.
+
+  - id: ohiot1dm
+    display_name: OhioT1DM
+    version: "not found in dataset folder: verify manually"
+    local_path: ohiot1dm
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: excluded_controlled_access_unavailable
+    integrity_status: not_assessed_excluded_by_access_policy
+    population: to be filled by A2
+    provisional_role: excluded
+    notes: Controlled-access and unavailable. Do not process or use unofficial copies.
+
+  - id: diatrend
+    display_name: DiaTrend
+    version: "not found in dataset folder: verify manually"
+    local_path: diatrend
+    source: "not found in dataset folder: verify manually"
+    citation: "not found in dataset folder: verify manually"
+    licence_or_data_use: "not found in dataset folder: verify manually"
+    access_status: excluded_controlled_access_unavailable
+    integrity_status: not_assessed_excluded_by_access_policy
+    population: to be filled by A2
+    provisional_role: excluded
+    notes: Controlled-access and unavailable. Do not process or use unofficial copies.
