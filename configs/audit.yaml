@@ -1,0 +1,9 @@
+seed: 0
+gap_interval_ratio: 1.5
+flatline_candidate_min_repeated_samples: 100
+archive_member_limit_for_structure: 20000
+a2a:
+  workers: 1
+  chunk_size_bytes: 1048576
+  max_projected_seconds: 1200
+  sample_seed: 0
