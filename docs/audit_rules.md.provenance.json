@@ -1,11 +1,13 @@
 {
-  "config_hash": "a181d9674804cdc8c1a92c604e9a1ec5a1967733868baca33aecbd2cfde651c1",
-  "git_commit": "d47c7ece7394cfdc050c4f8c89dfc3747f57a580",
+  "config_hash": "21ac920a0468f24858e04daca2e541a57128e52271fea9e643d62fcae0a3832b",
+  "git_commit": "f1cda76fde353ff93783d40f1af27761389095be",
   "input_hashes": {
-    "configs/audit.yaml": "ab90142c4de2a2fe7ab6c895c3a78d1afe6d0f7001858f07d3af3754e0e90acb"
+    "audit_config": "cfb808d8050253dde338dbf1f427577ccdb8439b7bb1cb1f03c82ff58dff69f7",
+    "dataset_registry": "58017180d89df1e43f77e2e972a7bcb3ed0f0fb2e6f5701f4dcc324921ffa86b",
+    "raw_manifest": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010"
   },
   "seed": 0,
-  "timestamp": "2026-10-03T12:23:03.471670+00:00",
+  "timestamp": "2026-10-03T18:38:12.274480+00:00",
   "tool_versions": {
     "PyYAML": "6.0.3",
     "python": "3.14.6"

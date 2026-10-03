@@ -8,6 +8,9 @@ datasets:
     citation: "not found in dataset folder: verify manually"
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: pretraining and physiological supervision
@@ -21,6 +24,9 @@ datasets:
     citation: "not found in dataset folder: verify manually"
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: pretraining and physiological supervision
@@ -34,6 +40,9 @@ datasets:
     citation: "Banos, O., Garcia, R., Holgado-Terriza, J.A., Damas, M., Pomares, H., Rojas, I., Saez, A., Villalonga, C.: mHealthDroid: a novel framework for agile development of mobile health applications. Proceedings of the 6th International Work-conference on Ambient Assisted Living an Active Ageing (IWAAL 2014), Belfast, United Kingdom, December 2-5 (2014)."
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: pretraining and physiological supervision
@@ -47,6 +56,9 @@ datasets:
     citation: "Pimentel, M.A.F. et al. Towards a Robust Estimation of Respiratory Rate from Pulse Oximeters, IEEE Transactions on Biomedical Engineering, 64(8), pp.1914-1923, 2016. DOI: 10.1109/TBME.2016.2613124"
     licence_or_data_use: "Dataset README states that modified files are distributed under the PhysioNet terms for distribution of modified data files (https://www.physionet.org/copying.shtml#data); the archive contains a LICENSE file."
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: physiological supervision
@@ -60,6 +72,9 @@ datasets:
     citation: "not found in dataset folder: verify manually"
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: glucose-linked
@@ -73,6 +88,9 @@ datasets:
     citation: "not found in dataset folder: verify manually"
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: glucose-linked
@@ -86,6 +104,9 @@ datasets:
     citation: "not found in dataset folder: verify manually"
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: glucose-linked
@@ -99,6 +120,11 @@ datasets:
     citation: "Official DOI recorded in dataset-local README_DOWNLOAD.txt: 10.17632/3hbcscwz44.1"
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: available
+    payload_status: payload_missing
+    official_source_excerpt: >-
+      The automated public API did not return direct file URLs. Use the official Mendeley "Download All" control, then place the downloaded archive/files in this directory. Do not use unofficial mirrors.
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: glucose-linked
@@ -112,6 +138,9 @@ datasets:
     citation: "not found in dataset folder: verify manually"
     licence_or_data_use: "Bundled LICENSE.txt identifies the ODC Attribution License (ODC-By). The license states that database use is subject to its attribution requirements; see the bundled LICENSE.txt for its complete terms."
     access_status: available
+    payload_status: available
+    minimum_payload_file_count: 1
+    minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
     population: to be filled by A2
     provisional_role: glucose-linked

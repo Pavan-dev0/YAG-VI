@@ -27,7 +27,7 @@ from yagvi.provenance import stamp_artifact
 from yagvi.raw_guard import assert_not_under_raw
 from yagvi.registry import load_registry
 
-CODE_VERSION = "a2a-framework-6"
+CODE_VERSION = "a2a-framework-9"
 CHUNK_SIZE = 1024 * 1024
 MAX_RUNTIME_SECONDS = 20 * 60
 DATASETS = ("bidmc", "mhealth")
@@ -106,10 +106,11 @@ def _sample_arrays(lines: list[bytes], delimiter: str, has_header: bool) -> tupl
     if delimiter == "whitespace":
         array = np.genfromtxt(io.StringIO(text), dtype=str, autostrip=True, invalid_raise=False)
     else:
-        # genfromtxt does not honor CSV quote semantics; an embedded comma in a
-        # meal description can otherwise fabricate columns and corrupt samples.
-        array = np.loadtxt(io.StringIO(text), delimiter=delimiter, dtype=str,
-                           quotechar='"', comments=None, ndmin=2)
+        # Use Python's CSV state machine so quoted delimiters are not treated as
+        # column separators. Small quoted members are supplied in full above.
+        rows = list(csv.reader(io.StringIO(text, newline=""), delimiter=delimiter))
+        width = max((len(row) for row in rows), default=0)
+        array = np.asarray([row + [""] * (width-len(row)) for row in rows], dtype=object)
     if np.size(array) == 0:
         return [], np.empty((0, 0), dtype=object)
     array = np.atleast_2d(array)
@@ -131,10 +132,13 @@ def _chunked_member_scan(
     has_header: bool,
     progress: Callable[[int], None] | None = None,
     runtime_capture: list[dict[str, float | int]] | None = None,
+    small_quoted_csv_max_bytes: int = 16 * 1024 * 1024,
 ) -> dict[str, Any]:
     """Decompress member once; count LF bytes exactly and parse selected chunks only."""
     selected = _selected_chunks(dataset_id, member.filename, seed, member.file_size)
     parsed_lines: list[bytes] = []
+    whole_small_quoted = bytearray() if member.file_size <= small_quoted_csv_max_bytes else None
+    quote_seen = False
     segment_starts: list[int] = []
     line_count = byte_count = chunk_index = 0
     last_byte = b""
@@ -150,6 +154,9 @@ def _chunked_member_scan(
             if first_read_seconds is None:
                 first_read_seconds = max(time.monotonic() - first_read_started, 1e-9)
             byte_count += len(block)
+            quote_seen = quote_seen or b'"' in block
+            if whole_small_quoted is not None:
+                whole_small_quoted.extend(block)
             line_count += block.count(b"\n")
             last_byte = block[-1:]
             final_chunk = byte_count >= member.file_size
@@ -167,8 +174,20 @@ def _chunked_member_scan(
             chunk_index += 1
             if progress:
                 progress(len(block))
-    rows_exact = line_count + int(byte_count > 0 and last_byte != b"\n") - int(has_header and byte_count > 0)
-    if header_line is not None:
+    rows_physical = line_count + int(byte_count > 0 and last_byte != b"\n") - int(has_header and byte_count > 0)
+    logical_count = None
+    logical_rows = None
+    if has_header and quote_seen and whole_small_quoted is not None:
+        logical_rows = list(csv.reader(io.StringIO(whole_small_quoted.decode("utf-8", "replace"), newline="")))
+        logical_count = max(0, len(logical_rows) - 1)
+    rows_count = logical_count if logical_count is not None else rows_physical
+    if logical_rows is not None:
+        reconstructed = io.StringIO(newline="")
+        writer = csv.writer(reconstructed, lineterminator="\n")
+        writer.writerows(logical_rows)
+        parsed_lines = reconstructed.getvalue().encode("utf-8").splitlines()
+        segment_starts = [0]
+    elif header_line is not None:
         parsed_lines.insert(0, header_line)
     headers, values = _sample_arrays(parsed_lines, delimiter, has_header)
     ranges: dict[str, Any] = {}
@@ -195,7 +214,10 @@ def _chunked_member_scan(
     return {
         "file": member.filename,
         "uncompressed_bytes": tagged(byte_count, "exact"),
-        "row_count": tagged(rows_exact, "exact"),
+        "row_count": tagged(rows_count, "exact" if logical_count is not None or not quote_seen else "exact for physical lines; logical record count sampled"),
+        "physical_line_count": tagged(rows_physical, "exact"),
+        "contains_quote_characters": tagged(quote_seen, "exact"),
+        "logical_record_count_method": "full quote-aware parse" if logical_count is not None else ("physical line count; logical record count sampled" if quote_seen else "physical line count; no quotes detected"),
         "sampled_chunks": tagged(sorted(selected), "exact"),
         "sample_fraction_chunks": tagged(len(selected) / max(1, chunk_index), "exact"),
         "sampled_headers": headers,
@@ -242,7 +264,8 @@ def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
         return {"columns": [headers[date_idx], headers[time_idx]], "combined": True,
                 "parse_format": fmt, "timezone": "unspecified",
                 "monotonic": tagged(monotonic, "sampled(timestamp rows)"),
-                "modal_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                "estimated_sample_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
                 "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
                 "duration_seconds": tagged(float((parsed[-1] - parsed[0]).astype("timedelta64[ns]").astype("int64") / 1e9) if len(parsed) > 1 else None, "sampled(timestamp rows)")}
     index = next((i for i, name in enumerate(normalized) if "time" in name or "timestamp" in name), None)
@@ -281,7 +304,8 @@ def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
                 duration = float((parsed[-1] - parsed[0]).astype("timedelta64[ns]").astype("int64") / 1e9) if len(parsed) > 1 else None
                 return {"column": headers[index], "convention": "absolute calendar timestamp",
                         "parse_format": parse_format, "timezone": "unspecified",
-                        "modal_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                        "estimated_sample_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                        "rate_estimator": "linear fit of timestamp against sample index",
                         "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
                         "duration_seconds": tagged(duration, "sampled(timestamp rows)"),
                         "gap_count": tagged(int(np.sum(deltas > 1.5 * interval)) if interval else 0,
@@ -295,9 +319,13 @@ def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
                 deltas[np.asarray([start - 1 for start in segment_starts if start > 0], dtype=int)] = np.nan
             deltas = deltas[np.isfinite(deltas)]
             positive = deltas[deltas > 0]
-            interval = float(np.median(positive)) if positive.size else None
+            starts = sorted(set([0, *segment_starts, len(numeric)]))
+            slopes = [float(np.polyfit(np.arange(right-left, dtype=np.float64), numeric[left:right], 1)[0])
+                      for left, right in zip(starts, starts[1:]) if right-left >= 3]
+            interval = float(np.median(slopes)) if slopes else (float(np.median(positive)) if positive.size else None)
             return {"column": headers[index], "parse_format": "float seconds", "timezone": "unspecified",
-                    "modal_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                    "estimated_sample_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                    "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
                     "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
                     "duration_seconds": tagged(float(numeric[-1] - numeric[0]) if numeric.size > 1 else None, "sampled(timestamp rows)"),
                     "gap_count": tagged(int(np.sum(deltas > 1.5 * interval)) if interval else 0,
@@ -350,7 +378,8 @@ def _raw_entries(manifest: Mapping[str, Any], local_path: str) -> list[dict[str,
     return [dict(item) for item in manifest["files"] if item["path"].startswith(prefix)]
 
 
-def _archive_reports(dataset_id: str, zip_path: Path, seed: int, progress: Progress) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+def _archive_reports(dataset_id: str, zip_path: Path, seed: int, progress: Progress,
+                     small_quoted_csv_max_bytes: int = 16 * 1024 * 1024) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
     structure = []
     measured = []
     structural_started = time.monotonic()
@@ -373,9 +402,15 @@ def _archive_reports(dataset_id: str, zip_path: Path, seed: int, progress: Progr
                     continue
                 fields = lines[0].split()
                 fs = None
+                sig_len = None
                 if len(fields) > 2:
                     try:
                         fs = float(fields[2].split("/")[0])
+                    except ValueError:
+                        pass
+                if len(fields) > 3:
+                    try:
+                        sig_len = int(fields[3])
                     except ValueError:
                         pass
                 signals = []
@@ -390,6 +425,7 @@ def _archive_reports(dataset_id: str, zip_path: Path, seed: int, progress: Progr
                 comment_text = " ".join(line for line in lines if line.lstrip().startswith("#"))
                 demographic_fields = sorted(set(re.findall(r"<([^>]+)>", comment_text)))
                 wfdb.append({"path": header.filename, "sample_rate_hz": tagged(fs, "header-derived"),
+                             "signal_length_samples": tagged(sig_len, "header-derived"),
                              "signal_count": tagged(len(signals), "header-derived"), "signals": signals,
                              "demographic_fields_in_header": demographic_fields})
             structure[-1]["wfdb_headers"] = wfdb
@@ -415,7 +451,8 @@ def _archive_reports(dataset_id: str, zip_path: Path, seed: int, progress: Progr
             runtime_capture: list[dict[str, float | int]] = []
             result = _chunked_member_scan(archive, member, dataset_id=dataset_id, seed=seed,
                                           delimiter=delimiter, has_header=header,
-                                          progress=progress.add_bytes, runtime_capture=runtime_capture)
+                                          progress=progress.add_bytes, runtime_capture=runtime_capture,
+                                          small_quoted_csv_max_bytes=small_quoted_csv_max_bytes)
             duration = time.monotonic() - start
             sample = runtime_capture[0]
             if progress is not None and hasattr(progress, "timing_rows"):
@@ -448,7 +485,8 @@ def project_runtime(sample_bytes: int, sample_seconds: float, total_bytes: int) 
 
 def _audit_dataset(dataset_id: str, root: Path, raw_root: Path, manifest: Mapping[str, Any], seed: int,
                    heartbeat: Path, timings: dict[str, Any] | None = None,
-                   local_path: str | None = None) -> dict[str, Any]:
+                   local_path: str | None = None,
+                   small_quoted_csv_max_bytes: int = 16 * 1024 * 1024) -> dict[str, Any]:
     if dataset_id not in DATASETS:
         raise ValueError(f"A2a only audits {DATASETS}; received {dataset_id}")
     local_path = local_path or {"bidmc": "BDIMC", "mhealth": "mhealth"}[dataset_id]
@@ -472,7 +510,8 @@ def _audit_dataset(dataset_id: str, root: Path, raw_root: Path, manifest: Mappin
         archives = sorted((raw_root / local_path).glob("*.zip"))
         for archive in archives:
             try:
-                structure, measured, projection = _archive_reports(dataset_id, archive, seed, progress)
+                structure, measured, projection = _archive_reports(dataset_id, archive, seed, progress,
+                                                                    small_quoted_csv_max_bytes)
                 all_structure.extend(structure)
                 all_measured.extend(measured)
                 if timings is not None:
@@ -503,12 +542,23 @@ def _audit_dataset(dataset_id: str, root: Path, raw_root: Path, manifest: Mappin
                         wfdb_channels[signal["description"]]["declared_sample_rates_hz"].append(rate)
                         wfdb_rates[kind].setdefault(signal["description"], []).append(rate)
             modality_durations: dict[str, float] = {}
+            sample_count_checks = []
+            wfdb_by_stem = {PurePosixPath(h["path"]).stem.casefold(): h for h in wfdb_rows}
             sampled_rates: dict[str, list[float]] = {}
             sampled_rates_by_channel: dict[str, dict[str, list[float]]] = {}
             for row in all_measured:
                 basename = PurePosixPath(row["file"]).name.casefold()
                 kind_match = re.search(r"_(signals|numerics|breaths)\.csv$", basename)
                 kind = kind_match.group(1) if kind_match else "unknown"
+                if kind == "signals":
+                    record = re.search(r"bidmc_(\d+)_signals\.csv$", basename)
+                    header = wfdb_by_stem.get(f"bidmc{record.group(1)}") if record else None
+                    if header:
+                        sample_count_checks.append({"csv_file": row["file"],
+                            "csv_logical_rows": row["row_count"],
+                            "wfdb_header": header["path"], "wfdb_sig_len_samples": header["signal_length_samples"],
+                            "wfdb_fs_hz": header["sample_rate_hz"],
+                            "row_count_matches_sig_len": tagged(row["row_count"]["value"] == header["signal_length_samples"]["value"], "exact")})
                 duration = row["sampled_timestamp_summary"].get("duration_seconds", {}).get("value")
                 if duration is not None:
                     modality_durations[kind] = modality_durations.get(kind, 0.0) + duration
@@ -520,6 +570,9 @@ def _audit_dataset(dataset_id: str, root: Path, raw_root: Path, manifest: Mappin
                             sampled_rates_by_channel.setdefault(channel, {}).setdefault(kind, []).append(rate)
             base.update({"subjects": tagged(None, "unknown"), "recordings": tagged(len(record_ids), "exact"),
                          "recording_identifiers": record_ids, "sessions_per_subject": tagged(None, "unknown"),
+                         "csv_vs_wfdb_sample_count_reconciliation": sample_count_checks,
+                         "sample_count_reconciliation_summary": {"recordings_compared": tagged(len(sample_count_checks), "exact"),
+                             "all_csv_rows_match_wfdb_sig_len": tagged(bool(sample_count_checks) and all(x["row_count_matches_sig_len"]["value"] for x in sample_count_checks), "exact")},
                          "channels": {name: {"unit": wfdb_channels.get(name, {}).get("unit", "not documented in inspected WFDB headers"),
                                               "header_rates_hz": [tagged(rate, "header-derived") for rate in sorted(set(wfdb_channels.get(name, {}).get("declared_sample_rates_hz", [])))],
                                               "empirical_timestamp_rates_hz_by_stream_kind": {kind: [tagged(rate, "sampled(timestamp rows)") for rate in sorted(set(values))] for kind, values in sorted(sampled_rates_by_channel.get(name, {}).items())}} for name in sorted(set(headers) | set(wfdb_channels))},
@@ -531,7 +584,7 @@ def _audit_dataset(dataset_id: str, root: Path, raw_root: Path, manifest: Mappin
                          "labels": {"HR": "Numerics CSV header", "SpO2": "Numerics CSV header", "respiration": "RESP signal and Breaths CSV header", "activity": "not found", "affect/stress": "not found", "sleep stage": "not found in inspected headers", "glucose": "not found"},
                          "population": "ICU cohort per local dataset README and WFDB header location fields",
                          "demographic_fields": sorted({field for row in wfdb_rows for field in row.get("demographic_fields_in_header", [])}),
-                         "open_issues": ["CSV Signals timestamp cadence was sampled at 100 Hz while WFDB waveform headers declare 125 Hz; the relationship between CSV export and WFDB waveform rates needs confirmation.", "WFDB binary waveform samples were inventoried but not decoded."]})
+                         "open_issues": ["WFDB .dat and CSV first-sample numeric correspondence is documented in the A2-H1 rate reconciliation artifact; the raw streams were not altered."]})
         else:
             row_counts = [row["row_count"]["value"] for row in all_measured]
             mhealth_channels = {
@@ -665,6 +718,7 @@ def run_a2a(*, repository_root: Path | None = None, seed: int | None = None, wor
     global MAX_RUNTIME_SECONDS, CHUNK_SIZE
     MAX_RUNTIME_SECONDS = int(audit_config.get("a2a", {}).get("max_projected_seconds", MAX_RUNTIME_SECONDS))
     CHUNK_SIZE = int(audit_config.get("a2a", {}).get("chunk_size_bytes", CHUNK_SIZE))
+    small_quoted_csv_max_bytes = int(audit_config.get("a2a", {}).get("small_quoted_csv_max_bytes", 16 * 1024 * 1024))
     raw_root, out = paths["raw_root"], paths["reports_root"] / "audit"
     with (paths["manifests_root"] / "raw_manifest.json").open(encoding="utf-8") as stream:
         manifest = json.load(stream)
@@ -685,7 +739,8 @@ def run_a2a(*, repository_root: Path | None = None, seed: int | None = None, wor
                         "audit_config": root / "configs/audit.yaml"}
     results, skipped = execute_resumable(
         jobs,
-        lambda ds: _audit_dataset(ds, root, raw_root, manifest, seed, heartbeat, timings, dataset_specs[ds]["local_path"]),
+        lambda ds: _audit_dataset(ds, root, raw_root, manifest, seed, heartbeat, timings,
+                                  dataset_specs[ds]["local_path"], small_quoted_csv_max_bytes),
         out, raw_root, workers,
     )
     for result in results:

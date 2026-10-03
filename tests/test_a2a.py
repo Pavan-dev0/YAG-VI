@@ -24,7 +24,7 @@ from yagvi.tools.a2a import (
 def assert_all_numbers_have_depth_tags(value) -> None:
     if isinstance(value, dict) and "value" in value and "depth" in value:
         depth = value["depth"]
-        assert depth in {"exact", "header-derived", "unknown"} or depth.startswith("sampled(")
+        assert depth in {"exact", "header-derived", "unknown"} or depth.startswith("sampled(") or depth == "exact for physical lines; logical record count sampled"
         return
     if isinstance(value, dict):
         for item in value.values():
@@ -58,6 +58,34 @@ def test_iso_timestamp_column_reports_sampled_rate() -> None:
     assert summary["convention"] == "absolute calendar timestamp"
     assert summary["parse_format"] == "%Y-%m-%d %H:%M:%S"
     assert summary["rate_hz"] == {"value": 0.2, "depth": "sampled(timestamp rows)"}
+
+
+def test_125_hz_timestamps_rounded_to_centiseconds_use_sample_index_slope() -> None:
+    times = [f"{i / 125:.2f}" for i in range(500)]
+    values = np.asarray([[value, "1"] for value in times])
+    summary = _timestamp_summary(["Time [s]", "Signal"], values, ",")
+    assert summary["rate_hz"]["value"] == pytest.approx(125, rel=0.01)
+
+
+def test_small_quoted_csv_embedded_newline_counts_logical_records(tmp_path: Path) -> None:
+    archive_path = tmp_path / "quoted.zip"
+    payload = b'Time,Description,Value\n0,"first line\nsecond line",1\n0.01,plain,2\n'
+    with zipfile.ZipFile(archive_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("quoted.csv", payload)
+    with zipfile.ZipFile(archive_path) as archive:
+        result = _chunked_member_scan(archive, archive.getinfo("quoted.csv"), dataset_id="fixture",
+                                      seed=0, delimiter=",", has_header=True)
+    assert result["contains_quote_characters"]["value"] is True
+    assert result["physical_line_count"]["value"] == 3
+    assert result["row_count"]["value"] == 2
+    assert result["logical_record_count_method"] == "full quote-aware parse"
+
+    with zipfile.ZipFile(archive_path) as archive:
+        large_policy = _chunked_member_scan(archive, archive.getinfo("quoted.csv"), dataset_id="fixture",
+                                            seed=0, delimiter=",", has_header=True,
+                                            small_quoted_csv_max_bytes=1)
+    assert large_policy["row_count"]["depth"] == "exact for physical lines; logical record count sampled"
+    assert large_policy["row_count"]["value"] == 3
 
 
 def test_compressed_member_counts_rows_and_decompresses_once(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

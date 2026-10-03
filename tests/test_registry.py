@@ -12,6 +12,7 @@ from yagvi.registry import (
     check_dataset_coverage,
     load_registry,
     validate_registry,
+    validate_available_payloads,
 )
 
 
@@ -55,6 +56,22 @@ class DatasetRegistryTests(unittest.TestCase):
         )
         self.assertEqual(len(coverage), 10)  # Nine available datasets plus metadata-only VitalDB.
         self.assertTrue(all(item["covered"] for item in coverage), coverage)
+
+    def test_payload_validator_accepts_eight_present_payloads_and_hupa_missing(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        registry = load_registry()
+        manifest = __import__("json").loads((root / "data/manifests/raw_manifest.json").read_text())
+        results = validate_available_payloads(registry, root / "data/raw", manifest)
+        self.assertEqual(len([x for x in results if x["id"] != "hupa_ucm" and x["passes"]]), 8)
+        hupa = next(x for x in results if x["id"] == "hupa_ucm")
+        self.assertTrue(hupa["passes"])
+        self.assertEqual(hupa["payload_file_count"], 0)
+
+        inconsistent = {**registry, "datasets": [dict(item) for item in registry["datasets"]]}
+        item = next(x for x in inconsistent["datasets"] if x["id"] == "hupa_ucm")
+        item["payload_status"] = "available"
+        broken_results = validate_available_payloads(inconsistent, root / "data/raw", manifest)
+        self.assertFalse(next(x for x in broken_results if x["id"] == "hupa_ucm")["passes"])
 
     def test_no_processing_source_mentions_excluded_dataset_ids(self) -> None:
         source_root = Path(__file__).resolve().parents[1] / "src" / "yagvi"

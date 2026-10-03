@@ -124,6 +124,16 @@ def validate_registry(registry: Mapping[str, Any]) -> None:
         if item.get("access_status") != ACCESS_BY_ID[dataset_id]:
             problems.append(f"{prefix}.access_status does not match the A1 access policy")
         local_path = item.get("local_path")
+        if dataset_id in AVAILABLE_IDS:
+            if item.get("payload_status") not in {"available", "payload_missing"}:
+                problems.append(f"{prefix}.payload_status must be available or payload_missing")
+            for threshold in ("minimum_payload_file_count", "minimum_payload_total_bytes"):
+                if not isinstance(item.get(threshold), int) or item[threshold] < 1:
+                    problems.append(f"{prefix}.{threshold} must be a positive integer")
+            if dataset_id == "hupa_ucm" and item.get("payload_status") != "payload_missing":
+                problems.append(f"{prefix}.payload_status must be payload_missing until payload is present")
+            if dataset_id != "hupa_ucm" and item.get("payload_status") != "available":
+                problems.append(f"{prefix}.payload_status must be available")
         if isinstance(local_path, str):
             pure_path = PurePosixPath(local_path)
             if pure_path.is_absolute() or ".." in pure_path.parts:
@@ -133,6 +143,30 @@ def validate_registry(registry: Mapping[str, Any]) -> None:
         problems.append(f"missing dataset ids: {', '.join(sorted(missing_ids))}")
     if problems:
         raise RegistryValidationError("Invalid dataset registry:\n- " + "\n- ".join(problems))
+
+
+def validate_available_payloads(registry: Mapping[str, Any], raw_root: str | Path,
+                                manifest: Mapping[str, Any]) -> list[dict[str, Any]]:
+    """Check that payload-available entries have non-placeholder files meeting configured minima."""
+    root = Path(raw_root)
+    def is_payload(path: str) -> bool:
+        name = Path(path).name.casefold()
+        return not (name.startswith("readme") or "placeholder" in name or name in {".gitkeep", ".keep"})
+    results = []
+    for item in registry["datasets"]:
+        if item["id"] not in AVAILABLE_IDS:
+            continue
+        prefix = item["local_path"].rstrip("/") + "/"
+        entries = [entry for entry in manifest.get("files", []) if entry["path"].startswith(prefix)
+                   and is_payload(entry["path"])]
+        count = len(entries)
+        size = sum(int(entry["size"]) for entry in entries)
+        passes = (item["payload_status"] == "payload_missing" and count == 0 and size == 0) or (
+            item["payload_status"] == "available" and count >= item["minimum_payload_file_count"]
+            and size >= item["minimum_payload_total_bytes"])
+        results.append({"id": item["id"], "payload_status": item["payload_status"],
+                        "payload_file_count": count, "payload_total_bytes": size, "passes": passes})
+    return results
 
 
 def _normalize_id(dataset_id: str) -> str:
@@ -214,16 +248,17 @@ def render_registry_report(
         "",
         "This report is rendered from `configs/dataset_registry.yaml`. Roles are provisional; population is intentionally deferred to A2.",
         "",
-        "| Dataset | Version | Raw path (relative to `raw_root`) | Access | Integrity | Provisional role | Manifest files |",
-        "|---|---|---|---|---|---|---:|",
+        "| Dataset | Version | Raw path (relative to `raw_root`) | Access | Payload | Payload files / bytes | Integrity | Provisional role | Manifest files |",
+        "|---|---|---|---|---|---:|---|---|---:|",
     ]
     coverage_by_id = {item["id"]: item for item in coverage}
     for item in registry["datasets"]:
         local = item["local_path"].replace("|", "\\|")
         summary = coverage_by_id.get(item["id"])
         manifest_count = str(summary["manifest_file_count"]) if summary else "not checked (excluded)"
+        payload_count = (f"{summary['payload_file_count']} / {summary['payload_total_bytes']}" if summary and "payload_file_count" in summary else "not applicable")
         rows.append(
-            f"| {item['display_name']} | {item['version']} | `{local}` | {item['access_status']} | "
+            f"| {item['display_name']} | {item['version']} | `{local}` | {item['access_status']} | {item.get('payload_status', 'not assessed')} | {payload_count} | "
             f"{item['integrity_status']} | {item['provisional_role']} | {manifest_count} |"
         )
     rows.extend(["", "## Provenance fields", ""])
@@ -237,6 +272,7 @@ def render_registry_report(
                 f"- Licence or data-use terms: {item['licence_or_data_use']}",
                 f"- Population: {item['population']}",
                 f"- Notes: {item['notes']}",
+                *( [f"- Official source instructions (quoted): > {item['official_source_excerpt']}"] if item.get("official_source_excerpt") else [] ),
                 "",
             ]
         )

@@ -37,11 +37,14 @@ For a compressed CSV member (ZIP deflate, gzip):
 - perform ONE streaming decompression
 - read fixed-size byte chunks
 - count newlines at byte level for an exact row count
+- detect quote characters during that pass. For quoted CSVs at or below the configured small-file limit, fully parse with the quote-aware CSV parser and report logical data records. For larger quoted CSVs, report the physical-line count with the explicit depth tag `exact for physical lines; logical record count sampled`.
 - fully parse only:
   - the first chunk
   - a seeded set of other chunks
   - the last chunk, maintained using a rolling buffer
 - skip parsing for all other chunks
+
+The configurable `a2a.small_quoted_csv_max_bytes` value defaults to 16 MiB. A physical-line count is never described as an exact logical CSV record count when quoted fields may contain embedded newlines.
 
 For uncompressed files on disk, seek to the sampled chunk offsets instead.
 

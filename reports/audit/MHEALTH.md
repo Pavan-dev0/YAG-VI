@@ -373,11 +373,20 @@
   "status": "complete",
   "streams": [
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject1.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 161280
+      },
       "row_count": {
         "depth": "exact",
         "value": 161280
@@ -772,11 +781,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject9.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 135168
+      },
       "row_count": {
         "depth": "exact",
         "value": 135168
@@ -1171,11 +1189,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject2.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 130561
+      },
       "row_count": {
         "depth": "exact",
         "value": 130561
@@ -1570,11 +1597,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject8.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 129024
+      },
       "row_count": {
         "depth": "exact",
         "value": 129024
@@ -1969,11 +2005,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject3.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 122112
+      },
       "row_count": {
         "depth": "exact",
         "value": 122112
@@ -2368,11 +2413,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject5.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 119808
+      },
       "row_count": {
         "depth": "exact",
         "value": 119808
@@ -2767,11 +2821,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject4.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 116736
+      },
       "row_count": {
         "depth": "exact",
         "value": 116736
@@ -3166,11 +3229,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject7.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 104448
+      },
       "row_count": {
         "depth": "exact",
         "value": 104448
@@ -3565,11 +3637,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject10.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 98304
+      },
       "row_count": {
         "depth": "exact",
         "value": 98304
@@ -3964,11 +4045,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "MHEALTHDATASET/mHealth_subject6.log",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 98304
+      },
       "row_count": {
         "depth": "exact",
         "value": 98304

@@ -3906,6 +3906,10 @@
             "depth": "header-derived",
             "value": 5
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
+          },
           "signals": [
             {
               "description": "RESP",
@@ -3946,6 +3950,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -3982,6 +3990,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4023,6 +4035,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4059,6 +4075,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4104,6 +4124,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4140,6 +4164,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4185,6 +4213,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4221,6 +4253,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4262,6 +4298,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4298,6 +4338,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 7
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4347,6 +4391,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4383,6 +4431,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 7
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4432,6 +4484,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4468,6 +4524,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 7
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4517,6 +4577,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4553,6 +4617,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4598,6 +4666,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4634,6 +4706,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4679,6 +4755,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4715,6 +4795,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4756,6 +4840,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4792,6 +4880,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4833,6 +4925,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4869,6 +4965,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4910,6 +5010,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -4946,6 +5050,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -4987,6 +5095,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5023,6 +5135,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5064,6 +5180,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5100,6 +5220,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5141,6 +5265,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5177,6 +5305,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5218,6 +5350,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5254,6 +5390,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5295,6 +5435,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5331,6 +5475,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5372,6 +5520,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5408,6 +5560,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5449,6 +5605,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5485,6 +5645,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5526,6 +5690,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5562,6 +5730,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 7
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5611,6 +5783,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5647,6 +5823,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5692,6 +5872,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5728,6 +5912,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 7
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5777,6 +5965,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5813,6 +6005,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5854,6 +6050,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5890,6 +6090,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -5931,6 +6135,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -5967,6 +6175,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6008,6 +6220,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6044,6 +6260,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6089,6 +6309,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6125,6 +6349,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6170,6 +6398,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6206,6 +6438,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6247,6 +6483,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6283,6 +6523,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6324,6 +6568,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6360,6 +6608,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6401,6 +6653,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6437,6 +6693,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6478,6 +6738,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6514,6 +6778,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6555,6 +6823,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6591,6 +6863,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6632,6 +6908,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6668,6 +6948,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6709,6 +6993,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6745,6 +7033,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6786,6 +7078,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6822,6 +7118,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6863,6 +7163,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6899,6 +7203,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -6940,6 +7248,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -6976,6 +7288,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7017,6 +7333,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7053,6 +7373,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7098,6 +7422,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7134,6 +7462,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7175,6 +7507,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7211,6 +7547,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7252,6 +7592,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7288,6 +7632,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7333,6 +7681,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7369,6 +7721,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7410,6 +7766,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7446,6 +7806,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7487,6 +7851,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7523,6 +7891,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 6
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7568,6 +7940,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7604,6 +7980,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7645,6 +8025,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7681,6 +8065,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7722,6 +8110,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7758,6 +8150,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7799,6 +8195,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7835,6 +8235,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7876,6 +8280,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7912,6 +8320,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -7953,6 +8365,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -7989,6 +8405,10 @@
           "signal_count": {
             "depth": "header-derived",
             "value": 5
+          },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 60001
           },
           "signals": [
             {
@@ -8030,6 +8450,10 @@
             "depth": "header-derived",
             "value": 4
           },
+          "signal_length_samples": {
+            "depth": "header-derived",
+            "value": 481
+          },
           "signals": [
             {
               "description": "HR",
@@ -8058,7 +8482,35 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999891163125
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003500585
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000047264129
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000075928362
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000077822595
           }
         ]
       },
@@ -8075,7 +8527,11 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
           }
         ]
       },
@@ -8092,7 +8548,187 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999924405611
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999930095372
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999976351282
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995295146
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995706946
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997004468
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997193957
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997333347
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999998496848
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999999920365
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999999999994
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000000000003
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000000000001
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000001833764
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000029289312
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003110071
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000031878162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003261786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000032958685
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003328357
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003371786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033769274
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033826687
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003500585
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003531054
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000035978796
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036175015
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036446649
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036933552
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000037811093
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000038204674
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046588043
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000067017059
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000069912403
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000071885135
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072423182
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072806323
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074031281
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074305062
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000077822595
           }
         ]
       },
@@ -8109,7 +8745,43 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999976351282
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000001833764
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046588043
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072806323
           }
         ]
       },
@@ -8124,6 +8796,10 @@
     "HR": {
       "empirical_timestamp_rates_hz_by_stream_kind": {
         "numerics": [
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 0.9999999999999998
+          },
           {
             "depth": "sampled(timestamp rows)",
             "value": 1.0
@@ -8143,7 +8819,23 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999891163125
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999992838792
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000000000003
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000064546245
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000075928362
           }
         ]
       },
@@ -8160,7 +8852,207 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999891163125
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999924405611
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999992838792
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999930095372
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999976351282
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995295146
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995706946
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997004468
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997193957
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997333347
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999998496848
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999999920365
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999999999994
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000000000003
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000000000001
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000001833764
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000029289312
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003110071
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000031878162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003261786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000032958685
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003328357
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003371786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033769274
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033826687
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003500585
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003531054
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000035978796
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036175015
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036446649
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036933552
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000037811093
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000038204674
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046588043
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000047264129
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000064546245
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000067017059
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000069912403
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000071885135
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072423182
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072806323
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074031281
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074305062
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000075928362
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000077822595
           }
         ]
       },
@@ -8177,7 +9069,7 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 125.00000047264129
           }
         ]
       },
@@ -8194,7 +9086,19 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.9999992838792
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000035978796
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036933552
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000064546245
           }
         ]
       },
@@ -8211,7 +9115,207 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999891163125
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999924405611
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999992838792
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999930095372
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999976351282
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995295146
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995706946
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997004468
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997193957
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997333347
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999998496848
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999999920365
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999999999994
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000000000003
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000000000001
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000001833764
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000029289312
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003110071
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000031878162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003261786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000032958685
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003328357
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003371786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033769274
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033826687
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003500585
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003531054
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000035978796
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036175015
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036446649
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036933552
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000037811093
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000038204674
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046588043
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000047264129
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000064546245
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000067017059
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000069912403
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000071885135
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072423182
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072806323
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074031281
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074305062
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000075928362
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000077822595
           }
         ]
       },
@@ -8226,6 +9330,10 @@
     "PULSE": {
       "empirical_timestamp_rates_hz_by_stream_kind": {
         "numerics": [
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 0.9999999999999998
+          },
           {
             "depth": "sampled(timestamp rows)",
             "value": 1.0
@@ -8245,13 +9353,217 @@
         "numerics": [
           {
             "depth": "sampled(timestamp rows)",
+            "value": 0.9999999999999998
+          },
+          {
+            "depth": "sampled(timestamp rows)",
             "value": 1.0
           }
         ],
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999891163125
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999924405611
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999992838792
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999930095372
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999976351282
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995295146
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995706946
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997004468
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997193957
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997333347
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999998496848
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999999920365
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999999999994
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000000000003
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000000000001
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000001833764
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000029289312
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003110071
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000031878162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003261786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000032958685
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003328357
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003371786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033769274
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033826687
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003500585
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003531054
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000035978796
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036175015
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036446649
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036933552
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000037811093
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000038204674
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046588043
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000047264129
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000064546245
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000067017059
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000069912403
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000071885135
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072423182
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072806323
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074031281
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074305062
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000075928362
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000077822595
           }
         ]
       },
@@ -8270,6 +9582,10 @@
     "SpO2": {
       "empirical_timestamp_rates_hz_by_stream_kind": {
         "numerics": [
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 0.9999999999999998
+          },
           {
             "depth": "sampled(timestamp rows)",
             "value": 1.0
@@ -8294,7 +9610,191 @@
         "signals": [
           {
             "depth": "sampled(timestamp rows)",
-            "value": 100.00000000009095
+            "value": 124.99999891163125
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999924405611
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999930095372
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999970161693
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999976351282
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995295146
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999995706946
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997004468
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997193957
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999997333347
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999998496848
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.9999999920365
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 124.99999999999994
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000000000003
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000000000001
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017585162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017649012
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000017794382
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000001833764
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000029289312
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003110071
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000031878162
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003261786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000032958685
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003328357
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003371786
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033769274
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000033826687
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003500585
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.0000003531054
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036175015
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000036446649
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000037811093
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000038204674
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046496807
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000046588043
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000047264129
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000067017059
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000069912403
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000071885135
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072423182
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000072806323
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074031281
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000074305062
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000075928362
+          },
+          {
+            "depth": "sampled(timestamp rows)",
+            "value": 125.00000077822595
           }
         ]
       },
@@ -8317,6 +9817,1068 @@
       "unit": "not documented in inspected WFDB headers"
     }
   },
+  "csv_vs_wfdb_sample_count_reconciliation": [
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_08_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc08.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_24_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc24.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_06_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc06.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_07_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc07.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_22_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc22.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_04_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc04.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_41_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc41.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_09_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc09.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_10_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc10.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_29_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc29.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_47_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc47.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_03_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc03.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_23_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc23.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_44_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc44.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_28_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc28.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_34_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc34.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_51_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc51.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_14_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc14.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_45_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc45.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_27_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc27.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_32_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc32.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_12_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc12.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_36_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc36.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_18_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc18.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_30_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc30.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_02_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc02.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_25_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc25.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_37_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc37.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_15_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc15.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_11_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc11.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_13_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc13.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_49_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc49.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_19_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc19.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_46_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc46.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_31_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc31.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_52_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc52.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_43_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc43.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_42_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc42.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_53_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc53.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_26_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc26.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_33_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc33.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_01_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc01.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_48_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc48.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_40_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc40.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_50_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc50.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_21_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc21.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_20_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc20.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_05_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc05.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_17_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc17.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_38_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc38.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_16_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc16.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_39_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc39.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    },
+    {
+      "csv_file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_35_Signals.csv",
+      "csv_logical_rows": {
+        "depth": "exact",
+        "value": 60001
+      },
+      "row_count_matches_sig_len": {
+        "depth": "exact",
+        "value": true
+      },
+      "wfdb_fs_hz": {
+        "depth": "header-derived",
+        "value": 125.0
+      },
+      "wfdb_header": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc35.hea",
+      "wfdb_sig_len_samples": {
+        "depth": "header-derived",
+        "value": 60001
+      }
+    }
+  ],
   "dataset_id": "bidmc",
   "demographic_fields": {
     "Fix_file_contents": "not parsed; files inventoried only under audit rule R4",
@@ -8462,8 +11024,7 @@
   "local_path": "BDIMC",
   "measurement_depth_rule": "Every numeric measurement is represented as {value, depth}.",
   "open_issues": [
-    "CSV Signals timestamp cadence was sampled at 100 Hz while WFDB waveform headers declare 125 Hz; the relationship between CSV export and WFDB waveform rates needs confirmation.",
-    "WFDB binary waveform samples were inventoried but not decoded."
+    "WFDB .dat and CSV first-sample numeric correspondence is documented in the A2-H1 rate reconciliation artifact; the raw streams were not altered."
   ],
   "population": "ICU cohort per local dataset README and WFDB header location fields",
   "recording_identifiers": [
@@ -8525,8 +11086,22 @@
     "depth": "exact",
     "value": 53
   },
+  "sample_count_reconciliation_summary": {
+    "all_csv_rows_match_wfdb_sig_len": {
+      "depth": "exact",
+      "value": true
+    },
+    "recordings_compared": {
+      "depth": "exact",
+      "value": 53
+    }
+  },
   "sampled_modal_rates_hz_by_stream_kind": {
     "numerics": [
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 0.9999999999999998
+      },
       {
         "depth": "sampled(timestamp rows)",
         "value": 1.0
@@ -8535,7 +11110,207 @@
     "signals": [
       {
         "depth": "sampled(timestamp rows)",
-        "value": 100.00000000009095
+        "value": 124.99999891163125
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999924405611
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.9999992838792
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999930095372
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999970161693
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999976351282
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999995295146
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999995706946
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999997004468
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999997193957
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999997333347
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999998496848
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.9999999920365
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999999999994
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000000000003
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000000000001
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000017585162
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000017649012
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000017794382
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000001833764
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000029289312
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000003110071
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000031878162
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000003261786
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000032958685
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000003328357
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000003371786
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000033769274
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000033826687
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000003500585
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.0000003531054
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000035978796
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000036175015
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000036446649
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000036933552
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000037811093
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000038204674
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000046496807
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000046588043
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000047264129
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000064546245
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000067017059
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000069912403
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000071885135
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000072423182
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000072806323
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000074031281
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000074305062
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000075928362
+      },
+      {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000077822595
       }
     ]
   },
@@ -8555,11 +11330,20 @@
   "status": "complete",
   "streams": [
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_08_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -8627,18 +11411,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999988611596
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000017794382
         },
         "timezone": "unspecified"
       },
@@ -8730,11 +11515,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_24_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -8802,18 +11596,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000019096516
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999970161693
         },
         "timezone": "unspecified"
       },
@@ -8905,11 +11700,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_06_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -8977,18 +11781,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999988704633
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000017649012
         },
         "timezone": "unspecified"
       },
@@ -9080,11 +11885,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_07_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -9152,18 +11966,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999988745496
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000017585162
         },
         "timezone": "unspecified"
       },
@@ -9255,11 +12070,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_22_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -9327,18 +12151,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999970242044
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000046496807
         },
         "timezone": "unspecified"
       },
@@ -9430,11 +12255,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_04_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -9497,18 +12331,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999950193539
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000077822595
         },
         "timezone": "unspecified"
       },
@@ -9590,11 +12425,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_41_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -9657,18 +12501,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000069655601
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999891163125
         },
         "timezone": "unspecified"
       },
@@ -9750,11 +12595,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_09_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -9817,18 +12671,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999951405849
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000075928362
         },
         "timezone": "unspecified"
       },
@@ -9910,11 +12765,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_10_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -9977,18 +12841,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999953403954
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000072806323
         },
         "timezone": "unspecified"
       },
@@ -10070,11 +12935,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_29_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -10137,18 +13011,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00800000001513518
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999976351282
         },
         "timezone": "unspecified"
       },
@@ -10230,11 +13105,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_47_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -10297,18 +13181,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999969750957
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000047264129
         },
         "timezone": "unspecified"
       },
@@ -10390,11 +13275,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_03_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -10457,18 +13351,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999998826391
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000001833764
         },
         "timezone": "unspecified"
       },
@@ -10550,11 +13445,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_23_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -10616,18 +13520,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999977596256
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000003500585
         },
         "timezone": "unspecified"
       },
@@ -10709,11 +13614,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_44_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -10775,18 +13689,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999970183653
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000046588043
         },
         "timezone": "unspecified"
       },
@@ -10868,11 +13783,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_28_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -10934,18 +13858,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0
         },
         "timezone": "unspecified"
       },
@@ -11027,11 +13952,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_34_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11088,18 +14022,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999997842057
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000003371786
         },
         "timezone": "unspecified"
       },
@@ -11171,11 +14106,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_51_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11232,18 +14176,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000044738963
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999930095372
         },
         "timezone": "unspecified"
       },
@@ -11315,11 +14260,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_14_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11376,18 +14330,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999978698515
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000003328357
         },
         "timezone": "unspecified"
       },
@@ -11459,11 +14414,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_45_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11520,18 +14484,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000003011107
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999995295146
         },
         "timezone": "unspecified"
       },
@@ -11603,11 +14568,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_27_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11664,18 +14638,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999975549009
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000038204674
         },
         "timezone": "unspecified"
       },
@@ -11747,11 +14722,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_32_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11808,18 +14792,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000002747554
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999995706946
         },
         "timezone": "unspecified"
       },
@@ -11891,11 +14876,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_12_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -11952,18 +14946,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.0079999999758009
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000037811093
         },
         "timezone": "unspecified"
       },
@@ -12035,11 +15030,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_36_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12096,18 +15100,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999952444761
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000074305062
         },
         "timezone": "unspecified"
       },
@@ -12179,11 +15184,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_18_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12240,18 +15254,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999995261998
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000074031281
         },
         "timezone": "unspecified"
       },
@@ -12323,11 +15338,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_30_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12384,18 +15408,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999976362526
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000036933552
         },
         "timezone": "unspecified"
       },
@@ -12467,11 +15492,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_02_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12528,18 +15562,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999976674145
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000036446649
         },
         "timezone": "unspecified"
       },
@@ -12611,11 +15646,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_25_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12672,18 +15716,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999997912457
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000003261786
         },
         "timezone": "unspecified"
       },
@@ -12755,11 +15800,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_37_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12816,18 +15870,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00800000004838041
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999924405611
         },
         "timezone": "unspecified"
       },
@@ -12899,11 +15954,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_15_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -12960,18 +16024,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000045831731
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.9999992838792
         },
         "timezone": "unspecified"
       },
@@ -13043,11 +16108,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_11_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13104,18 +16178,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999953649164
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000072423182
         },
         "timezone": "unspecified"
       },
@@ -13187,11 +16262,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_13_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13248,18 +16332,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999997684799
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000036175015
         },
         "timezone": "unspecified"
       },
@@ -13331,11 +16416,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_49_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13392,18 +16486,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999997697357
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000035978796
         },
         "timezone": "unspecified"
       },
@@ -13475,11 +16570,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_19_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13536,18 +16640,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999953993513
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000071885135
         },
         "timezone": "unspecified"
       },
@@ -13619,11 +16724,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_46_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13680,18 +16794,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00800000000191714
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999997004468
         },
         "timezone": "unspecified"
       },
@@ -13763,11 +16878,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_31_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13824,18 +16948,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999977401254
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000003531054
         },
         "timezone": "unspecified"
       },
@@ -13907,11 +17032,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_52_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -13968,18 +17102,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000000000004
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999999999994
         },
         "timezone": "unspecified"
       },
@@ -14051,11 +17186,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_43_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14112,18 +17256,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000001795867
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999997193957
         },
         "timezone": "unspecified"
       },
@@ -14195,11 +17340,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_42_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14256,18 +17410,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999955256062
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000069912403
         },
         "timezone": "unspecified"
       },
@@ -14339,11 +17494,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_53_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14400,18 +17564,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000001706658
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999997333347
         },
         "timezone": "unspecified"
       },
@@ -14483,11 +17648,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_26_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14544,18 +17718,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999979597976
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000031878162
         },
         "timezone": "unspecified"
       },
@@ -14627,11 +17802,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_33_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14688,18 +17872,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999997835092
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000033826687
         },
         "timezone": "unspecified"
       },
@@ -14771,11 +17956,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_01_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14832,18 +18026,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999999999998
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000000000003
         },
         "timezone": "unspecified"
       },
@@ -14915,11 +18110,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_48_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -14976,18 +18180,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999999999993
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000000000001
         },
         "timezone": "unspecified"
       },
@@ -15059,11 +18264,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_40_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15120,18 +18334,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999999999993
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000000000001
         },
         "timezone": "unspecified"
       },
@@ -15203,11 +18418,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_50_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15264,18 +18488,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999978387665
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000033769274
         },
         "timezone": "unspecified"
       },
@@ -15347,11 +18572,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_21_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15408,18 +18642,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999957109082
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000067017059
         },
         "timezone": "unspecified"
       },
@@ -15491,11 +18726,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_20_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15552,18 +18796,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000000962017
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.99999998496848
         },
         "timezone": "unspecified"
       },
@@ -15635,11 +18880,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_05_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15696,18 +18950,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999978906441
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000032958685
         },
         "timezone": "unspecified"
       },
@@ -15779,11 +19034,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_17_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15840,18 +19104,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999980095545
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.0000003110071
         },
         "timezone": "unspecified"
       },
@@ -15923,11 +19188,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_38_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -15984,18 +19258,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999958690404
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000064546245
         },
         "timezone": "unspecified"
       },
@@ -16067,11 +19342,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_16_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -16128,18 +19412,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.008000000000509664
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 124.9999999920365
         },
         "timezone": "unspecified"
       },
@@ -16211,11 +19496,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_39_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -16272,18 +19566,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.007999999999999998
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000000000003
         },
         "timezone": "unspecified"
       },
@@ -16355,11 +19650,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_35_Signals.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 60001
+      },
       "row_count": {
         "depth": "exact",
         "value": 60001
@@ -16416,18 +19720,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 0.00799999998125484
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 0.009999999999990905
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 100.00000000009095
+          "value": 125.00000029289312
         },
         "timezone": "unspecified"
       },
@@ -16499,11 +19804,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_21_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -16553,15 +19867,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -16626,11 +19941,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_16_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -16680,15 +20004,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -16753,11 +20078,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_40_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -16807,15 +20141,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -16880,11 +20215,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_25_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -16934,15 +20278,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17007,11 +20352,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_46_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17061,15 +20415,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17134,11 +20489,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_52_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17188,15 +20552,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17261,11 +20626,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_15_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17315,15 +20689,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17388,11 +20763,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_35_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17442,15 +20826,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17515,11 +20900,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_08_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17569,15 +20963,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17642,11 +21037,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_48_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17696,15 +21100,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17769,11 +21174,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_53_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17823,15 +21237,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -17896,11 +21311,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_19_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -17950,15 +21374,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18023,11 +21448,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_31_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18077,15 +21511,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18150,11 +21585,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_41_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18204,15 +21648,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18277,11 +21722,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_34_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18331,15 +21785,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18404,11 +21859,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_45_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18458,15 +21922,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18531,11 +21996,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_02_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18585,15 +22059,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18658,11 +22133,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_28_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18712,15 +22196,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18785,11 +22270,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_20_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18839,15 +22333,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -18912,11 +22407,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_13_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -18966,15 +22470,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19039,11 +22544,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_37_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19093,15 +22607,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19166,11 +22681,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_05_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19220,15 +22744,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19293,11 +22818,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_24_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19347,15 +22881,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19420,11 +22955,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_11_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19474,15 +23018,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19547,11 +23092,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_14_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19601,15 +23155,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19674,11 +23229,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_01_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19728,15 +23292,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19801,11 +23366,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_44_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19855,15 +23429,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -19928,11 +23503,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_50_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -19982,15 +23566,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20055,11 +23640,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_23_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20109,18 +23703,19 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0000000000000002
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
-          "value": 1.0
+          "value": 0.9999999999999998
         },
         "timezone": "unspecified"
       },
@@ -20182,11 +23777,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_10_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20236,15 +23840,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20309,11 +23914,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_47_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20363,15 +23977,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20436,11 +24051,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_03_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20490,15 +24114,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20563,11 +24188,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_06_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20617,15 +24251,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20690,11 +24325,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_07_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20744,15 +24388,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20817,11 +24462,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_29_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20871,15 +24525,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -20944,11 +24599,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_32_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -20998,15 +24662,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21071,11 +24736,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_33_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21125,15 +24799,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21198,11 +24873,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_36_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21252,15 +24936,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21325,11 +25010,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_39_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21379,15 +25073,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21452,11 +25147,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_42_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21506,15 +25210,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21579,11 +25284,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_43_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21633,15 +25347,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21706,11 +25421,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_49_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21760,15 +25484,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21833,11 +25558,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_51_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -21887,15 +25621,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -21960,11 +25695,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_04_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22014,15 +25758,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22087,11 +25832,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_09_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22141,15 +25895,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22214,11 +25969,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_12_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22268,15 +26032,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22341,11 +26106,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_17_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22395,15 +26169,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22468,11 +26243,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_18_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22522,15 +26306,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22595,11 +26380,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_22_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22649,15 +26443,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22722,11 +26517,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_26_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22776,15 +26580,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22849,11 +26654,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_30_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -22903,15 +26717,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -22976,11 +26791,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_38_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -23030,15 +26854,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -23103,11 +26928,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_27_Numerics.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 481
+      },
       "row_count": {
         "depth": "exact",
         "value": 481
@@ -23157,15 +26991,16 @@
           "depth": "sampled(timestamp rows)",
           "value": 480.0
         },
+        "estimated_sample_interval_seconds": {
+          "depth": "sampled(timestamp rows)",
+          "value": 1.0
+        },
         "gap_count": {
           "depth": "sampled(timestamp rows)",
           "value": 0
         },
-        "modal_interval_seconds": {
-          "depth": "sampled(timestamp rows)",
-          "value": 1.0
-        },
         "parse_format": "float seconds",
+        "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
         "rate_hz": {
           "depth": "sampled(timestamp rows)",
           "value": 1.0
@@ -23230,11 +27065,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_32_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 197
+      },
       "row_count": {
         "depth": "exact",
         "value": 197
@@ -23296,11 +27140,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_24_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 180
+      },
       "row_count": {
         "depth": "exact",
         "value": 180
@@ -23362,11 +27215,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_47_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 178
+      },
       "row_count": {
         "depth": "exact",
         "value": 178
@@ -23428,11 +27290,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_08_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 170
+      },
       "row_count": {
         "depth": "exact",
         "value": 170
@@ -23494,11 +27365,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_01_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 170
+      },
       "row_count": {
         "depth": "exact",
         "value": 170
@@ -23560,11 +27440,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_13_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 165
+      },
       "row_count": {
         "depth": "exact",
         "value": 165
@@ -23626,11 +27515,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_06_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 161
+      },
       "row_count": {
         "depth": "exact",
         "value": 161
@@ -23692,11 +27590,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_09_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 161
+      },
       "row_count": {
         "depth": "exact",
         "value": 161
@@ -23758,11 +27665,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_07_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 160
+      },
       "row_count": {
         "depth": "exact",
         "value": 160
@@ -23824,11 +27740,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_16_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 156
+      },
       "row_count": {
         "depth": "exact",
         "value": 156
@@ -23890,11 +27815,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_53_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 156
+      },
       "row_count": {
         "depth": "exact",
         "value": 156
@@ -23956,11 +27890,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_12_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 152
+      },
       "row_count": {
         "depth": "exact",
         "value": 152
@@ -24022,11 +27965,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_10_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 152
+      },
       "row_count": {
         "depth": "exact",
         "value": 152
@@ -24088,11 +28040,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_29_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 151
+      },
       "row_count": {
         "depth": "exact",
         "value": 151
@@ -24154,11 +28115,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_22_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 150
+      },
       "row_count": {
         "depth": "exact",
         "value": 150
@@ -24220,11 +28190,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_30_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 149
+      },
       "row_count": {
         "depth": "exact",
         "value": 149
@@ -24286,11 +28265,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_37_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 149
+      },
       "row_count": {
         "depth": "exact",
         "value": 149
@@ -24352,11 +28340,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_36_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 148
+      },
       "row_count": {
         "depth": "exact",
         "value": 148
@@ -24418,11 +28415,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_52_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 148
+      },
       "row_count": {
         "depth": "exact",
         "value": 148
@@ -24484,11 +28490,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_51_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 147
+      },
       "row_count": {
         "depth": "exact",
         "value": 147
@@ -24550,11 +28565,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_28_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 145
+      },
       "row_count": {
         "depth": "exact",
         "value": 145
@@ -24616,11 +28640,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_21_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 144
+      },
       "row_count": {
         "depth": "exact",
         "value": 144
@@ -24682,11 +28715,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_18_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 144
+      },
       "row_count": {
         "depth": "exact",
         "value": 144
@@ -24748,11 +28790,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_23_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 144
+      },
       "row_count": {
         "depth": "exact",
         "value": 144
@@ -24814,11 +28865,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_31_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 144
+      },
       "row_count": {
         "depth": "exact",
         "value": 144
@@ -24880,11 +28940,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_03_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 142
+      },
       "row_count": {
         "depth": "exact",
         "value": 142
@@ -24946,11 +29015,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_35_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 142
+      },
       "row_count": {
         "depth": "exact",
         "value": 142
@@ -25012,11 +29090,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_48_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 141
+      },
       "row_count": {
         "depth": "exact",
         "value": 141
@@ -25078,11 +29165,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_34_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 141
+      },
       "row_count": {
         "depth": "exact",
         "value": 141
@@ -25144,11 +29240,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_43_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 140
+      },
       "row_count": {
         "depth": "exact",
         "value": 140
@@ -25210,11 +29315,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_49_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 139
+      },
       "row_count": {
         "depth": "exact",
         "value": 139
@@ -25276,11 +29390,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_42_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 138
+      },
       "row_count": {
         "depth": "exact",
         "value": 138
@@ -25342,11 +29465,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_17_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 138
+      },
       "row_count": {
         "depth": "exact",
         "value": 138
@@ -25408,11 +29540,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_26_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 137
+      },
       "row_count": {
         "depth": "exact",
         "value": 137
@@ -25474,11 +29615,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_04_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 133
+      },
       "row_count": {
         "depth": "exact",
         "value": 133
@@ -25540,11 +29690,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_44_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 132
+      },
       "row_count": {
         "depth": "exact",
         "value": 132
@@ -25606,11 +29765,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_40_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 132
+      },
       "row_count": {
         "depth": "exact",
         "value": 132
@@ -25672,11 +29840,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_25_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 129
+      },
       "row_count": {
         "depth": "exact",
         "value": 129
@@ -25738,11 +29915,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_45_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 128
+      },
       "row_count": {
         "depth": "exact",
         "value": 128
@@ -25804,11 +29990,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_38_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 128
+      },
       "row_count": {
         "depth": "exact",
         "value": 128
@@ -25870,11 +30065,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_19_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 128
+      },
       "row_count": {
         "depth": "exact",
         "value": 128
@@ -25936,11 +30140,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_02_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 122
+      },
       "row_count": {
         "depth": "exact",
         "value": 122
@@ -26002,11 +30215,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_15_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 124
+      },
       "row_count": {
         "depth": "exact",
         "value": 124
@@ -26068,11 +30290,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_20_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 122
+      },
       "row_count": {
         "depth": "exact",
         "value": 122
@@ -26134,11 +30365,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_46_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 123
+      },
       "row_count": {
         "depth": "exact",
         "value": 123
@@ -26200,11 +30440,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_11_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 120
+      },
       "row_count": {
         "depth": "exact",
         "value": 120
@@ -26266,11 +30515,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_50_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 118
+      },
       "row_count": {
         "depth": "exact",
         "value": 118
@@ -26332,11 +30590,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_39_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 114
+      },
       "row_count": {
         "depth": "exact",
         "value": 114
@@ -26398,11 +30665,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_14_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 110
+      },
       "row_count": {
         "depth": "exact",
         "value": 110
@@ -26464,11 +30740,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_41_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 109
+      },
       "row_count": {
         "depth": "exact",
         "value": 109
@@ -26530,11 +30815,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_33_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 107
+      },
       "row_count": {
         "depth": "exact",
         "value": 107
@@ -26596,11 +30890,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_27_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 89
+      },
       "row_count": {
         "depth": "exact",
         "value": 89
@@ -26662,11 +30965,20 @@
       }
     },
     {
+      "contains_quote_characters": {
+        "depth": "exact",
+        "value": false
+      },
       "decompression_passes": {
         "depth": "exact",
         "value": 1
       },
       "file": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_05_Breaths.csv",
+      "logical_record_count_method": "physical line count; no quotes detected",
+      "physical_line_count": {
+        "depth": "exact",
+        "value": 48
+      },
       "row_count": {
         "depth": "exact",
         "value": 48
