@@ -1,0 +1,1136 @@
+{
+  "datasets": {
+    "BDIMC": {
+      "file_count": 1,
+      "total_bytes": 217902224
+    },
+    "PPG_FieldStudy": {
+      "file_count": 1,
+      "total_bytes": 3140145524
+    },
+    "VitalDB": {
+      "file_count": 5,
+      "total_bytes": 21670041
+    },
+    "WSEAD": {
+      "file_count": 1,
+      "total_bytes": 2612988288
+    },
+    "_overnight_download_logs": {
+      "file_count": 3,
+      "total_bytes": 600563
+    },
+    "_root": {
+      "file_count": 1,
+      "total_bytes": 5015250233
+    },
+    "big_ideas_v1.1.3": {
+      "file_count": 131,
+      "total_bytes": 36645551880
+    },
+    "cgmacros": {
+      "file_count": 2,
+      "total_bytes": 657187972
+    },
+    "d1namo": {
+      "file_count": 7,
+      "total_bytes": 10176271852
+    },
+    "diatrend": {
+      "file_count": 1,
+      "total_bytes": 332
+    },
+    "hupa_ucm": {
+      "file_count": 1,
+      "total_bytes": 341
+    },
+    "mhealth": {
+      "file_count": 1,
+      "total_bytes": 75567983
+    },
+    "ohiot1dm": {
+      "file_count": 1,
+      "total_bytes": 395
+    },
+    "physiocgm_remaining": {
+      "file_count": 12,
+      "total_bytes": 9166404953
+    },
+    "ppg-dalia": {
+      "file_count": 8,
+      "total_bytes": 385238245
+    }
+  },
+  "files": [
+    {
+      "path": "BIG_IDEAs_v1.1.3.zip",
+      "sha256": "652d166a93d773b9cfb33668d0693ae8abf54d6b6b9384783c334228e4b4b41f",
+      "size": 5015250233
+    },
+    {
+      "path": "BDIMC/bidmc-ppg-and-respiration-dataset-1.0.0.zip",
+      "sha256": "7c09847e8b9c9ad0005ad6f4041e887119e2ad9a745b6a63b1b394bd439f693b",
+      "size": 217902224
+    },
+    {
+      "path": "PPG_FieldStudy/PPG_FieldStudy1.zip",
+      "sha256": "fe05537cc29bf5b2653d51b05c0e80d091226915618d949250bf492fa32ca1d7",
+      "size": 3140145524
+    },
+    {
+      "path": "VitalDB/clinical_data.csv",
+      "sha256": "7d6edb471e5eee3fde75e417084240c97bdbf6eff41cbd61e5dace44f1585ecf",
+      "size": 2199588
+    },
+    {
+      "path": "VitalDB/clinical_parameters.csv",
+      "sha256": "3fd13678a26629df5f1352c2a3fa2951e731d3760b8fa47c06c9ac3fbcef2e35",
+      "size": 3258
+    },
+    {
+      "path": "VitalDB/lab_data.csv",
+      "sha256": "c6e84fb397afe8182a7e6cc3aac6b34502d6ac0fadf1abf0ef643cc8bd50ea8b",
+      "size": 19455257
+    },
+    {
+      "path": "VitalDB/lab_parameters.csv",
+      "sha256": "0d937b50a19aa9c5105d8f477d4e5b3f3ef2f767f04badc76f2c3ecaa88056a6",
+      "size": 1498
+    },
+    {
+      "path": "VitalDB/track_names.csv",
+      "sha256": "31c431642f91153461724375c05309d251ea63f206f3aeaed782ea4b9817400c",
+      "size": 10440
+    },
+    {
+      "path": "WSEAD/WSEAD.zip",
+      "sha256": "a2e0e2eb4aab5800f134d5fc6cb4f91d20889164cc36c6649107def173588dd2",
+      "size": 2612988288
+    },
+    {
+      "path": "_overnight_download_logs/additional_datasets_20261001_002055.log",
+      "sha256": "0e899886f36e7f22033ae4bf8468fd8dea1e1fdebf08dbbdd630502d85f0cf8a",
+      "size": 296882
+    },
+    {
+      "path": "_overnight_download_logs/overnight_20260930_235121.log",
+      "sha256": "becf7fcfb404cbb7cc68cefeadcb43f23e950dde71724ecd667a3eec84a594cf",
+      "size": 289859
+    },
+    {
+      "path": "_overnight_download_logs/physiocgm_v2_20261001_000656.log",
+      "sha256": "7bcee5740e7c70b724960cc5ed0d281f4c339493eb9e89543401744d8b810313",
+      "size": 13822
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/Demographics.csv",
+      "sha256": "995ece21fd29be689c67aee8fd22659dea6755a28c4f84e07c28605fef80b9ac",
+      "size": 237
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/LICENSE.txt",
+      "sha256": "86c0ad300f6d380591298bc03652e30b81f65954bbf22435812bcfd46812ab06",
+      "size": 20402
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/SHA256SUMS.txt",
+      "sha256": "d2cd60ae6dd68e2848b06e9e50dc1f17699881121de5a7d6bd35f69210cfc3eb",
+      "size": 10655
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/ACC_001.csv",
+      "sha256": "3621fd0db3e438aa897d9a30bc4b8ee351a89926572ccce5767cf574b9670b99",
+      "size": 879166879
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/BVP_001.csv",
+      "sha256": "82d0bc703eaea0e9e67ed6c9c3a0f59dd3f4d04ff2f4140569ddd58cff81a67e",
+      "size": 1368482609
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/Dexcom_001.csv",
+      "sha256": "6333b21185f23834ab929e5d8bf9045bbed6268cdfd5030adab3c7d5ef689ef5",
+      "size": 154574
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/EDA_001.csv",
+      "sha256": "9439c791cfcf90b407ae212ad9df6370ebbc58c2fbc102f8439c4d37736a232b",
+      "size": 93682685
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/Food_Log_001.csv",
+      "sha256": "f3811306821427602c43a1a99d1b215d8dd1a1bce9edc627b33360975b2bcace",
+      "size": 6823
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/HR_001.csv",
+      "sha256": "c825593c19c5c02e8f7349ca05f730a44c60cb9b15c67fe38bb6436de3f82c97",
+      "size": 12993301
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/IBI_001.csv",
+      "sha256": "3776d4319d412548eb5686d5abf0ebfbbcccd5884122f5abcbec1c82450802ba",
+      "size": 10357009
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/TEMP_001.csv",
+      "sha256": "38dc6dfac1cd3e674e4d155cad8818ec6bbc3e6211fa534908eccb23318a7e77",
+      "size": 78580403
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/ACC_002.csv",
+      "sha256": "e9abc7c8e18c33774a00a7a77b8f994536f8f3538e96a6ca7997d594f5002285",
+      "size": 890028562
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/BVP_002.csv",
+      "sha256": "6b15aa6aa640d5613a7dc0ee81b6c330ea72801b8f28182ed292d40e28391b10",
+      "size": 1373939353
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/Dexcom_002.csv",
+      "sha256": "16a0112fa293a1be19b6cd45743faad5ec978eb36fd277781b1cbd6b8d0bf358",
+      "size": 130596
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/EDA_002.csv",
+      "sha256": "3dd96c13416be9c20453d694475990ed2aff163169650ee122f5575cb9872f29",
+      "size": 92532703
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/Food_Log_002.csv",
+      "sha256": "673252f1a77a316256deb34dd6d2d0f9c54456478b01c6c40a88454450e0574f",
+      "size": 7918
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/HR_002.csv",
+      "sha256": "464241c0a82c860a07c0d511da4a48247966580c54a3287d7ebe7998f173ab8b",
+      "size": 16993663
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/IBI_002.csv",
+      "sha256": "28b541dfd0d0ae1d087ddbfef6269d431b9363c6ec5ad0fec873ffe4c94ee11d",
+      "size": 18697394
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/TEMP_002.csv",
+      "sha256": "69add2fde12d2dc735e56d199f44971ae5add13c9bb17158d3890a1d9014d8eb",
+      "size": 77995191
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/ACC_003.csv",
+      "sha256": "c2e9180354aa335c0cc45955e8c9a9abf308193ed212e0d7a07c923fe4014d0c",
+      "size": 587244589
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/BVP_003.csv",
+      "sha256": "aea8a1fb964ddbd4f750c226a10d32ceed834d65a3e4775937701b1954f001bc",
+      "size": 919200642
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/Dexcom_003.csv",
+      "sha256": "d0cb046839157b4a1823505b99823c2f2535d1c1a080b8aad3a05883800bcf37",
+      "size": 138945
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/EDA_003.csv",
+      "sha256": "90a2bc11f0384d1fcfebc5a8f381b3739f47e1cbe43a99c17d1dcbf78e468999",
+      "size": 60934779
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/Food_Log_003.csv",
+      "sha256": "d89418cf006171b7761fa101a560a24dfb59f9937229178ea562a85f563dd4a5",
+      "size": 6028
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/HR_003.csv",
+      "sha256": "3c73cc6234f990988dd26cedd77df4580fb4c11b93b865e0b0697b1def65d47f",
+      "size": 11254456
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/IBI_003.csv",
+      "sha256": "f64be14ddb3ea157602ca2214af3cf696f197f99c701b6f0d2b3b3c7801dca0b",
+      "size": 6618259
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/TEMP_003.csv",
+      "sha256": "fe9db68379c697e7051f187ea19766f699ae07ac07055fb4b84fed85b26b5afe",
+      "size": 51693731
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/ACC_004.csv",
+      "sha256": "4a5fdea5348876fca12764c45723d0d0d922fbd11e17d1ac5613ae2cd88035b8",
+      "size": 638781439
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/BVP_004.csv",
+      "sha256": "bed8d0357145a49bff2297230626edf0abfb7d271c7b672a6309ca3a096a83dd",
+      "size": 968982317
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/Dexcom_004.csv",
+      "sha256": "c0dc4ee5f8b3501a18d91ee6b117a518cf9bd1332f49a4281bd69e5ac841e927",
+      "size": 132982
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/EDA_004.csv",
+      "sha256": "a7e76580478b944d13e359826f87ba1be4b41d081be7acaa30e445fe3d57d42c",
+      "size": 66534819
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/Food_Log_004.csv",
+      "sha256": "0a8d3dd6041b4dbe171ccaab769a4e3a20d25fa7ab6d7235c59b71ad1f9be2b3",
+      "size": 5517
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/HR_004.csv",
+      "sha256": "9a4fc3413d29e1b562d0a4d8daefe88240c3cef8bce99ab2172887423b5046e4",
+      "size": 12103195
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/IBI_004.csv",
+      "sha256": "faa1bff921f67f638654d659047888b06c40015f63398a00d0c411f11f0af15e",
+      "size": 8184533
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/TEMP_004.csv",
+      "sha256": "0c17661ad6edbe680b9c482948bd35e3a32a6602f8896d716e8d3bdc75b2538a",
+      "size": 55691947
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/ACC_005.csv",
+      "sha256": "0dc16c9cf63d35026c35e39c59dc6113656a857665a5bb60efabc92c2a869d79",
+      "size": 1013051101
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/BVP_005.csv",
+      "sha256": "60f73ad1d32eb57f305231741b4f4f6c418ce8058e69d0d486ad379131782911",
+      "size": 1613205110
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/Dexcom_005.csv",
+      "sha256": "ae6762720b52b3a179d1a8d308e8568fea4a832b199111ca3a2b57bad4da109a",
+      "size": 156847
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/EDA_005.csv",
+      "sha256": "a5247d093886379bfce90e6ecfa5df4cdcc30d27206b83fdc9b72a5eabf4222d",
+      "size": 106311905
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/Food_Log_005.csv",
+      "sha256": "d41a3beb0cc6639181fd15222dc1c7797d3660aa4b4566391c5aa4acad71e20a",
+      "size": 9774
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/HR_005.csv",
+      "sha256": "b89cdc7ac373ca5cd883d51e4ed6420995201e67a82d2bfa05b4c49641e19fdc",
+      "size": 19604347
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/IBI_005.csv",
+      "sha256": "acb3ac39bdef491e44dc2a5c651033c361bc9be85a9d36fb92d7f2a816bc33cd",
+      "size": 11012362
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/TEMP_005.csv",
+      "sha256": "41b3b98a977ebdc097834b25d6407a21100d321b8dbda707a2d0002606d40343",
+      "size": 90241563
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/ACC_006.csv",
+      "sha256": "a7fc690fdf676ba2b897c1770b41d230824c78e4f9fba1e6ac20e0e4d48ce299",
+      "size": 694277099
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/BVP_006.csv",
+      "sha256": "cd16f859d93bc24625864dd84cd2457e082ccfe54ba33fc6896dac88ff51f3f0",
+      "size": 1082756979
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/Dexcom_006.csv",
+      "sha256": "be7742cfa6755e6a200056497bae930c8a0b52f467184d1ce14ecbc4b66dd806",
+      "size": 172562
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/EDA_006.csv",
+      "sha256": "a059b114cc4521fd6519e603c5b7a3c34f7f2f57fcfb54ec1fc31fc0d7afea2a",
+      "size": 73276344
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/Food_Log_006.csv",
+      "sha256": "cd08fbda74c5148321a30fc502c390ecb527596532fe5570aa9ce2a66abddf49",
+      "size": 7040
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/HR_006.csv",
+      "sha256": "69deab72b16dfe7340aa0b01fab8970fb66cfa5d7a2d1715a4ba6426889935e5",
+      "size": 13477715
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/IBI_006.csv",
+      "sha256": "7c98cc41436ed13284ba559e0a226b6f95af00e63f70b0d16d3488f5f1291781",
+      "size": 6775549
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/TEMP_006.csv",
+      "sha256": "0a50b544ff9d1297152ee3cb4b948564a4c88686e54695726b1f4128e2019f40",
+      "size": 61933511
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/ACC_007.csv",
+      "sha256": "2ad0e487be83a29e0756660aab0f0e8938097a9d658beab353f804facb9bbddf",
+      "size": 903280255
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/BVP_007.csv",
+      "sha256": "875a27f964f0db95c0948f0101ec7ad05c69a48123ff3308b687d3bb6a398e68",
+      "size": 1429703730
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/Dexcom_007.csv",
+      "sha256": "c8488406134a6eefcb944058e8fb256e0d4db669920f129708e039250f7caf6b",
+      "size": 134440
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/EDA_007.csv",
+      "sha256": "9d7d5dcfc7c8d5ddf8ba490e33c0a278b3ad7f4d8160176028b27e340d0f7de3",
+      "size": 94555190
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/Food_Log_007.csv",
+      "sha256": "87788bc0f57c4846c79fe5cf4ae3de7e7709ce77fbf52148740d4cf9afb8a06b",
+      "size": 14304
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/HR_007.csv",
+      "sha256": "be65b34151980bb6d8f83b9477cda7dcef29a422f5b8e0aa3525e7e062c6ee15",
+      "size": 17437468
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/IBI_007.csv",
+      "sha256": "2fb4ae6ae5a8d73896785e06e0bfa2865266410293229de191d8cfc8a3b981b3",
+      "size": 15053616
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/TEMP_007.csv",
+      "sha256": "90a8c8bb98c989887932392dca99c7d0fc28f93cbdc3bd862d6800a47ab930d9",
+      "size": 80373807
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/ACC_008.csv",
+      "sha256": "f1ae201c173396082e1084c566cacbf78ac5514ab195bba9c9ced25c79103cf1",
+      "size": 928044813
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/BVP_008.csv",
+      "sha256": "3dbb760d66fdda494de7bdeb5534813833ea9c5f9cb7985b4ac9489425576b8a",
+      "size": 1435870587
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/Dexcom_008.csv",
+      "sha256": "d188eec4a740f5f5cfdccfeceeaadb78da983f83cede2872dc3de5a6b1e05104",
+      "size": 154141
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/EDA_008.csv",
+      "sha256": "4e36a1359139425a1ae8ff75661b8f6b04db9b6006d1100316d3abe9e88cd1a4",
+      "size": 98076971
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/Food_Log_008.csv",
+      "sha256": "19c0216229882277552da020dd17d34304887dd584a4dcd78169a0b160c4f0e9",
+      "size": 9707
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/HR_008.csv",
+      "sha256": "33af2e5e66159f8fc4b6b4da359fd6886667ad06a40822003212e3ffadb2cbce",
+      "size": 17931222
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/IBI_008.csv",
+      "sha256": "949175cdfddef0c456756b797147c87c7bbfe17aca691ad98eea8cb630c89a19",
+      "size": 12590095
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/TEMP_008.csv",
+      "sha256": "124ff01b3aa4b121103d77210f4ea49e6a3ea8a038931eab1c736214bb9f209a",
+      "size": 82519131
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/ACC_009.csv",
+      "sha256": "83ae3021ae050f418eb3d428b7373949bb40d8233fed65de4a9080e00e2a46a3",
+      "size": 898086158
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/BVP_009.csv",
+      "sha256": "38f90547abc41198c0fc21339378ad6e2126ce8b4318eff69e498e78604e2939",
+      "size": 1394575147
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/Dexcom_009.csv",
+      "sha256": "2609121bf35dce40477fe710ef9bc5a656276ed4624b44e821dca51d08e0487e",
+      "size": 139795
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/EDA_009.csv",
+      "sha256": "f6d9b48e457174b5ccc8b45bf136f0716eb49de88bd89d2d37c8a554bfd0c6e6",
+      "size": 93220346
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/Food_Log_009.csv",
+      "sha256": "c29d915f4766c8671bdda5b67fcfeaf6d2c35cdb6090db53c48dedbf118083c7",
+      "size": 12092
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/HR_009.csv",
+      "sha256": "cc0c0db86aef2f507b675ca17fe930effe32686d179bc11fd7c3c3fe0bc0137b",
+      "size": 17076674
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/IBI_009.csv",
+      "sha256": "228b9ece41e571f01229af1a1ec8320d72793d3793f4f3c324eb5bfa1c0e37d0",
+      "size": 8795639
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/TEMP_009.csv",
+      "sha256": "1acfafadb587f776eade497805dff5d1e37e27381c3618641d21bc883bf0bbd1",
+      "size": 78595579
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/ACC_010.csv",
+      "sha256": "fa040e2b9a8fdd75e9cc0130a53e2de2847e422ac53678ba584bfd39b4e9a42b",
+      "size": 919821932
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/BVP_010.csv",
+      "sha256": "0519927cde28745fb87f6793acc212552a3f6f1d70b7e562537e3fac96c77198",
+      "size": 1434796013
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/Dexcom_010.csv",
+      "sha256": "7b0d819632b9d8def7b22a10fb03829d7bb2648eaed464b6884697e7b1cdfc87",
+      "size": 129618
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/EDA_010.csv",
+      "sha256": "597095bd509e67e92e19a8c2f43e7ae0e7d73b5de2d285957250e348d320ff06",
+      "size": 95801488
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/Food_Log_010.csv",
+      "sha256": "94550e0dc01da18a456a1e20be3849cd028cc4dac175dd54ac1cc7713c551293",
+      "size": 20776
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/HR_010.csv",
+      "sha256": "3f181515ca666a2fa2e5a1780349a35b229f51e28c461d5ec2297dcbc08dd3fc",
+      "size": 17557653
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/IBI_010.csv",
+      "sha256": "1cf048cac3937966ea0df77b7d6e292969e2f2b7260cb54443ece6dec416b5a5",
+      "size": 8882636
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/TEMP_010.csv",
+      "sha256": "31877910b6fd6b088b2e36bba6aa38cd8fdfdfc95e40f94cb5ec11a2e1961943",
+      "size": 80722011
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/ACC_011.csv",
+      "sha256": "5c750f6431db8fa47b1bec7010f9973744def13ea9a710e36b303a210284c0ab",
+      "size": 919640030
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/BVP_011.csv",
+      "sha256": "5e0d05fe7a60e1349c7e1e1c9da926d490fd65c05dbbd56738a4dfb492c0d267",
+      "size": 1450158544
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/Dexcom_011.csv",
+      "sha256": "6cb15f7def679c0a526f32939fd07bef9458059938c2c169b0a5587e450f71c5",
+      "size": 172103
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/EDA_011.csv",
+      "sha256": "e91513fb0bfe6455c03de8ddb3e1a0bfb7f0aaa22b251171ff5e8539f4c0508b",
+      "size": 98068632
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/Food_Log_011.csv",
+      "sha256": "317ec2b43ee49caa577ecc1bfcc2020d5ea9a8064db32e8b18bee051f04e8740",
+      "size": 11247
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/HR_011.csv",
+      "sha256": "f2247fe4b84270323c6bcf6c26f4eb1a370c9bec5dff3ae6ad908c9a9b577216",
+      "size": 17791094
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/IBI_011.csv",
+      "sha256": "3ec1e5e60a27fcd6da11a50ad85d5c20db33c8b828434d2117637480dba97e9c",
+      "size": 10145038
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/TEMP_011.csv",
+      "sha256": "b32c01c3adf2e9478b900bc6e05de8c6f348d142d72281a223e324faac75e7f0",
+      "size": 81873855
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/ACC_012.csv",
+      "sha256": "3558f713d66a7131e9360c7df1607711469883e4f67fe6bdc9b0bd7600756e4c",
+      "size": 844226161
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/BVP_012.csv",
+      "sha256": "1a124f79343fe00a7541b9be88d12dadebc62556a6a0247293e45c08aed5c8f0",
+      "size": 1318954216
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/Dexcom_012.csv",
+      "sha256": "00b9a16f43eaf62118c15b23e751b34c844e8a9da0416480dde4af1c65fafa8b",
+      "size": 133644
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/EDA_012.csv",
+      "sha256": "6633958de45f5bc1c519d82959f19ccc012b8bf477e703e721bc46d0bacba0be",
+      "size": 87029720
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/Food_Log_012.csv",
+      "sha256": "256fe18faad6859fd23c4fbd9757e49bc901aba7ca1cdad4d14fd752cc64b501",
+      "size": 16114
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/HR_012.csv",
+      "sha256": "9418d6f330248fe8ec78adcb7a07eae08073b6c104551d04a40a4917a83bcfa8",
+      "size": 16113321
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/IBI_012.csv",
+      "sha256": "856a3be0ef52dd10be617b3f6139302da1f436d3fa3616a7f57629186b592074",
+      "size": 7301891
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/TEMP_012.csv",
+      "sha256": "e1d52ada83aa2e6a65b9bd4839fb6436654051be11d4fad4fb353f5f2fa05aa5",
+      "size": 74094027
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/ACC_013.csv",
+      "sha256": "29dfb791bd7cd2fb4d0bf4ba3f19240a54f04c5575d2007d4a70e6b039a0045e",
+      "size": 978433084
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/BVP_013.csv",
+      "sha256": "3ebdf74c8a3c132bb208e9cd5b664c6cdb1620ef50339945590567524cc96915",
+      "size": 1531707177
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/Dexcom_013.csv",
+      "sha256": "bed694aee354620e5d6c8e598dd81e37d5eca49b598d0d35e44dc45cff066ee9",
+      "size": 119879
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/EDA_013.csv",
+      "sha256": "153ae996bd33c2df0232cfb393d2cbb0d58a20edb1a0723c4adff4bf90cac0f3",
+      "size": 105609630
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/Food_Log_013.csv",
+      "sha256": "1ece2576c0ff97888e786f5fde70f1f36b3303525eeb36d5e43d0a6800ad9491",
+      "size": 9551
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/HR_013.csv",
+      "sha256": "e8020a791aa86d5bc3c0bcc353eba74241622517fd572e601a94416fd96f0dd2",
+      "size": 18915588
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/IBI_013.csv",
+      "sha256": "26416953775e5545e397431521d7d35a36867f711798b72eb2470b4ef8359a15",
+      "size": 9332748
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/TEMP_013.csv",
+      "sha256": "a5fb50bbf006cffe754c8d2db5a2c157414a783eaed434149d94994d8d2324ab",
+      "size": 86571943
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/ACC_014.csv",
+      "sha256": "f25aa64c6b09008f0c77f5e52ebf7d2e152d2fedb6e20fa0147b7bfadea77863",
+      "size": 665438608
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/BVP_014.csv",
+      "sha256": "d58617dc9844255acaa9cc1301c09374b51fb5e8ed911406901aaff4506b8c60",
+      "size": 1041798827
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/Dexcom_014.csv",
+      "sha256": "92cc01a2322b6a9b98846e30ee1eb9493a7567be938696bc705293ac9fc90f90",
+      "size": 137821
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/EDA_014.csv",
+      "sha256": "57fb2574415313b0637fd74d645fe20660f398860e0ad4c2467b4f78eb1bf912",
+      "size": 69146094
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/Food_Log_014.csv",
+      "sha256": "04953f851dfa0adfd7f57a6afbacd3113d9026d6b43aeb89b0707f3afef99dc5",
+      "size": 9646
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/HR_014.csv",
+      "sha256": "79a92897b64c03cd3390a2c9a59aed1b580a90ceab10ef9924838aff60388a7e",
+      "size": 12704713
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/IBI_014.csv",
+      "sha256": "102e7e0736354346196754c12a6a920d8eabdd89999b96af599c79f8365a4c66",
+      "size": 8958127
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/TEMP_014.csv",
+      "sha256": "bc723fea2f85c1847a5513422aa2165e5a87c56e485b6a1ce3bb159da44c5137",
+      "size": 58509755
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/ACC_015.csv",
+      "sha256": "4d7a8f74f64c57a60064c27863389c302112fecd82810113bd954d4859316214",
+      "size": 607588749
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/BVP_015.csv",
+      "sha256": "7f68a99a68c26f87772a4c44d1de5ecb72fe59ecaba3de6ac7c209fe8702d80d",
+      "size": 956136428
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/Dexcom_015.csv",
+      "sha256": "a7023af9bae77133292c4a6123ec35cb8a97f58fc8b8a44c89b0850095960456",
+      "size": 102853
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/EDA_015.csv",
+      "sha256": "64f1d986a22a77bf8caecb5a04267d2dcfc8931f8696fe872cd6d65529c16bc7",
+      "size": 63919507
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/Food_Log_015.csv",
+      "sha256": "36b28e31374f6817eb6c6148920f654b23fd322e61041a4a700a19b6840f0d7f",
+      "size": 7652
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/HR_015.csv",
+      "sha256": "2423baf3558e993dd5a0283aeea3386f73950f2578056f91c6e93ec435dee61d",
+      "size": 11846022
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/IBI_015.csv",
+      "sha256": "6af05fa5a57ac09fbe9448bafb5f16158b26d0fb9cfdc77d26c5e4a2204e3a64",
+      "size": 8954290
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/TEMP_015.csv",
+      "sha256": "35d69dd3d858ab5fb72627487e9c59fa18e95785eec6a51d581e60ccc4b9f4ab",
+      "size": 54084811
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/ACC_016.csv",
+      "sha256": "d6c25326952259a822621e64fa53c022c4d0c9eaec149721c07446e7c69108e5",
+      "size": 773745813
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/BVP_016.csv",
+      "sha256": "1c34adddbb1b346fa89ad8d6877d08c8f943e2f56a20de78dd438f730580dd29",
+      "size": 1225212116
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/Dexcom_016.csv",
+      "sha256": "79e5861107b3fd010694268bcd564ea9af5f434d0eda3c890495ff2e504851dc",
+      "size": 137315
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/EDA_016.csv",
+      "sha256": "7cd81438caf23260b3065e80940b115097215cd9df08f8811a7edae4f2183d02",
+      "size": 81956953
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/Food_Log_016.csv",
+      "sha256": "1f197b2ee4a18b280d6b25422595a71772ae30be6841f6d69eae7bdb0a0af7c0",
+      "size": 4230
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/HR_016.csv",
+      "sha256": "9ce87045239a700badc95223f52ced93ac3c3d4e62c652c23b1f12077ebc9aa2",
+      "size": 15021200
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/IBI_016.csv",
+      "sha256": "607efca3fb72613f8ee95461bda09f851af7700cff24ffe0d55bab6530039a59",
+      "size": 12992921
+    },
+    {
+      "path": "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/TEMP_016.csv",
+      "sha256": "632a6b9bc9e73d098c52669b97d675e3bdad0eb1ed5fcd75e77aba9ec97b1c24",
+      "size": 69166215
+    },
+    {
+      "path": "cgmacros/CGMacros_dateshifted365.zip",
+      "sha256": "05c8b0e6f1a2757050aced55ce4bf6ab2ac9b30f2fd8ca193056812d9c621d4d",
+      "size": 657187340
+    },
+    {
+      "path": "cgmacros/SHA256SUMS.txt",
+      "sha256": "c84420e6336997d3b1892cf5bebcb6223f41d1fd0528ff6eb1c360a8e167ffb7",
+      "size": 632
+    },
+    {
+      "path": "d1namo/diabetes_subset_ecg_data.zip",
+      "sha256": "5b616db6113d132bf90df6d1157cff4853d9597eaedac49ea0e0df3a64028117",
+      "size": 1660153587
+    },
+    {
+      "path": "d1namo/diabetes_subset_pictures-glucose-food-insulin.zip",
+      "sha256": "89db2ac2dc915929514bae3eae06dcff3e3870d21b5ff4531f80d09eadb7101d",
+      "size": 251668618
+    },
+    {
+      "path": "d1namo/diabetes_subset_sensor_data.zip",
+      "sha256": "cde5d99efe10108a4a5ca6f857caf92a4e7ace922a93e14908e2f7c34752eebe",
+      "size": 1084454692
+    },
+    {
+      "path": "d1namo/healthy_subset_ecg_data.zip",
+      "sha256": "87986745b53ec5c2c3677d510caaa778236a1309b01734e4e88970d2715b8d18",
+      "size": 4078320565
+    },
+    {
+      "path": "d1namo/healthy_subset_pictures-glucose-food.zip",
+      "sha256": "a58bf931b9ee059b968821773533444715d198d91e5db8f414d21e15e6fa82f5",
+      "size": 477319345
+    },
+    {
+      "path": "d1namo/healthy_subset_sensor_data.zip",
+      "sha256": "8389d316e6ab7040605832bd5ea1096a1e72f43b4043d1561e6785a0a912b51e",
+      "size": 2624354019
+    },
+    {
+      "path": "d1namo/zenodo_manifest.tsv",
+      "sha256": "7ea6be7606861639e6e2e1ee49e0d29e1e188f62af2ccdf67b9ac75a90572d33",
+      "size": 1026
+    },
+    {
+      "path": "diatrend/ACCESS_REQUIRED.txt",
+      "sha256": "c071b038026470783033db74812d4cba595887d6864e4f53d9689dc9cc1eef56",
+      "size": 332
+    },
+    {
+      "path": "hupa_ucm/README_DOWNLOAD.txt",
+      "sha256": "21731c302b9a34a02217a8a0a8d4160427b02ae1cfaa66c4ede96b3c2d2fb21e",
+      "size": 341
+    },
+    {
+      "path": "mhealth/mhealth+dataset.zip",
+      "sha256": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+      "size": 75567983
+    },
+    {
+      "path": "ohiot1dm/ACCESS_REQUIRED.txt",
+      "sha256": "3dccb8ca4313f1a2506bd0e1e632ce64ffafd50f7391a43ab62c72a88cda294e",
+      "size": 395
+    },
+    {
+      "path": "physiocgm_remaining/c1s01_raw.zip",
+      "sha256": "cb64315ec17b751b2e2616b35ff4b59d422766e391f1263115a7f2cefdfb0f38",
+      "size": 809903768
+    },
+    {
+      "path": "physiocgm_remaining/c1s02_raw(1).zip",
+      "sha256": "1dc9fa2715442c5855d9e7672aadcb31b9b3c0faea9f170383cdb516babe809d",
+      "size": 898491548
+    },
+    {
+      "path": "physiocgm_remaining/c1s03_raw.zip",
+      "sha256": "5a58a7d9d10e4fbe139757f3e2ac6ad629b560aec6538c2991c6c816592d5740",
+      "size": 844420157
+    },
+    {
+      "path": "physiocgm_remaining/c1s04_raw.zip",
+      "sha256": "c0654223400558b9b1aa1c29f137f372ee70866f2e29c184173184fa9aaa7a34",
+      "size": 882489348
+    },
+    {
+      "path": "physiocgm_remaining/c1s05_raw.zip",
+      "sha256": "9a546fde6a3efbea107769d6467ad8e9de1aa3bdd37229191f36545989d35cfa",
+      "size": 1017767759
+    },
+    {
+      "path": "physiocgm_remaining/c2s01_raw.zip",
+      "sha256": "631aa466340248f10cb0e6e6d674bb1f6d13cb3e7ec0743106d9dfd3b597e9e1",
+      "size": 955264831
+    },
+    {
+      "path": "physiocgm_remaining/c2s02_raw.zip",
+      "sha256": "629e78b57dcf9a33054c79853f4a5117385e6c8335f273ab727ba0e7baa01517",
+      "size": 937407974
+    },
+    {
+      "path": "physiocgm_remaining/c2s03_raw.zip",
+      "sha256": "c60e3c45df0e061e7901b84cb308149264301f946fa8483f7fae98d5599d163b",
+      "size": 785106838
+    },
+    {
+      "path": "physiocgm_remaining/c2s04_raw.zip",
+      "sha256": "61fc69bab6ae12f19e164e7f573c0b9012b5f820be8f4de17f2e6e159c6249dc",
+      "size": 1024655895
+    },
+    {
+      "path": "physiocgm_remaining/c2s05_raw.zip",
+      "sha256": "b8189320cde4c59de77be2aae1edff1234b0fe2102c318d3144eaa997a49da80",
+      "size": 1010895920
+    },
+    {
+      "path": "physiocgm_remaining/physiocgm_v2_manifest.tsv",
+      "sha256": "42ff6af8934d1cee37c7762c135fb1a72e7c6af876e7097a15d7c8b90cf5287a",
+      "size": 531
+    },
+    {
+      "path": "physiocgm_remaining/remaining_raw_urls.txt",
+      "sha256": "06ad2d528998d8a407a17c7b8f9d6680fc4cfb5f820629b2ebea7e5d7cb9c98b",
+      "size": 384
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_car_driving_data.mat",
+      "sha256": "2d5e1ce2f3baf54e09cd0ae35366b54cd2ced0b03b6f9af12e63e4cc31824bc5",
+      "size": 55829057
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_cycling_data.mat",
+      "sha256": "e78e3dc06ad5ab7baa080c38e6163decd27bfba5e0cb5340eb182bcc61af76f4",
+      "size": 31577565
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_lunch_break_data.mat",
+      "sha256": "b88193d58b4f718b86d6eaae6adc91d9ad4bc17de74e1cf18bbae8faef10b84f",
+      "size": 107308927
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_sitting_data.mat",
+      "sha256": "bc1156ab6e52da2a5698d0b48184b46ac936389f8e7a08a55dc9fb5954b10d55",
+      "size": 35095812
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_stair_climbing_data.mat",
+      "sha256": "9bb57b8fbe91c37c1485627a49df7bef1921fb5a281c6dafe5c776ce003bdf23",
+      "size": 29156227
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_table_soccer_data.mat",
+      "sha256": "5f6f1e6ccc9f0931080b62cff060603f7078af28d824754aa998d45d24533a50",
+      "size": 19800136
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_walking_data.mat",
+      "sha256": "bc6dd296786c5caf88bdd55c7d997533a1f2e39c9b8f5de7b176accfedafe9e1",
+      "size": 40273752
+    },
+    {
+      "path": "ppg-dalia/ppg_dalia_working_data.mat",
+      "sha256": "f22a5f055f4554c897490355c179de3171c52848c50c9b298fbcfd98fb277622",
+      "size": 66196769
+    }
+  ],
+  "provenance": {
+    "config_hash": "2ee5ea46d0416407b1c64dd7bf72801a416a2f29754533b31673d41d84520546",
+    "git_commit": "846abf2ac59ac9a531cf740ffca583bcc08147f6",
+    "input_hashes": {
+      "BDIMC/bidmc-ppg-and-respiration-dataset-1.0.0.zip": "7c09847e8b9c9ad0005ad6f4041e887119e2ad9a745b6a63b1b394bd439f693b",
+      "BIG_IDEAs_v1.1.3.zip": "652d166a93d773b9cfb33668d0693ae8abf54d6b6b9384783c334228e4b4b41f",
+      "PPG_FieldStudy/PPG_FieldStudy1.zip": "fe05537cc29bf5b2653d51b05c0e80d091226915618d949250bf492fa32ca1d7",
+      "VitalDB/clinical_data.csv": "7d6edb471e5eee3fde75e417084240c97bdbf6eff41cbd61e5dace44f1585ecf",
+      "VitalDB/clinical_parameters.csv": "3fd13678a26629df5f1352c2a3fa2951e731d3760b8fa47c06c9ac3fbcef2e35",
+      "VitalDB/lab_data.csv": "c6e84fb397afe8182a7e6cc3aac6b34502d6ac0fadf1abf0ef643cc8bd50ea8b",
+      "VitalDB/lab_parameters.csv": "0d937b50a19aa9c5105d8f477d4e5b3f3ef2f767f04badc76f2c3ecaa88056a6",
+      "VitalDB/track_names.csv": "31c431642f91153461724375c05309d251ea63f206f3aeaed782ea4b9817400c",
+      "WSEAD/WSEAD.zip": "a2e0e2eb4aab5800f134d5fc6cb4f91d20889164cc36c6649107def173588dd2",
+      "_overnight_download_logs/additional_datasets_20261001_002055.log": "0e899886f36e7f22033ae4bf8468fd8dea1e1fdebf08dbbdd630502d85f0cf8a",
+      "_overnight_download_logs/overnight_20260930_235121.log": "becf7fcfb404cbb7cc68cefeadcb43f23e950dde71724ecd667a3eec84a594cf",
+      "_overnight_download_logs/physiocgm_v2_20261001_000656.log": "7bcee5740e7c70b724960cc5ed0d281f4c339493eb9e89543401744d8b810313",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/ACC_001.csv": "3621fd0db3e438aa897d9a30bc4b8ee351a89926572ccce5767cf574b9670b99",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/BVP_001.csv": "82d0bc703eaea0e9e67ed6c9c3a0f59dd3f4d04ff2f4140569ddd58cff81a67e",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/Dexcom_001.csv": "6333b21185f23834ab929e5d8bf9045bbed6268cdfd5030adab3c7d5ef689ef5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/EDA_001.csv": "9439c791cfcf90b407ae212ad9df6370ebbc58c2fbc102f8439c4d37736a232b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/Food_Log_001.csv": "f3811306821427602c43a1a99d1b215d8dd1a1bce9edc627b33360975b2bcace",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/HR_001.csv": "c825593c19c5c02e8f7349ca05f730a44c60cb9b15c67fe38bb6436de3f82c97",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/IBI_001.csv": "3776d4319d412548eb5686d5abf0ebfbbcccd5884122f5abcbec1c82450802ba",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/001/TEMP_001.csv": "38dc6dfac1cd3e674e4d155cad8818ec6bbc3e6211fa534908eccb23318a7e77",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/ACC_002.csv": "e9abc7c8e18c33774a00a7a77b8f994536f8f3538e96a6ca7997d594f5002285",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/BVP_002.csv": "6b15aa6aa640d5613a7dc0ee81b6c330ea72801b8f28182ed292d40e28391b10",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/Dexcom_002.csv": "16a0112fa293a1be19b6cd45743faad5ec978eb36fd277781b1cbd6b8d0bf358",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/EDA_002.csv": "3dd96c13416be9c20453d694475990ed2aff163169650ee122f5575cb9872f29",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/Food_Log_002.csv": "673252f1a77a316256deb34dd6d2d0f9c54456478b01c6c40a88454450e0574f",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/HR_002.csv": "464241c0a82c860a07c0d511da4a48247966580c54a3287d7ebe7998f173ab8b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/IBI_002.csv": "28b541dfd0d0ae1d087ddbfef6269d431b9363c6ec5ad0fec873ffe4c94ee11d",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/002/TEMP_002.csv": "69add2fde12d2dc735e56d199f44971ae5add13c9bb17158d3890a1d9014d8eb",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/ACC_003.csv": "c2e9180354aa335c0cc45955e8c9a9abf308193ed212e0d7a07c923fe4014d0c",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/BVP_003.csv": "aea8a1fb964ddbd4f750c226a10d32ceed834d65a3e4775937701b1954f001bc",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/Dexcom_003.csv": "d0cb046839157b4a1823505b99823c2f2535d1c1a080b8aad3a05883800bcf37",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/EDA_003.csv": "90a2bc11f0384d1fcfebc5a8f381b3739f47e1cbe43a99c17d1dcbf78e468999",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/Food_Log_003.csv": "d89418cf006171b7761fa101a560a24dfb59f9937229178ea562a85f563dd4a5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/HR_003.csv": "3c73cc6234f990988dd26cedd77df4580fb4c11b93b865e0b0697b1def65d47f",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/IBI_003.csv": "f64be14ddb3ea157602ca2214af3cf696f197f99c701b6f0d2b3b3c7801dca0b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/003/TEMP_003.csv": "fe9db68379c697e7051f187ea19766f699ae07ac07055fb4b84fed85b26b5afe",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/ACC_004.csv": "4a5fdea5348876fca12764c45723d0d0d922fbd11e17d1ac5613ae2cd88035b8",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/BVP_004.csv": "bed8d0357145a49bff2297230626edf0abfb7d271c7b672a6309ca3a096a83dd",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/Dexcom_004.csv": "c0dc4ee5f8b3501a18d91ee6b117a518cf9bd1332f49a4281bd69e5ac841e927",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/EDA_004.csv": "a7e76580478b944d13e359826f87ba1be4b41d081be7acaa30e445fe3d57d42c",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/Food_Log_004.csv": "0a8d3dd6041b4dbe171ccaab769a4e3a20d25fa7ab6d7235c59b71ad1f9be2b3",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/HR_004.csv": "9a4fc3413d29e1b562d0a4d8daefe88240c3cef8bce99ab2172887423b5046e4",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/IBI_004.csv": "faa1bff921f67f638654d659047888b06c40015f63398a00d0c411f11f0af15e",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/004/TEMP_004.csv": "0c17661ad6edbe680b9c482948bd35e3a32a6602f8896d716e8d3bdc75b2538a",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/ACC_005.csv": "0dc16c9cf63d35026c35e39c59dc6113656a857665a5bb60efabc92c2a869d79",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/BVP_005.csv": "60f73ad1d32eb57f305231741b4f4f6c418ce8058e69d0d486ad379131782911",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/Dexcom_005.csv": "ae6762720b52b3a179d1a8d308e8568fea4a832b199111ca3a2b57bad4da109a",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/EDA_005.csv": "a5247d093886379bfce90e6ecfa5df4cdcc30d27206b83fdc9b72a5eabf4222d",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/Food_Log_005.csv": "d41a3beb0cc6639181fd15222dc1c7797d3660aa4b4566391c5aa4acad71e20a",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/HR_005.csv": "b89cdc7ac373ca5cd883d51e4ed6420995201e67a82d2bfa05b4c49641e19fdc",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/IBI_005.csv": "acb3ac39bdef491e44dc2a5c651033c361bc9be85a9d36fb92d7f2a816bc33cd",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/005/TEMP_005.csv": "41b3b98a977ebdc097834b25d6407a21100d321b8dbda707a2d0002606d40343",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/ACC_006.csv": "a7fc690fdf676ba2b897c1770b41d230824c78e4f9fba1e6ac20e0e4d48ce299",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/BVP_006.csv": "cd16f859d93bc24625864dd84cd2457e082ccfe54ba33fc6896dac88ff51f3f0",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/Dexcom_006.csv": "be7742cfa6755e6a200056497bae930c8a0b52f467184d1ce14ecbc4b66dd806",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/EDA_006.csv": "a059b114cc4521fd6519e603c5b7a3c34f7f2f57fcfb54ec1fc31fc0d7afea2a",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/Food_Log_006.csv": "cd08fbda74c5148321a30fc502c390ecb527596532fe5570aa9ce2a66abddf49",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/HR_006.csv": "69deab72b16dfe7340aa0b01fab8970fb66cfa5d7a2d1715a4ba6426889935e5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/IBI_006.csv": "7c98cc41436ed13284ba559e0a226b6f95af00e63f70b0d16d3488f5f1291781",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/006/TEMP_006.csv": "0a50b544ff9d1297152ee3cb4b948564a4c88686e54695726b1f4128e2019f40",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/ACC_007.csv": "2ad0e487be83a29e0756660aab0f0e8938097a9d658beab353f804facb9bbddf",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/BVP_007.csv": "875a27f964f0db95c0948f0101ec7ad05c69a48123ff3308b687d3bb6a398e68",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/Dexcom_007.csv": "c8488406134a6eefcb944058e8fb256e0d4db669920f129708e039250f7caf6b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/EDA_007.csv": "9d7d5dcfc7c8d5ddf8ba490e33c0a278b3ad7f4d8160176028b27e340d0f7de3",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/Food_Log_007.csv": "87788bc0f57c4846c79fe5cf4ae3de7e7709ce77fbf52148740d4cf9afb8a06b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/HR_007.csv": "be65b34151980bb6d8f83b9477cda7dcef29a422f5b8e0aa3525e7e062c6ee15",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/IBI_007.csv": "2fb4ae6ae5a8d73896785e06e0bfa2865266410293229de191d8cfc8a3b981b3",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/007/TEMP_007.csv": "90a8c8bb98c989887932392dca99c7d0fc28f93cbdc3bd862d6800a47ab930d9",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/ACC_008.csv": "f1ae201c173396082e1084c566cacbf78ac5514ab195bba9c9ced25c79103cf1",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/BVP_008.csv": "3dbb760d66fdda494de7bdeb5534813833ea9c5f9cb7985b4ac9489425576b8a",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/Dexcom_008.csv": "d188eec4a740f5f5cfdccfeceeaadb78da983f83cede2872dc3de5a6b1e05104",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/EDA_008.csv": "4e36a1359139425a1ae8ff75661b8f6b04db9b6006d1100316d3abe9e88cd1a4",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/Food_Log_008.csv": "19c0216229882277552da020dd17d34304887dd584a4dcd78169a0b160c4f0e9",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/HR_008.csv": "33af2e5e66159f8fc4b6b4da359fd6886667ad06a40822003212e3ffadb2cbce",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/IBI_008.csv": "949175cdfddef0c456756b797147c87c7bbfe17aca691ad98eea8cb630c89a19",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/008/TEMP_008.csv": "124ff01b3aa4b121103d77210f4ea49e6a3ea8a038931eab1c736214bb9f209a",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/ACC_009.csv": "83ae3021ae050f418eb3d428b7373949bb40d8233fed65de4a9080e00e2a46a3",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/BVP_009.csv": "38f90547abc41198c0fc21339378ad6e2126ce8b4318eff69e498e78604e2939",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/Dexcom_009.csv": "2609121bf35dce40477fe710ef9bc5a656276ed4624b44e821dca51d08e0487e",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/EDA_009.csv": "f6d9b48e457174b5ccc8b45bf136f0716eb49de88bd89d2d37c8a554bfd0c6e6",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/Food_Log_009.csv": "c29d915f4766c8671bdda5b67fcfeaf6d2c35cdb6090db53c48dedbf118083c7",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/HR_009.csv": "cc0c0db86aef2f507b675ca17fe930effe32686d179bc11fd7c3c3fe0bc0137b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/IBI_009.csv": "228b9ece41e571f01229af1a1ec8320d72793d3793f4f3c324eb5bfa1c0e37d0",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/009/TEMP_009.csv": "1acfafadb587f776eade497805dff5d1e37e27381c3618641d21bc883bf0bbd1",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/ACC_010.csv": "fa040e2b9a8fdd75e9cc0130a53e2de2847e422ac53678ba584bfd39b4e9a42b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/BVP_010.csv": "0519927cde28745fb87f6793acc212552a3f6f1d70b7e562537e3fac96c77198",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/Dexcom_010.csv": "7b0d819632b9d8def7b22a10fb03829d7bb2648eaed464b6884697e7b1cdfc87",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/EDA_010.csv": "597095bd509e67e92e19a8c2f43e7ae0e7d73b5de2d285957250e348d320ff06",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/Food_Log_010.csv": "94550e0dc01da18a456a1e20be3849cd028cc4dac175dd54ac1cc7713c551293",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/HR_010.csv": "3f181515ca666a2fa2e5a1780349a35b229f51e28c461d5ec2297dcbc08dd3fc",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/IBI_010.csv": "1cf048cac3937966ea0df77b7d6e292969e2f2b7260cb54443ece6dec416b5a5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/010/TEMP_010.csv": "31877910b6fd6b088b2e36bba6aa38cd8fdfdfc95e40f94cb5ec11a2e1961943",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/ACC_011.csv": "5c750f6431db8fa47b1bec7010f9973744def13ea9a710e36b303a210284c0ab",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/BVP_011.csv": "5e0d05fe7a60e1349c7e1e1c9da926d490fd65c05dbbd56738a4dfb492c0d267",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/Dexcom_011.csv": "6cb15f7def679c0a526f32939fd07bef9458059938c2c169b0a5587e450f71c5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/EDA_011.csv": "e91513fb0bfe6455c03de8ddb3e1a0bfb7f0aaa22b251171ff5e8539f4c0508b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/Food_Log_011.csv": "317ec2b43ee49caa577ecc1bfcc2020d5ea9a8064db32e8b18bee051f04e8740",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/HR_011.csv": "f2247fe4b84270323c6bcf6c26f4eb1a370c9bec5dff3ae6ad908c9a9b577216",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/IBI_011.csv": "3ec1e5e60a27fcd6da11a50ad85d5c20db33c8b828434d2117637480dba97e9c",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/011/TEMP_011.csv": "b32c01c3adf2e9478b900bc6e05de8c6f348d142d72281a223e324faac75e7f0",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/ACC_012.csv": "3558f713d66a7131e9360c7df1607711469883e4f67fe6bdc9b0bd7600756e4c",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/BVP_012.csv": "1a124f79343fe00a7541b9be88d12dadebc62556a6a0247293e45c08aed5c8f0",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/Dexcom_012.csv": "00b9a16f43eaf62118c15b23e751b34c844e8a9da0416480dde4af1c65fafa8b",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/EDA_012.csv": "6633958de45f5bc1c519d82959f19ccc012b8bf477e703e721bc46d0bacba0be",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/Food_Log_012.csv": "256fe18faad6859fd23c4fbd9757e49bc901aba7ca1cdad4d14fd752cc64b501",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/HR_012.csv": "9418d6f330248fe8ec78adcb7a07eae08073b6c104551d04a40a4917a83bcfa8",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/IBI_012.csv": "856a3be0ef52dd10be617b3f6139302da1f436d3fa3616a7f57629186b592074",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/012/TEMP_012.csv": "e1d52ada83aa2e6a65b9bd4839fb6436654051be11d4fad4fb353f5f2fa05aa5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/ACC_013.csv": "29dfb791bd7cd2fb4d0bf4ba3f19240a54f04c5575d2007d4a70e6b039a0045e",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/BVP_013.csv": "3ebdf74c8a3c132bb208e9cd5b664c6cdb1620ef50339945590567524cc96915",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/Dexcom_013.csv": "bed694aee354620e5d6c8e598dd81e37d5eca49b598d0d35e44dc45cff066ee9",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/EDA_013.csv": "153ae996bd33c2df0232cfb393d2cbb0d58a20edb1a0723c4adff4bf90cac0f3",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/Food_Log_013.csv": "1ece2576c0ff97888e786f5fde70f1f36b3303525eeb36d5e43d0a6800ad9491",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/HR_013.csv": "e8020a791aa86d5bc3c0bcc353eba74241622517fd572e601a94416fd96f0dd2",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/IBI_013.csv": "26416953775e5545e397431521d7d35a36867f711798b72eb2470b4ef8359a15",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/013/TEMP_013.csv": "a5fb50bbf006cffe754c8d2db5a2c157414a783eaed434149d94994d8d2324ab",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/ACC_014.csv": "f25aa64c6b09008f0c77f5e52ebf7d2e152d2fedb6e20fa0147b7bfadea77863",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/BVP_014.csv": "d58617dc9844255acaa9cc1301c09374b51fb5e8ed911406901aaff4506b8c60",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/Dexcom_014.csv": "92cc01a2322b6a9b98846e30ee1eb9493a7567be938696bc705293ac9fc90f90",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/EDA_014.csv": "57fb2574415313b0637fd74d645fe20660f398860e0ad4c2467b4f78eb1bf912",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/Food_Log_014.csv": "04953f851dfa0adfd7f57a6afbacd3113d9026d6b43aeb89b0707f3afef99dc5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/HR_014.csv": "79a92897b64c03cd3390a2c9a59aed1b580a90ceab10ef9924838aff60388a7e",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/IBI_014.csv": "102e7e0736354346196754c12a6a920d8eabdd89999b96af599c79f8365a4c66",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/014/TEMP_014.csv": "bc723fea2f85c1847a5513422aa2165e5a87c56e485b6a1ce3bb159da44c5137",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/ACC_015.csv": "4d7a8f74f64c57a60064c27863389c302112fecd82810113bd954d4859316214",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/BVP_015.csv": "7f68a99a68c26f87772a4c44d1de5ecb72fe59ecaba3de6ac7c209fe8702d80d",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/Dexcom_015.csv": "a7023af9bae77133292c4a6123ec35cb8a97f58fc8b8a44c89b0850095960456",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/EDA_015.csv": "64f1d986a22a77bf8caecb5a04267d2dcfc8931f8696fe872cd6d65529c16bc7",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/Food_Log_015.csv": "36b28e31374f6817eb6c6148920f654b23fd322e61041a4a700a19b6840f0d7f",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/HR_015.csv": "2423baf3558e993dd5a0283aeea3386f73950f2578056f91c6e93ec435dee61d",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/IBI_015.csv": "6af05fa5a57ac09fbe9448bafb5f16158b26d0fb9cfdc77d26c5e4a2204e3a64",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/015/TEMP_015.csv": "35d69dd3d858ab5fb72627487e9c59fa18e95785eec6a51d581e60ccc4b9f4ab",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/ACC_016.csv": "d6c25326952259a822621e64fa53c022c4d0c9eaec149721c07446e7c69108e5",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/BVP_016.csv": "1c34adddbb1b346fa89ad8d6877d08c8f943e2f56a20de78dd438f730580dd29",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/Dexcom_016.csv": "79e5861107b3fd010694268bcd564ea9af5f434d0eda3c890495ff2e504851dc",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/EDA_016.csv": "7cd81438caf23260b3065e80940b115097215cd9df08f8811a7edae4f2183d02",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/Food_Log_016.csv": "1f197b2ee4a18b280d6b25422595a71772ae30be6841f6d69eae7bdb0a0af7c0",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/HR_016.csv": "9ce87045239a700badc95223f52ced93ac3c3d4e62c652c23b1f12077ebc9aa2",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/IBI_016.csv": "607efca3fb72613f8ee95461bda09f851af7700cff24ffe0d55bab6530039a59",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/016/TEMP_016.csv": "632a6b9bc9e73d098c52669b97d675e3bdad0eb1ed5fcd75e77aba9ec97b1c24",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/Demographics.csv": "995ece21fd29be689c67aee8fd22659dea6755a28c4f84e07c28605fef80b9ac",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/LICENSE.txt": "86c0ad300f6d380591298bc03652e30b81f65954bbf22435812bcfd46812ab06",
+      "big_ideas_v1.1.3/big-ideas-lab-glycemic-variability-and-wearable-device-data-1.1.3/SHA256SUMS.txt": "d2cd60ae6dd68e2848b06e9e50dc1f17699881121de5a7d6bd35f69210cfc3eb",
+      "cgmacros/CGMacros_dateshifted365.zip": "05c8b0e6f1a2757050aced55ce4bf6ab2ac9b30f2fd8ca193056812d9c621d4d",
+      "cgmacros/SHA256SUMS.txt": "c84420e6336997d3b1892cf5bebcb6223f41d1fd0528ff6eb1c360a8e167ffb7",
+      "d1namo/diabetes_subset_ecg_data.zip": "5b616db6113d132bf90df6d1157cff4853d9597eaedac49ea0e0df3a64028117",
+      "d1namo/diabetes_subset_pictures-glucose-food-insulin.zip": "89db2ac2dc915929514bae3eae06dcff3e3870d21b5ff4531f80d09eadb7101d",
+      "d1namo/diabetes_subset_sensor_data.zip": "cde5d99efe10108a4a5ca6f857caf92a4e7ace922a93e14908e2f7c34752eebe",
+      "d1namo/healthy_subset_ecg_data.zip": "87986745b53ec5c2c3677d510caaa778236a1309b01734e4e88970d2715b8d18",
+      "d1namo/healthy_subset_pictures-glucose-food.zip": "a58bf931b9ee059b968821773533444715d198d91e5db8f414d21e15e6fa82f5",
+      "d1namo/healthy_subset_sensor_data.zip": "8389d316e6ab7040605832bd5ea1096a1e72f43b4043d1561e6785a0a912b51e",
+      "d1namo/zenodo_manifest.tsv": "7ea6be7606861639e6e2e1ee49e0d29e1e188f62af2ccdf67b9ac75a90572d33",
+      "diatrend/ACCESS_REQUIRED.txt": "c071b038026470783033db74812d4cba595887d6864e4f53d9689dc9cc1eef56",
+      "hupa_ucm/README_DOWNLOAD.txt": "21731c302b9a34a02217a8a0a8d4160427b02ae1cfaa66c4ede96b3c2d2fb21e",
+      "mhealth/mhealth+dataset.zip": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+      "ohiot1dm/ACCESS_REQUIRED.txt": "3dccb8ca4313f1a2506bd0e1e632ce64ffafd50f7391a43ab62c72a88cda294e",
+      "physiocgm_remaining/c1s01_raw.zip": "cb64315ec17b751b2e2616b35ff4b59d422766e391f1263115a7f2cefdfb0f38",
+      "physiocgm_remaining/c1s02_raw(1).zip": "1dc9fa2715442c5855d9e7672aadcb31b9b3c0faea9f170383cdb516babe809d",
+      "physiocgm_remaining/c1s03_raw.zip": "5a58a7d9d10e4fbe139757f3e2ac6ad629b560aec6538c2991c6c816592d5740",
+      "physiocgm_remaining/c1s04_raw.zip": "c0654223400558b9b1aa1c29f137f372ee70866f2e29c184173184fa9aaa7a34",
+      "physiocgm_remaining/c1s05_raw.zip": "9a546fde6a3efbea107769d6467ad8e9de1aa3bdd37229191f36545989d35cfa",
+      "physiocgm_remaining/c2s01_raw.zip": "631aa466340248f10cb0e6e6d674bb1f6d13cb3e7ec0743106d9dfd3b597e9e1",
+      "physiocgm_remaining/c2s02_raw.zip": "629e78b57dcf9a33054c79853f4a5117385e6c8335f273ab727ba0e7baa01517",
+      "physiocgm_remaining/c2s03_raw.zip": "c60e3c45df0e061e7901b84cb308149264301f946fa8483f7fae98d5599d163b",
+      "physiocgm_remaining/c2s04_raw.zip": "61fc69bab6ae12f19e164e7f573c0b9012b5f820be8f4de17f2e6e159c6249dc",
+      "physiocgm_remaining/c2s05_raw.zip": "b8189320cde4c59de77be2aae1edff1234b0fe2102c318d3144eaa997a49da80",
+      "physiocgm_remaining/physiocgm_v2_manifest.tsv": "42ff6af8934d1cee37c7762c135fb1a72e7c6af876e7097a15d7c8b90cf5287a",
+      "physiocgm_remaining/remaining_raw_urls.txt": "06ad2d528998d8a407a17c7b8f9d6680fc4cfb5f820629b2ebea7e5d7cb9c98b",
+      "ppg-dalia/ppg_dalia_car_driving_data.mat": "2d5e1ce2f3baf54e09cd0ae35366b54cd2ced0b03b6f9af12e63e4cc31824bc5",
+      "ppg-dalia/ppg_dalia_cycling_data.mat": "e78e3dc06ad5ab7baa080c38e6163decd27bfba5e0cb5340eb182bcc61af76f4",
+      "ppg-dalia/ppg_dalia_lunch_break_data.mat": "b88193d58b4f718b86d6eaae6adc91d9ad4bc17de74e1cf18bbae8faef10b84f",
+      "ppg-dalia/ppg_dalia_sitting_data.mat": "bc1156ab6e52da2a5698d0b48184b46ac936389f8e7a08a55dc9fb5954b10d55",
+      "ppg-dalia/ppg_dalia_stair_climbing_data.mat": "9bb57b8fbe91c37c1485627a49df7bef1921fb5a281c6dafe5c776ce003bdf23",
+      "ppg-dalia/ppg_dalia_table_soccer_data.mat": "5f6f1e6ccc9f0931080b62cff060603f7078af28d824754aa998d45d24533a50",
+      "ppg-dalia/ppg_dalia_walking_data.mat": "bc6dd296786c5caf88bdd55c7d997533a1f2e39c9b8f5de7b176accfedafe9e1",
+      "ppg-dalia/ppg_dalia_working_data.mat": "f22a5f055f4554c897490355c179de3171c52848c50c9b298fbcfd98fb277622"
+    },
+    "seed": 0,
+    "timestamp": "2026-10-03T05:54:58.602142+00:00",
+    "tool_versions": {
+      "PyYAML": "6.0.3",
+      "python": "3.14.6"
+    }
+  },
+  "raw_root": "/home/argus/Documents/PES_EARLY/ProJ/MAIN_PROJ/Yag_Vi/data/raw",
+  "schema_version": 1
+}

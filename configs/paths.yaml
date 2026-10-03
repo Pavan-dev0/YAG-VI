@@ -1,0 +1,9 @@
+raw_root: data/raw
+interim_root: data/interim
+canonical_root: data/canonical
+splits_root: data/splits
+corpus_root: data/corpus
+manifests_root: data/manifests
+reports_root: reports
+runs_root: runs
+checkpoints_root: checkpoints
