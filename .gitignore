@@ -1,0 +1,84 @@
+# YAG-VI
+
+# ==============================
+# Raw datasets — NEVER commit
+# ==============================
+data/raw/
+data/**/*.zip
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.7z
+
+# ==============================
+# Large generated data
+# ==============================
+data/interim/
+data/canonical/
+data/corpus/
+
+# ==============================
+# Model checkpoints / weights
+# ==============================
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# ==============================
+# Experiment outputs
+# ==============================
+runs/
+wandb/
+mlruns/
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE / OS
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.log
+
+# ==============================
+# Wokwi build artifacts
+# ==============================
+wokwi/build/
+wokwi/*.bin
+wokwi/*.elf
+wokwi/*.map
+wokwi/bin/
