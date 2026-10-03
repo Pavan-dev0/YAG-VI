@@ -106,7 +106,10 @@ def _sample_arrays(lines: list[bytes], delimiter: str, has_header: bool) -> tupl
     if delimiter == "whitespace":
         array = np.genfromtxt(io.StringIO(text), dtype=str, autostrip=True, invalid_raise=False)
     else:
-        array = np.genfromtxt(io.StringIO(text), delimiter=delimiter, dtype=str, autostrip=True, invalid_raise=False)
+        # genfromtxt does not honor CSV quote semantics; an embedded comma in a
+        # meal description can otherwise fabricate columns and corrupt samples.
+        array = np.loadtxt(io.StringIO(text), delimiter=delimiter, dtype=str,
+                           quotechar='"', comments=None, ndmin=2)
     if np.size(array) == 0:
         return [], np.empty((0, 0), dtype=object)
     array = np.atleast_2d(array)
@@ -245,6 +248,46 @@ def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
     index = next((i for i, name in enumerate(normalized) if "time" in name or "timestamp" in name), None)
     if index is not None and index < values.shape[1]:
         col = np.char.strip(values[:, index].astype(str))
+        # Calendar timestamps are common in glucose/wearable exports; treat
+        # these as absolute calendar fields, but do not assign a timezone.
+        datetime_formats = (
+            "%Y-%m-%d %H:%M:%S.%f%z", "%Y-%m-%d %H:%M:%S%z",
+            "%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%S%z",
+            "%Y-%m-%d %H:%M:%S.%f", "%Y-%m-%d %H:%M:%S",
+            "%Y-%m-%dT%H:%M:%S.%f", "%Y-%m-%dT%H:%M:%S",
+            "%m/%d/%Y %H:%M:%S", "%m/%d/%Y %H:%M:%S.%f",
+            "%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S.%f",
+        )
+        parse_format = None
+        if col.size:
+            first_value = str(col[0]).strip()
+            for candidate in datetime_formats:
+                try:
+                    datetime.strptime(first_value, candidate)
+                    parse_format = candidate
+                    break
+                except ValueError:
+                    continue
+        if parse_format is not None:
+            try:
+                parsed = np.asarray(col.tolist(), dtype="datetime64[ns]")
+                parsed_ns = parsed.astype("int64")
+                deltas = np.diff(parsed_ns).astype(np.float64) / 1_000_000_000
+                if segment_starts:
+                    deltas[np.asarray([start - 1 for start in segment_starts if start > 0], dtype=int)] = np.nan
+                deltas = deltas[np.isfinite(deltas)]
+                positive = deltas[deltas > 0]
+                interval = float(np.median(positive)) if positive.size else None
+                duration = float((parsed[-1] - parsed[0]).astype("timedelta64[ns]").astype("int64") / 1e9) if len(parsed) > 1 else None
+                return {"column": headers[index], "convention": "absolute calendar timestamp",
+                        "parse_format": parse_format, "timezone": "unspecified",
+                        "modal_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                        "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
+                        "duration_seconds": tagged(duration, "sampled(timestamp rows)"),
+                        "gap_count": tagged(int(np.sum(deltas > 1.5 * interval)) if interval else 0,
+                                            "sampled(timestamp rows)")}
+            except (ValueError, TypeError, OverflowError):
+                pass
         try:
             numeric = col.astype(float)
             deltas = np.diff(numeric)
@@ -544,21 +587,25 @@ def _report_markdown(audit: Mapping[str, Any]) -> str:
     return "# " + audit["dataset_id"].upper() + " — A2a audit\n\n```json\n" + json.dumps(audit, ensure_ascii=False, indent=2, sort_keys=True) + "\n```\n"
 
 
-def _valid_done(marker: Path, report: Path, manifest_hash: str) -> bool:
+def _valid_done(marker: Path, report: Path, manifest_hash: str,
+                code_version: str = CODE_VERSION) -> bool:
     try:
         done = json.loads(marker.read_text(encoding="utf-8"))
-        return report.is_file() and done == {"dataset_manifest_hash": manifest_hash, "audit_code_version": CODE_VERSION}
+        return report.is_file() and done == {"dataset_manifest_hash": manifest_hash, "audit_code_version": code_version}
     except (OSError, json.JSONDecodeError):
         return False
 
 
 def execute_resumable(jobs: list[tuple[str, str]], worker: Callable[[str], dict[str, Any]],
-                      output_dir: Path, raw_root: Path, workers: int = 1) -> tuple[list[dict[str, Any]], list[str]]:
+                      output_dir: Path, raw_root: Path, workers: int = 1,
+                      filename_by_dataset: Mapping[str, str] | None = None,
+                      code_version: str = CODE_VERSION) -> tuple[list[dict[str, Any]], list[str]]:
     """Run pending jobs as completed and persist each result before accepting the next."""
     pending, results, skipped = [], [], []
     for dataset_id, digest in jobs:
-        report, marker = output_dir / f"{dataset_id.upper()}.json", output_dir / f"{dataset_id.upper()}.done.json"
-        if _valid_done(marker, report, digest):
+        stem = (filename_by_dataset or {}).get(dataset_id, dataset_id.upper())
+        report, marker = output_dir / f"{stem}.json", output_dir / f"{stem}.done.json"
+        if _valid_done(marker, report, digest, code_version):
             results.append(json.loads(report.read_text(encoding="utf-8")))
             skipped.append(dataset_id)
         else:
@@ -574,7 +621,7 @@ def execute_resumable(jobs: list[tuple[str, str]], worker: Callable[[str], dict[
                 result = {"dataset_id": dataset_id, "status": "failed", "traceback": traceback.format_exc()}
             _atomic_json(report, result, raw_root)
             if result.get("status") == "complete":
-                _atomic_json(marker, {"dataset_manifest_hash": digest, "audit_code_version": CODE_VERSION}, raw_root)
+                _atomic_json(marker, {"dataset_manifest_hash": digest, "audit_code_version": code_version}, raw_root)
             results.append(result)
     return results, skipped
 

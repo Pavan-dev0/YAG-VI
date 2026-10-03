@@ -49,6 +49,17 @@ def test_split_date_time_crosses_midnight_and_records_format() -> None:
     assert summary["monotonic"] == {"value": True, "depth": "sampled(timestamp rows)"}
 
 
+def test_iso_timestamp_column_reports_sampled_rate() -> None:
+    summary = _timestamp_summary(
+        ["Timestamp", "Glucose"],
+        np.array([["2024-01-01 00:00:00", "100"], ["2024-01-01 00:00:05", "101"]]),
+        ",",
+    )
+    assert summary["convention"] == "absolute calendar timestamp"
+    assert summary["parse_format"] == "%Y-%m-%d %H:%M:%S"
+    assert summary["rate_hz"] == {"value": 0.2, "depth": "sampled(timestamp rows)"}
+
+
 def test_compressed_member_counts_rows_and_decompresses_once(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     archive_path = tmp_path / "fixture.zip"
     content = b"Timestamp,Value\n0,1\n1,2\n2,3"
