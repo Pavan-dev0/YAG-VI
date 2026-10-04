@@ -1,5 +1,1504 @@
 {
-  "audit_code_version": "a2d-big-ideas-framework-2",
+  "a2e_task0": {
+    "depth": "computed from exact stored row counts and sampled verified rates",
+    "difference_definition": "interval-overlap hours minus whole-stream data-bearing hours; this subtraction does not localize rows inside the overlap interval",
+    "label": "data-bearing hours: exact rows / verified rate",
+    "participant_rows": [
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/839)",
+          "value": 176.18427083333333
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-02-22 17:56:03.843750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/839)",
+          "value": 40.31322916666667
+        },
+        "acc_rate_sample_depth": "sampled(4/839)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-02-13 15:28:50.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1306)",
+          "value": 176.18419270833334
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-02-22 17:56:03.781250"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1306)",
+          "value": 40.31330729166666
+        },
+        "bvp_rate_sample_depth": "sampled(4/1306)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-02-13 15:28:50.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/90)",
+          "value": 176.18375
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/90)",
+          "value": 40.31375
+        },
+        "eda_rate_sample_depth": "sampled(4/90)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 216.4975
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 216.4975
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 216.4975
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 216.4975
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 216.4975
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-02-22T17:53:23"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-02-13T17:23:32"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 216.4975
+        },
+        "participant": "001",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/75)",
+          "value": 176.18333333333334
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/75)",
+          "value": 40.314166666666665
+        },
+        "temp_rate_sample_depth": "sampled(4/75)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/849)",
+          "value": 174.93255208333332
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-02-29 12:45:10.593750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/849)",
+          "value": 15.56411458333335
+        },
+        "acc_rate_sample_depth": "sampled(4/849)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-02-21 09:19:06.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1311)",
+          "value": 174.93260850694443
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-02-29 12:45:10.640625"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1311)",
+          "value": 15.564058159722236
+        },
+        "bvp_rate_sample_depth": "sampled(4/1311)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-02-21 09:19:06.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/89)",
+          "value": 174.93208333333334
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/89)",
+          "value": 15.564583333333331
+        },
+        "eda_rate_sample_depth": "sampled(4/89)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.49666666666667
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 190.49666666666667
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.49666666666667
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 190.49666666666667
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.49666666666667
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-02-29T09:38:24"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-02-21T11:08:36"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.49666666666667
+        },
+        "participant": "002",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/75)",
+          "value": 174.93
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/75)",
+          "value": 15.566666666666663
+        },
+        "temp_rate_sample_depth": "sampled(4/75)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/561)",
+          "value": 115.93489583333333
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-01 11:34:36.468750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/561)",
+          "value": 69.48051215277779
+        },
+        "acc_rate_sample_depth": "sampled(4/561)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-02-22 18:09:41.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/877)",
+          "value": 115.93498697916667
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-01 11:34:36.484375"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/877)",
+          "value": 69.48042534722222
+        },
+        "bvp_rate_sample_depth": "sampled(4/877)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-02-22 18:09:41.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/59)",
+          "value": 115.93375
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/59)",
+          "value": 69.4815972222222
+        },
+        "eda_rate_sample_depth": "sampled(4/59)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 185.41540798611112
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 185.41540798611112
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 185.4154123263889
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 185.4154123263889
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 185.4153472222222
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-01T11:36:31"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-02-22T10:51:44"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 185.41520833333334
+        },
+        "participant": "003",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/50)",
+          "value": 115.93333333333334
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/50)",
+          "value": 69.481875
+        },
+        "temp_rate_sample_depth": "sampled(4/50)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/610)",
+          "value": 124.90484375
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-06 11:38:02.156250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/610)",
+          "value": 63.09126736111111
+        },
+        "acc_rate_sample_depth": "sampled(4/610)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-02-27 08:37:22.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/925)",
+          "value": 124.90476128472223
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-06 11:38:02.171875"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/925)",
+          "value": 63.09134982638888
+        },
+        "bvp_rate_sample_depth": "sampled(4/925)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-02-27 08:37:22.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/64)",
+          "value": 124.90291666666667
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/64)",
+          "value": 63.093194444444435
+        },
+        "eda_rate_sample_depth": "sampled(4/64)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 187.9961111111111
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 187.9961111111111
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 187.9961111111111
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 187.9961111111111
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 187.9961111111111
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-06T06:51:06"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-02-27T10:51:20"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 187.9961111111111
+        },
+        "participant": "004",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/54)",
+          "value": 124.90222222222222
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/54)",
+          "value": 63.093888888888884
+        },
+        "temp_rate_sample_depth": "sampled(4/54)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/967)",
+          "value": 202.40494791666666
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-07 14:36:02.781250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/967)",
+          "value": 11.795885416666664
+        },
+        "acc_rate_sample_depth": "sampled(4/967)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-02-27 13:34:02.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1539)",
+          "value": 202.40477430555555
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-07 14:36:02.718750"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1539)",
+          "value": 11.796059027777773
+        },
+        "bvp_rate_sample_depth": "sampled(4/1539)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-02-27 13:34:02.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/102)",
+          "value": 202.40416666666667
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/102)",
+          "value": 11.796666666666653
+        },
+        "eda_rate_sample_depth": "sampled(4/102)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 214.20083333333332
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 214.20083333333332
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 214.20083333333332
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 214.20083333333332
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 214.20083333333332
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-07T11:46:05"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-02-27T13:30:13"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 214.20083333333332
+        },
+        "participant": "005",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/87)",
+          "value": 202.40222222222224
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/87)",
+          "value": 11.798611111111086
+        },
+        "temp_rate_sample_depth": "sampled(4/87)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/663)",
+          "value": 138.88989583333333
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-09 10:00:33.843750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/663)",
+          "value": 98.27038194444444
+        },
+        "acc_rate_sample_depth": "sampled(4/663)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-02-28 10:18:28.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1033)",
+          "value": 138.88984809027778
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-09 10:00:33.953125"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1033)",
+          "value": 98.27042968749998
+        },
+        "bvp_rate_sample_depth": "sampled(4/1033)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-02-28 10:18:28.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/70)",
+          "value": 138.88916666666665
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/70)",
+          "value": 98.27111111111111
+        },
+        "eda_rate_sample_depth": "sampled(4/70)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.16027777777776
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 237.16027777777776
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.16027777777776
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 237.16027777777776
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.16027777777776
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-09T09:27:51"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-02-28T12:18:14"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.16027777777776
+        },
+        "participant": "006",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/60)",
+          "value": 138.88888888888889
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/60)",
+          "value": 98.27138888888888
+        },
+        "temp_rate_sample_depth": "sampled(4/60)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/862)",
+          "value": 180.22479166666668
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-22 11:09:51.031250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/862)",
+          "value": 10.185763888888886
+        },
+        "acc_rate_sample_depth": "sampled(4/862)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-03-14 10:24:28.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1364)",
+          "value": 180.22483072916665
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-22 11:09:51.109375"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1364)",
+          "value": 10.185724826388906
+        },
+        "bvp_rate_sample_depth": "sampled(4/1364)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-03-14 10:24:28.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/91)",
+          "value": 180.22375
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/91)",
+          "value": 10.186805555555566
+        },
+        "eda_rate_sample_depth": "sampled(4/91)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.41055555555556
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 190.41055555555556
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.41055555555556
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 190.41055555555556
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.41055555555556
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-22T11:06:57"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-03-14T12:42:19"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 190.41055555555556
+        },
+        "participant": "007",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/77)",
+          "value": 180.2211111111111
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/77)",
+          "value": 10.189444444444462
+        },
+        "temp_rate_sample_depth": "sampled(4/77)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/886)",
+          "value": 185.03421875
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-23 11:45:04.593750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/886)",
+          "value": 28.54300347222221
+        },
+        "acc_rate_sample_depth": "sampled(4/886)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-03-14 12:20:47.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1370)",
+          "value": 185.03403645833333
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-23 11:45:04.500000"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1370)",
+          "value": 28.543185763888886
+        },
+        "bvp_rate_sample_depth": "sampled(4/1370)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-03-14 12:20:47.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/94)",
+          "value": 185.03333333333333
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/94)",
+          "value": 28.543888888888887
+        },
+        "eda_rate_sample_depth": "sampled(4/94)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 213.57722222222222
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 213.57722222222222
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 213.57722222222222
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 213.57722222222222
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 213.57722222222222
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-23T11:39:31"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-03-14T14:04:53"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 213.57722222222222
+        },
+        "participant": "008",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/79)",
+          "value": 185.03222222222223
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/79)",
+          "value": 28.544999999999987
+        },
+        "temp_rate_sample_depth": "sampled(4/79)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/857)",
+          "value": 176.265625
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-29 10:59:05.281250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/857)",
+          "value": 15.855008680555557
+        },
+        "acc_rate_sample_depth": "sampled(4/857)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-03-21 08:41:26.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1330)",
+          "value": 176.2656423611111
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-29 10:59:05.421875"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1330)",
+          "value": 15.85503038194446
+        },
+        "bvp_rate_sample_depth": "sampled(4/1330)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-03-21 08:41:26.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/89)",
+          "value": 176.265
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/89)",
+          "value": 15.855625000000003
+        },
+        "eda_rate_sample_depth": "sampled(4/89)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 192.12063368055556
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 192.12063368055556
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 192.12067274305556
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 192.12067274305556
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 192.120625
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-29T11:01:41"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-03-21T10:51:51"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 192.12020833333332
+        },
+        "participant": "009",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/75)",
+          "value": 176.26444444444445
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/75)",
+          "value": 15.855763888888873
+        },
+        "temp_rate_sample_depth": "sampled(4/75)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/878)",
+          "value": 181.03546875
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-03-30 09:36:11.406250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/878)",
+          "value": 8.877031249999987
+        },
+        "acc_rate_sample_depth": "sampled(4/878)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-03-22 10:06:55.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1369)",
+          "value": 181.03546006944444
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-03-30 09:36:11.406250"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1369)",
+          "value": 8.877039930555554
+        },
+        "bvp_rate_sample_depth": "sampled(4/1369)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-03-22 10:06:55.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/92)",
+          "value": 181.03458333333333
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/92)",
+          "value": 8.877916666666664
+        },
+        "eda_rate_sample_depth": "sampled(4/92)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 189.9125
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 189.9125
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 189.9125
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 189.9125
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 189.9125
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-03-30T09:19:02"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-03-22T11:24:17"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 189.9125
+        },
+        "participant": "010",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/77)",
+          "value": 181.03333333333333
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/77)",
+          "value": 8.879166666666663
+        },
+        "temp_rate_sample_depth": "sampled(4/77)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/878)",
+          "value": 183.62609375
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-04-16 10:13:47.656250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/878)",
+          "value": 54.2852951388889
+        },
+        "acc_rate_sample_depth": "sampled(4/878)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-04-06 08:24:55.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1383)",
+          "value": 183.62609375
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-04-16 10:13:47.609375"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1383)",
+          "value": 54.2852951388889
+        },
+        "bvp_rate_sample_depth": "sampled(4/1383)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-04-06 08:24:55.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/94)",
+          "value": 183.625
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/94)",
+          "value": 54.286388888888894
+        },
+        "eda_rate_sample_depth": "sampled(4/94)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.9113888888889
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 237.9113888888889
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.9113888888889
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 237.9113888888889
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.9113888888889
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-04-16T07:20:51"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-04-06T09:26:10"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 237.9113888888889
+        },
+        "participant": "011",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/79)",
+          "value": 183.6238888888889
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/79)",
+          "value": 54.287499999999994
+        },
+        "temp_rate_sample_depth": "sampled(4/79)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/806)",
+          "value": 166.11052083333334
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-05-11 10:30:29.218750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/806)",
+          "value": 17.55225694444445
+        },
+        "acc_rate_sample_depth": "sampled(4/806)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-05-03 16:41:52.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1258)",
+          "value": 166.11055121527778
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-05-11 10:30:29.250000"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1258)",
+          "value": 17.55222656250001
+        },
+        "bvp_rate_sample_depth": "sampled(4/1258)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-05-03 16:41:52.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/83)",
+          "value": 166.11
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/83)",
+          "value": 17.552777777777777
+        },
+        "eda_rate_sample_depth": "sampled(4/83)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 183.6627777777778
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 183.6627777777778
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 183.6627777777778
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 183.6627777777778
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 183.6627777777778
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-05-11T09:31:59"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-05-03T17:52:13"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 183.6627777777778
+        },
+        "participant": "012",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/71)",
+          "value": 166.10944444444445
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/71)",
+          "value": 17.55333333333334
+        },
+        "temp_rate_sample_depth": "sampled(4/71)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/934)",
+          "value": 194.11161458333333
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-06-06 00:54:50.218750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/934)",
+          "value": -29.28300347222222
+        },
+        "acc_rate_sample_depth": "sampled(4/934)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-05-28 13:58:58.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1461)",
+          "value": 194.1117578125
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-06-06 00:54:50.343750"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1461)",
+          "value": -29.283146701388887
+        },
+        "bvp_rate_sample_depth": "sampled(4/1461)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-05-28 13:58:58.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/101)",
+          "value": 194.11083333333335
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/101)",
+          "value": -29.28222222222223
+        },
+        "eda_rate_sample_depth": "sampled(4/101)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 164.82861111111112
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 164.82861111111112
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 164.82861111111112
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 164.82861111111112
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 164.82861111111112
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-06-04T12:11:40"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-05-28T15:21:57"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 164.82861111111112
+        },
+        "participant": "013",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/83)",
+          "value": 194.11
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/83)",
+          "value": -29.2813888888889
+        },
+        "temp_rate_sample_depth": "sampled(4/83)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/635)",
+          "value": 131.23333333333332
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-06-13 12:56:17.718750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/635)",
+          "value": 25.24861111111113
+        },
+        "acc_rate_sample_depth": "sampled(4/635)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-06-06 22:34:01.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/994)",
+          "value": 131.23315104166667
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-06-13 12:56:17.750000"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/994)",
+          "value": 25.24879340277778
+        },
+        "bvp_rate_sample_depth": "sampled(4/994)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-06-06 22:34:01.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/66)",
+          "value": 131.23291666666665
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/66)",
+          "value": 25.249027777777798
+        },
+        "eda_rate_sample_depth": "sampled(4/66)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 156.48194444444445
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 156.48194444444445
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 156.48194444444445
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 156.48194444444445
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 156.48194444444445
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-06-13T11:02:56"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-06-05T16:28:10"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 156.48194444444445
+        },
+        "participant": "014",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/56)",
+          "value": 131.23222222222222
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/56)",
+          "value": 25.249722222222232
+        },
+        "temp_rate_sample_depth": "sampled(4/56)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/580)",
+          "value": 121.26567708333333
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-07-25 11:05:06.906250"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/580)",
+          "value": -93.310703125
+        },
+        "acc_rate_sample_depth": "sampled(4/580)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-07-24 07:07:49.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/912)",
+          "value": 121.26573784722223
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-07-25 11:05:06.953125"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/912)",
+          "value": -93.31075086798933
+        },
+        "bvp_rate_sample_depth": "sampled(4/912)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-07-24 07:07:49.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/61)",
+          "value": 121.265
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/61)",
+          "value": -93.31034722222222
+        },
+        "eda_rate_sample_depth": "sampled(4/61)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 27.954973958333333
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 27.954973958333333
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 27.954986979232896
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 27.954986979232896
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 27.954652777777778
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-07-27T10:38:46"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-07-19T17:33:52"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 27.954930555555556
+        },
+        "participant": "015",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/52)",
+          "value": 121.265
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/52)",
+          "value": -93.31006944444445
+        },
+        "temp_rate_sample_depth": "sampled(4/52)",
+        "time_convention": "local timestamp with no zone"
+      },
+      {
+        "acc_data_bearing_hours": {
+          "depth": "sampled(4/738)",
+          "value": 155.0415625
+        },
+        "acc_end": {
+          "depth": "exact",
+          "value": "2020-07-23 22:25:41.218750"
+        },
+        "acc_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/738)",
+          "value": 24.662942708333333
+        },
+        "acc_rate_sample_depth": "sampled(4/738)",
+        "acc_start": {
+          "depth": "exact",
+          "value": "2020-07-16 09:29:03.000000"
+        },
+        "bvp_data_bearing_hours": {
+          "depth": "sampled(4/1169)",
+          "value": 155.04165798611112
+        },
+        "bvp_end": {
+          "depth": "exact",
+          "value": "2020-07-23 22:25:41.296875"
+        },
+        "bvp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/1169)",
+          "value": 24.662868923611114
+        },
+        "bvp_rate_sample_depth": "sampled(4/1169)",
+        "bvp_start": {
+          "depth": "exact",
+          "value": "2020-07-16 09:29:03.000000"
+        },
+        "depth": "derived; ignores internal gaps",
+        "eda_data_bearing_hours": {
+          "depth": "sampled(4/79)",
+          "value": 155.04125
+        },
+        "eda_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/79)",
+          "value": 24.66298611111111
+        },
+        "eda_rate_sample_depth": "sampled(4/79)",
+        "glucose_acc_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 179.70450520833333
+        },
+        "glucose_acc_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 179.70450520833333
+        },
+        "glucose_bvp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 179.70452690972223
+        },
+        "glucose_bvp_overlap_hours": {
+          "depth": "derived; ignores internal gaps",
+          "value": 179.70452690972223
+        },
+        "glucose_eda_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 179.7042361111111
+        },
+        "glucose_end": {
+          "depth": "exact",
+          "value": "2020-07-24T10:18:05"
+        },
+        "glucose_start": {
+          "depth": "exact",
+          "value": "2020-07-16T10:43:25"
+        },
+        "glucose_temp_interval_overlap_hours": {
+          "depth": "derived; upper bound ignores internal gaps; naive local clock",
+          "value": 179.704375
+        },
+        "participant": "016",
+        "temp_data_bearing_hours": {
+          "depth": "sampled(4/66)",
+          "value": 155.04055555555556
+        },
+        "temp_overlap_minus_data_bearing_hours": {
+          "depth": "sampled(4/66)",
+          "value": 24.663819444444442
+        },
+        "temp_rate_sample_depth": "sampled(4/66)",
+        "time_convention": "local timestamp with no zone"
+      }
+    ],
+    "rates_hz": {
+      "ACC": {
+        "depth": "sampled(64/12543)",
+        "value": 32.0
+      },
+      "BVP": {
+        "depth": "sampled(64/19601)",
+        "value": 64.0
+      },
+      "EDA": {
+        "depth": "sampled(64/1324)",
+        "value": 4.0
+      },
+      "TEMP": {
+        "depth": "sampled(64/1116)",
+        "value": 4.0
+      }
+    },
+    "totals": {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(64/12543)",
+        "value": 2607.2003125
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(64/12543)",
+        "value": 361.13159722222224
+      },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(64/19601)",
+        "value": 2607.2000911458335
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(64/19601)",
+        "value": 361.13189670145516
+      },
+      "eda_data_bearing_hours": {
+        "depth": "sampled(64/1324)",
+        "value": 2607.1875
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(64/1324)",
+        "value": 361.14374999999995
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "exact",
+        "value": 2968.331909722222
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "exact",
+        "value": 2968.3319878472885
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "exact",
+        "value": 2968.33125
+      },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "exact",
+        "value": 2968.331111111111
+      },
+      "temp_data_bearing_hours": {
+        "depth": "sampled(64/1116)",
+        "value": 2607.1722222222224
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(64/1116)",
+        "value": 361.15888888888884
+      }
+    }
+  },
+  "audit_code_version": "a2e-task0-addendum-1",
   "audited_source": "extracted directory only",
   "dataset_id": "big_ideas_v1_1_3",
   "dataset_manifest_hash": "09a78c066b50846a4b336d0e103de2f23a43b978a6157e4f67c6c1641458f745",
@@ -3565,29 +5064,65 @@
   },
   "overlap_rows": [
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.18427083333333
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-02-22 17:56:03.843750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 40.31322916666667
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-02-13 15:28:50.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.18419270833334
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-02-22 17:56:03.781250"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 40.31330729166666
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-02-13 15:28:50.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.18375
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 40.31375
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 216.4975
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 216.4975
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 216.4975
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 216.4975
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 216.4975
       },
       "glucose_end": {
@@ -3598,33 +5133,81 @@
         "depth": "exact",
         "value": "2020-02-13T17:23:32"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 216.4975
+      },
       "participant": "001",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.18333333333334
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 40.314166666666665
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 174.93255208333332
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-02-29 12:45:10.593750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.56411458333335
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-02-21 09:19:06.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 174.93260850694443
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-02-29 12:45:10.640625"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.564058159722236
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-02-21 09:19:06.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 174.93208333333334
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.564583333333331
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 190.49666666666667
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 190.49666666666667
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 190.49666666666667
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 190.49666666666667
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 190.49666666666667
       },
       "glucose_end": {
@@ -3635,34 +5218,82 @@
         "depth": "exact",
         "value": "2020-02-21T11:08:36"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 190.49666666666667
+      },
       "participant": "002",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 174.93
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.566666666666663
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 115.93489583333333
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-01 11:34:36.468750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 69.48051215277779
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-02-22 18:09:41.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 115.93498697916667
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-01 11:34:36.484375"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 69.48042534722222
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-02-22 18:09:41.000000"
       },
-      "depth": "derived; ignores internal gaps",
-      "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 115.93375
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 69.4815972222222
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 185.41540798611112
       },
-      "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "glucose_acc_overlap_hours": {
+        "depth": "exact",
+        "value": 185.41540798611112
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 185.4154123263889
+      },
+      "glucose_bvp_overlap_hours": {
+        "depth": "exact",
+        "value": 185.4154123263889
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 185.4153472222222
       },
       "glucose_end": {
         "depth": "exact",
@@ -3672,33 +5303,81 @@
         "depth": "exact",
         "value": "2020-02-22T10:51:44"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 185.41520833333334
+      },
       "participant": "003",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 115.93333333333334
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 69.481875
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 124.90484375
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-06 11:38:02.156250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 63.09126736111111
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-02-27 08:37:22.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 124.90476128472223
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-06 11:38:02.171875"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 63.09134982638888
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-02-27 08:37:22.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 124.90291666666667
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 63.093194444444435
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 187.9961111111111
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 187.9961111111111
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 187.9961111111111
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 187.9961111111111
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 187.9961111111111
       },
       "glucose_end": {
@@ -3709,33 +5388,81 @@
         "depth": "exact",
         "value": "2020-02-27T10:51:20"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 187.9961111111111
+      },
       "participant": "004",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 124.90222222222222
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 63.093888888888884
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 202.40494791666666
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-07 14:36:02.781250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 11.795885416666664
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-02-27 13:34:02.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 202.40477430555555
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-07 14:36:02.718750"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 11.796059027777773
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-02-27 13:34:02.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 202.40416666666667
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 11.796666666666653
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 214.20083333333332
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 214.20083333333332
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 214.20083333333332
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 214.20083333333332
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 214.20083333333332
       },
       "glucose_end": {
@@ -3746,33 +5473,81 @@
         "depth": "exact",
         "value": "2020-02-27T13:30:13"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 214.20083333333332
+      },
       "participant": "005",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 202.40222222222224
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 11.798611111111086
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 138.88989583333333
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-09 10:00:33.843750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 98.27038194444444
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-02-28 10:18:28.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 138.88984809027778
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-09 10:00:33.953125"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 98.27042968749998
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-02-28 10:18:28.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 138.88916666666665
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 98.27111111111111
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 237.16027777777776
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 237.16027777777776
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 237.16027777777776
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 237.16027777777776
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 237.16027777777776
       },
       "glucose_end": {
@@ -3783,33 +5558,81 @@
         "depth": "exact",
         "value": "2020-02-28T12:18:14"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 237.16027777777776
+      },
       "participant": "006",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 138.88888888888889
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 98.27138888888888
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 180.22479166666668
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-22 11:09:51.031250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 10.185763888888886
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-03-14 10:24:28.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 180.22483072916665
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-22 11:09:51.109375"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 10.185724826388906
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-03-14 10:24:28.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 180.22375
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 10.186805555555566
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 190.41055555555556
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 190.41055555555556
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 190.41055555555556
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 190.41055555555556
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 190.41055555555556
       },
       "glucose_end": {
@@ -3820,33 +5643,81 @@
         "depth": "exact",
         "value": "2020-03-14T12:42:19"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 190.41055555555556
+      },
       "participant": "007",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 180.2211111111111
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 10.189444444444462
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 185.03421875
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-23 11:45:04.593750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 28.54300347222221
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-03-14 12:20:47.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 185.03403645833333
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-23 11:45:04.500000"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 28.543185763888886
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-03-14 12:20:47.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 185.03333333333333
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 28.543888888888887
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 213.57722222222222
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 213.57722222222222
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 213.57722222222222
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 213.57722222222222
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 213.57722222222222
       },
       "glucose_end": {
@@ -3857,34 +5728,82 @@
         "depth": "exact",
         "value": "2020-03-14T14:04:53"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 213.57722222222222
+      },
       "participant": "008",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 185.03222222222223
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 28.544999999999987
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.265625
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-29 10:59:05.281250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.855008680555557
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-03-21 08:41:26.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.2656423611111
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-29 10:59:05.421875"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.85503038194446
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-03-21 08:41:26.000000"
       },
-      "depth": "derived; ignores internal gaps",
-      "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.265
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.855625000000003
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 192.12063368055556
       },
-      "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "glucose_acc_overlap_hours": {
+        "depth": "exact",
+        "value": 192.12063368055556
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 192.12067274305556
+      },
+      "glucose_bvp_overlap_hours": {
+        "depth": "exact",
+        "value": 192.12067274305556
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 192.120625
       },
       "glucose_end": {
         "depth": "exact",
@@ -3894,33 +5813,81 @@
         "depth": "exact",
         "value": "2020-03-21T10:51:51"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 192.12020833333332
+      },
       "participant": "009",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 176.26444444444445
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 15.855763888888873
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 181.03546875
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-03-30 09:36:11.406250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 8.877031249999987
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-03-22 10:06:55.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 181.03546006944444
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-03-30 09:36:11.406250"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 8.877039930555554
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-03-22 10:06:55.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 181.03458333333333
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 8.877916666666664
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 189.9125
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 189.9125
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 189.9125
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 189.9125
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 189.9125
       },
       "glucose_end": {
@@ -3931,33 +5898,81 @@
         "depth": "exact",
         "value": "2020-03-22T11:24:17"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 189.9125
+      },
       "participant": "010",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 181.03333333333333
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 8.879166666666663
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 183.62609375
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-04-16 10:13:47.656250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 54.2852951388889
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-04-06 08:24:55.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 183.62609375
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-04-16 10:13:47.609375"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 54.2852951388889
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-04-06 08:24:55.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 183.625
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 54.286388888888894
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 237.9113888888889
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 237.9113888888889
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 237.9113888888889
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 237.9113888888889
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 237.9113888888889
       },
       "glucose_end": {
@@ -3968,33 +5983,81 @@
         "depth": "exact",
         "value": "2020-04-06T09:26:10"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 237.9113888888889
+      },
       "participant": "011",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 183.6238888888889
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 54.287499999999994
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 166.11052083333334
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-05-11 10:30:29.218750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 17.55225694444445
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-05-03 16:41:52.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 166.11055121527778
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-05-11 10:30:29.250000"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 17.55222656250001
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-05-03 16:41:52.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 166.11
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 17.552777777777777
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 183.6627777777778
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 183.6627777777778
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 183.6627777777778
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 183.6627777777778
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 183.6627777777778
       },
       "glucose_end": {
@@ -4005,33 +6068,81 @@
         "depth": "exact",
         "value": "2020-05-03T17:52:13"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 183.6627777777778
+      },
       "participant": "012",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 166.10944444444445
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 17.55333333333334
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 194.11161458333333
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-06-06 00:54:50.218750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -29.28300347222222
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-05-28 13:58:58.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 194.1117578125
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-06-06 00:54:50.343750"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -29.283146701388887
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-05-28 13:58:58.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 194.11083333333335
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -29.28222222222223
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 164.82861111111112
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 164.82861111111112
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 164.82861111111112
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 164.82861111111112
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 164.82861111111112
       },
       "glucose_end": {
@@ -4042,33 +6153,81 @@
         "depth": "exact",
         "value": "2020-05-28T15:21:57"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 164.82861111111112
+      },
       "participant": "013",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 194.11
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -29.2813888888889
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 131.23333333333332
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-06-13 12:56:17.718750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 25.24861111111113
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-06-06 22:34:01.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 131.23315104166667
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-06-13 12:56:17.750000"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 25.24879340277778
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-06-06 22:34:01.000000"
       },
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 131.23291666666665
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 25.249027777777798
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 156.48194444444445
+      },
       "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 156.48194444444445
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 156.48194444444445
       },
       "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+        "depth": "exact",
+        "value": 156.48194444444445
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 156.48194444444445
       },
       "glucose_end": {
@@ -4079,34 +6238,82 @@
         "depth": "exact",
         "value": "2020-06-05T16:28:10"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 156.48194444444445
+      },
       "participant": "014",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 131.23222222222222
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 25.249722222222232
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 121.26567708333333
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-07-25 11:05:06.906250"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -93.310703125
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-07-24 07:07:49.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 121.26573784722223
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-07-25 11:05:06.953125"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -93.31075086798933
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-07-24 07:07:49.000000"
       },
-      "depth": "derived; ignores internal gaps",
-      "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 121.265
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -93.31034722222222
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 27.954973958333333
       },
-      "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "glucose_acc_overlap_hours": {
+        "depth": "exact",
+        "value": 27.954973958333333
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 27.954986979232896
+      },
+      "glucose_bvp_overlap_hours": {
+        "depth": "exact",
+        "value": 27.954986979232896
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 27.954652777777778
       },
       "glucose_end": {
         "depth": "exact",
@@ -4116,34 +6323,82 @@
         "depth": "exact",
         "value": "2020-07-19T17:33:52"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 27.954930555555556
+      },
       "participant": "015",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 121.265
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": -93.31006944444445
+      },
       "time_convention": "local timestamp with no zone"
     },
     {
+      "acc_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 155.0415625
+      },
       "acc_end": {
         "depth": "exact",
         "value": "2020-07-23 22:25:41.218750"
+      },
+      "acc_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 24.662942708333333
       },
       "acc_start": {
         "depth": "exact",
         "value": "2020-07-16 09:29:03.000000"
       },
+      "bvp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 155.04165798611112
+      },
       "bvp_end": {
         "depth": "exact",
         "value": "2020-07-23 22:25:41.296875"
+      },
+      "bvp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 24.662868923611114
       },
       "bvp_start": {
         "depth": "exact",
         "value": "2020-07-16 09:29:03.000000"
       },
-      "depth": "derived; ignores internal gaps",
-      "glucose_acc_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "depth": "exact",
+      "eda_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 155.04125
+      },
+      "eda_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 24.66298611111111
+      },
+      "glucose_acc_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 179.70450520833333
       },
-      "glucose_bvp_overlap_hours": {
-        "depth": "derived; ignores internal gaps",
+      "glucose_acc_overlap_hours": {
+        "depth": "exact",
+        "value": 179.70450520833333
+      },
+      "glucose_bvp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
         "value": 179.70452690972223
+      },
+      "glucose_bvp_overlap_hours": {
+        "depth": "exact",
+        "value": 179.70452690972223
+      },
+      "glucose_eda_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 179.7042361111111
       },
       "glucose_end": {
         "depth": "exact",
@@ -4153,17 +6408,29 @@
         "depth": "exact",
         "value": "2020-07-16T10:43:25"
       },
+      "glucose_temp_interval_overlap_hours": {
+        "depth": "derived; upper bound ignores internal gaps; naive local clock",
+        "value": 179.704375
+      },
       "participant": "016",
+      "temp_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 155.04055555555556
+      },
+      "temp_overlap_minus_data_bearing_hours": {
+        "depth": "sampled(verified timestamp-delta rate); exact stored rows",
+        "value": 24.663819444444442
+      },
       "time_convention": "local timestamp with no zone"
     }
   ],
   "overlap_totals": {
     "glucose_acc_overlap_hours": {
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
       "value": 2968.331909722222
     },
     "glucose_bvp_overlap_hours": {
-      "depth": "derived; ignores internal gaps",
+      "depth": "exact",
       "value": 2968.3319878472876
     }
   },

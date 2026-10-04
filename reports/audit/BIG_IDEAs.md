@@ -140,3 +140,83 @@ Waveform value ranges and non-finite fractions use seeded chunks only. No exhaus
 ## Participant failures
 
 []
+
+
+
+## A2e Task 0 addendum: data-bearing waveform hours
+
+Existing interval overlaps are **upper bound; ignores internal gaps; naive local clock**. The new data-bearing column is **data-bearing hours: exact rows / verified rate**. Row counts are exact in the stored A2d JSON; rates are sampled from timestamp deltas, so hours inherit sampled-rate depth. Difference is interval overlap minus whole-stream data-bearing hours; the stored counts do not localize rows within each overlap interval.
+
+| Participant | Stream | Interval overlap hours (upper bound; ignores internal gaps; naive local clock) | Data-bearing hours: exact rows / verified rate | Difference (overlap − data-bearing) | Depth |
+|---|---|---:|---:|---:|---|
+| 001 | BVP | 216.497500 | 176.184193 | 40.313307 | sampled(4/1306) |
+| 001 | ACC | 216.497500 | 176.184271 | 40.313229 | sampled(4/839) |
+| 001 | EDA | 216.497500 | 176.183750 | 40.313750 | sampled(4/90) |
+| 001 | TEMP | 216.497500 | 176.183333 | 40.314167 | sampled(4/75) |
+| 002 | BVP | 190.496667 | 174.932609 | 15.564058 | sampled(4/1311) |
+| 002 | ACC | 190.496667 | 174.932552 | 15.564115 | sampled(4/849) |
+| 002 | EDA | 190.496667 | 174.932083 | 15.564583 | sampled(4/89) |
+| 002 | TEMP | 190.496667 | 174.930000 | 15.566667 | sampled(4/75) |
+| 003 | BVP | 185.415412 | 115.934987 | 69.480425 | sampled(4/877) |
+| 003 | ACC | 185.415408 | 115.934896 | 69.480512 | sampled(4/561) |
+| 003 | EDA | 185.415347 | 115.933750 | 69.481597 | sampled(4/59) |
+| 003 | TEMP | 185.415208 | 115.933333 | 69.481875 | sampled(4/50) |
+| 004 | BVP | 187.996111 | 124.904761 | 63.091350 | sampled(4/925) |
+| 004 | ACC | 187.996111 | 124.904844 | 63.091267 | sampled(4/610) |
+| 004 | EDA | 187.996111 | 124.902917 | 63.093194 | sampled(4/64) |
+| 004 | TEMP | 187.996111 | 124.902222 | 63.093889 | sampled(4/54) |
+| 005 | BVP | 214.200833 | 202.404774 | 11.796059 | sampled(4/1539) |
+| 005 | ACC | 214.200833 | 202.404948 | 11.795885 | sampled(4/967) |
+| 005 | EDA | 214.200833 | 202.404167 | 11.796667 | sampled(4/102) |
+| 005 | TEMP | 214.200833 | 202.402222 | 11.798611 | sampled(4/87) |
+| 006 | BVP | 237.160278 | 138.889848 | 98.270430 | sampled(4/1033) |
+| 006 | ACC | 237.160278 | 138.889896 | 98.270382 | sampled(4/663) |
+| 006 | EDA | 237.160278 | 138.889167 | 98.271111 | sampled(4/70) |
+| 006 | TEMP | 237.160278 | 138.888889 | 98.271389 | sampled(4/60) |
+| 007 | BVP | 190.410556 | 180.224831 | 10.185725 | sampled(4/1364) |
+| 007 | ACC | 190.410556 | 180.224792 | 10.185764 | sampled(4/862) |
+| 007 | EDA | 190.410556 | 180.223750 | 10.186806 | sampled(4/91) |
+| 007 | TEMP | 190.410556 | 180.221111 | 10.189444 | sampled(4/77) |
+| 008 | BVP | 213.577222 | 185.034036 | 28.543186 | sampled(4/1370) |
+| 008 | ACC | 213.577222 | 185.034219 | 28.543003 | sampled(4/886) |
+| 008 | EDA | 213.577222 | 185.033333 | 28.543889 | sampled(4/94) |
+| 008 | TEMP | 213.577222 | 185.032222 | 28.545000 | sampled(4/79) |
+| 009 | BVP | 192.120673 | 176.265642 | 15.855030 | sampled(4/1330) |
+| 009 | ACC | 192.120634 | 176.265625 | 15.855009 | sampled(4/857) |
+| 009 | EDA | 192.120625 | 176.265000 | 15.855625 | sampled(4/89) |
+| 009 | TEMP | 192.120208 | 176.264444 | 15.855764 | sampled(4/75) |
+| 010 | BVP | 189.912500 | 181.035460 | 8.877040 | sampled(4/1369) |
+| 010 | ACC | 189.912500 | 181.035469 | 8.877031 | sampled(4/878) |
+| 010 | EDA | 189.912500 | 181.034583 | 8.877917 | sampled(4/92) |
+| 010 | TEMP | 189.912500 | 181.033333 | 8.879167 | sampled(4/77) |
+| 011 | BVP | 237.911389 | 183.626094 | 54.285295 | sampled(4/1383) |
+| 011 | ACC | 237.911389 | 183.626094 | 54.285295 | sampled(4/878) |
+| 011 | EDA | 237.911389 | 183.625000 | 54.286389 | sampled(4/94) |
+| 011 | TEMP | 237.911389 | 183.623889 | 54.287500 | sampled(4/79) |
+| 012 | BVP | 183.662778 | 166.110551 | 17.552227 | sampled(4/1258) |
+| 012 | ACC | 183.662778 | 166.110521 | 17.552257 | sampled(4/806) |
+| 012 | EDA | 183.662778 | 166.110000 | 17.552778 | sampled(4/83) |
+| 012 | TEMP | 183.662778 | 166.109444 | 17.553333 | sampled(4/71) |
+| 013 | BVP | 164.828611 | 194.111758 | -29.283147 | sampled(4/1461) |
+| 013 | ACC | 164.828611 | 194.111615 | -29.283003 | sampled(4/934) |
+| 013 | EDA | 164.828611 | 194.110833 | -29.282222 | sampled(4/101) |
+| 013 | TEMP | 164.828611 | 194.110000 | -29.281389 | sampled(4/83) |
+| 014 | BVP | 156.481944 | 131.233151 | 25.248793 | sampled(4/994) |
+| 014 | ACC | 156.481944 | 131.233333 | 25.248611 | sampled(4/635) |
+| 014 | EDA | 156.481944 | 131.232917 | 25.249028 | sampled(4/66) |
+| 014 | TEMP | 156.481944 | 131.232222 | 25.249722 | sampled(4/56) |
+| 015 | BVP | 27.954987 | 121.265738 | -93.310751 | sampled(4/912) |
+| 015 | ACC | 27.954974 | 121.265677 | -93.310703 | sampled(4/580) |
+| 015 | EDA | 27.954653 | 121.265000 | -93.310347 | sampled(4/61) |
+| 015 | TEMP | 27.954931 | 121.265000 | -93.310069 | sampled(4/52) |
+| 016 | BVP | 179.704527 | 155.041658 | 24.662869 | sampled(4/1169) |
+| 016 | ACC | 179.704505 | 155.041562 | 24.662943 | sampled(4/738) |
+| 016 | EDA | 179.704236 | 155.041250 | 24.662986 | sampled(4/79) |
+| 016 | TEMP | 179.704375 | 155.040556 | 24.663819 | sampled(4/66) |
+
+| Total | Stream | Interval overlap hours | Data-bearing hours | Difference | Depth |
+|---|---|---:|---:|---:|---|
+| Total | BVP | 2968.331988 | 2607.200091 | 361.131897 | sampled rate fraction recorded per participant and stream; exact stored rows |
+| Total | ACC | 2968.331910 | 2607.200313 | 361.131597 | sampled rate fraction recorded per participant and stream; exact stored rows |
+| Total | EDA | 2968.331250 | 2607.187500 | 361.143750 | sampled rate fraction recorded per participant and stream; exact stored rows |
+| Total | TEMP | 2968.331111 | 2607.172222 | 361.158889 | sampled rate fraction recorded per participant and stream; exact stored rows |

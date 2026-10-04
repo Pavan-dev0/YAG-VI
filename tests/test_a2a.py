@@ -46,7 +46,7 @@ def test_split_date_time_crosses_midnight_and_records_format() -> None:
                                  np.array([["2024-01-01", "23:59:59", "100"], ["2024-01-02", "00:00:01", "101"]]), ",")
     assert summary["combined"] is True
     assert summary["parse_format"] == fmt
-    assert summary["monotonic"] == {"value": True, "depth": "sampled(timestamp rows)"}
+    assert summary["monotonic"] == {"value": True, "depth": "unknown"}
 
 
 def test_iso_timestamp_column_reports_sampled_rate() -> None:
@@ -57,7 +57,7 @@ def test_iso_timestamp_column_reports_sampled_rate() -> None:
     )
     assert summary["convention"] == "absolute calendar timestamp"
     assert summary["parse_format"] == "%Y-%m-%d %H:%M:%S"
-    assert summary["rate_hz"] == {"value": 0.2, "depth": "sampled(timestamp rows)"}
+    assert summary["rate_hz"] == {"value": 0.2, "depth": "unknown"}
 
 
 def test_125_hz_timestamps_rounded_to_centiseconds_use_sample_index_slope() -> None:

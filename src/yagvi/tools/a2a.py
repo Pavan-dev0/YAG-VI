@@ -99,18 +99,22 @@ def _lines_for_parse(block: bytes, *, first: bool, last: bool) -> list[bytes]:
     return [line for line in lines if line.strip()]
 
 
-def _sample_arrays(lines: list[bytes], delimiter: str, has_header: bool) -> tuple[list[str], np.ndarray]:
+def _sample_arrays(lines: list[bytes], delimiter: str, has_header: bool,
+                   quote_aware: bool = False) -> tuple[list[str], np.ndarray]:
     if not lines:
         return [], np.empty((0, 0), dtype=object)
     text = b"\n".join(lines).decode("utf-8", "replace")
     if delimiter == "whitespace":
         array = np.genfromtxt(io.StringIO(text), dtype=str, autostrip=True, invalid_raise=False)
-    else:
-        # Use Python's CSV state machine so quoted delimiters are not treated as
-        # column separators. Small quoted members are supplied in full above.
+    elif quote_aware or any(b'"' in line for line in lines):
         rows = list(csv.reader(io.StringIO(text, newline=""), delimiter=delimiter))
         width = max((len(row) for row in rows), default=0)
         array = np.asarray([row + [""] * (width-len(row)) for row in rows], dtype=object)
+    else:
+        # Sampled signal chunks are parsed in NumPy. Quote-aware parsing is
+        # reserved for the explicitly detected quoted-CSV path.
+        array = np.genfromtxt(io.StringIO(text), delimiter=delimiter, dtype=str,
+                              autostrip=True, invalid_raise=False, encoding=None)
     if np.size(array) == 0:
         return [], np.empty((0, 0), dtype=object)
     array = np.atleast_2d(array)
@@ -120,6 +124,83 @@ def _sample_arrays(lines: list[bytes], delimiter: str, has_header: bool) -> tupl
     else:
         headers = [f"column_{i + 1}" for i in range(array.shape[1])]
     return headers, array
+
+
+def _regression_interval(values_ns: np.ndarray, segment_starts: list[int] | None = None) -> float | None:
+    """Fit timestamp against local sample index, never across sampled-chunk gaps."""
+    starts=sorted(set([0, *(segment_starts or []), len(values_ns)])); slopes=[]
+    for left,right in zip(starts,starts[1:]):
+        if right-left>=3:
+            x=np.arange(right-left,dtype=np.float64)
+            slope=float(np.polyfit(x,values_ns[left:right].astype(np.float64),1)[0])
+            if slope>0: slopes.append(slope)
+    return float(np.median(slopes))/1e9 if slopes else None
+
+
+def _timestamp_seconds(headers: list[str], values: np.ndarray, parse_format: str,
+                       reference_date: str | None = None) -> np.ndarray | None:
+    """Return sampled timestamp values in seconds using vectorized NumPy parsing."""
+    if not values.size: return None
+    normalized=[h.casefold().strip() for h in headers]
+    date_idx=next((i for i,n in enumerate(normalized) if n=="date"),None)
+    time_idx=next((i for i,n in enumerate(normalized) if n=="time"),None)
+    if date_idx is not None and time_idx is not None:
+        combined=np.char.add(np.char.add(np.char.strip(values[:,date_idx].astype(str))," "),
+                             np.char.strip(values[:,time_idx].astype(str)))
+        try: return np.asarray(combined,dtype="datetime64[ns]").astype("int64").astype(np.float64)/1e9
+        except (ValueError,TypeError): return None
+    if time_idx is None: return None
+    col=np.char.strip(values[:,time_idx].astype(str))
+    try: return col.astype(np.float64)
+    except (ValueError,TypeError): pass
+    try:
+        if parse_format.startswith("%Y:%m:%d"):
+            parts=np.char.partition(col," "); iso=np.char.replace(parts[:,0],":","-")+"T"+parts[:,2]
+        elif parse_format.startswith("%d/%m/%Y"):
+            parts=np.char.partition(col," "); date=parts[:,0]
+            iso=np.char.slice(date,6,10)+"-"+np.char.slice(date,3,5)+"-"+np.char.slice(date,0,2)+"T"+parts[:,2]
+        elif parse_format.startswith("%m/%d/%Y"):
+            parts=np.char.partition(col," "); date=parts[:,0]
+            iso=np.char.slice(date,6,10)+"-"+np.char.slice(date,0,2)+"-"+np.char.slice(date,3,5)+"T"+parts[:,2]
+        else: iso=col
+        return np.asarray(iso,dtype="datetime64[ns]").astype("int64").astype(np.float64)/1e9
+    except (ValueError,TypeError):
+        return None
+
+
+def _sampled_glucose_metrics(headers: list[str], values: np.ndarray, timestamp_summary: dict[str,Any],
+                             sample_depth: str, reference_date: str | None) -> dict[str,Any] | None:
+    normalized=[h.casefold().strip() for h in headers]
+    glucose_idx=next((i for i,n in enumerate(normalized) if n in {"glucose","value","glucose_value"}),None)
+    type_idx=next((i for i,n in enumerate(normalized) if n in {"type","measurement_type"}),None)
+    if glucose_idx is None or type_idx is None: return None
+    times=_timestamp_seconds(headers,values,timestamp_summary.get("parse_format","unknown"),reference_date)
+    types=np.char.strip(values[:,type_idx].astype(str))
+    tokens=np.char.strip(values[:,glucose_idx].astype(str))
+    numeric=np.genfromtxt(io.StringIO("\n".join(tokens.tolist())),dtype=np.float64,invalid_raise=False)
+    numeric=np.atleast_1d(numeric)
+    nonnumeric=int(np.sum(np.isnan(numeric)&(tokens!="")))
+    duplicates=None; gaps=None
+    if times is not None:
+        duplicates=int(times.size-np.unique(times).size)
+        deltas=np.diff(times); positive=deltas[np.isfinite(deltas)&(deltas>0)]
+        cadence=float(np.median(positive)) if positive.size else None
+        gaps=int(np.sum(deltas>1.5*cadence)) if cadence else 0
+    cadence_by_type={}
+    counts={}
+    for token in np.unique(types):
+        mask=types==token; counts[str(token)]=tagged(int(np.sum(mask)),sample_depth)
+        if times is None:
+            interval=None
+        else:
+            type_times=times[mask]; delta=np.diff(type_times); pos=delta[np.isfinite(delta)&(delta>0)]
+            interval=float(np.median(pos)) if pos.size else None
+        cadence_by_type[str(token)]=tagged(interval,sample_depth)
+    return {"duplicate_timestamp_count":tagged(duplicates,sample_depth if duplicates is not None else "unknown"),
+            "sampled_gap_count":tagged(gaps,sample_depth if gaps is not None else "unknown"),
+            "non_numeric_glucose_token_count":tagged(nonnumeric,sample_depth),
+            "measurement_type_counts":counts,"cadence_seconds_by_type":cadence_by_type,
+            "original_units":"unknown; not stated in the sampled header"}
 
 
 def _chunked_member_scan(
@@ -133,6 +214,7 @@ def _chunked_member_scan(
     progress: Callable[[int], None] | None = None,
     runtime_capture: list[dict[str, float | int]] | None = None,
     small_quoted_csv_max_bytes: int = 16 * 1024 * 1024,
+    timestamp_reference_date: str | None = None,
 ) -> dict[str, Any]:
     """Decompress member once; count LF bytes exactly and parse selected chunks only."""
     selected = _selected_chunks(dataset_id, member.filename, seed, member.file_size)
@@ -178,20 +260,22 @@ def _chunked_member_scan(
     logical_count = None
     logical_rows = None
     if has_header and quote_seen and whole_small_quoted is not None:
-        logical_rows = list(csv.reader(io.StringIO(whole_small_quoted.decode("utf-8", "replace"), newline="")))
-        logical_count = max(0, len(logical_rows) - 1)
+        logical_rows = list(csv.reader(io.StringIO(whole_small_quoted.decode("utf-8", "replace"), newline=""), delimiter=delimiter))
+        logical_count = max(0, len(logical_rows)-1)
     rows_count = logical_count if logical_count is not None else rows_physical
     if logical_rows is not None:
-        reconstructed = io.StringIO(newline="")
-        writer = csv.writer(reconstructed, lineterminator="\n")
-        writer.writerows(logical_rows)
-        parsed_lines = reconstructed.getvalue().encode("utf-8").splitlines()
+        width=max((len(row) for row in logical_rows),default=0)
+        logical_array=np.asarray([row+[""]*(width-len(row)) for row in logical_rows],dtype=object)
+        headers=[str(cell).strip() for cell in logical_array[0].tolist()] if has_header and logical_array.size else []
+        values=logical_array[1:] if has_header else logical_array
         segment_starts = [0]
-    elif header_line is not None:
-        parsed_lines.insert(0, header_line)
-    headers, values = _sample_arrays(parsed_lines, delimiter, has_header)
+    else:
+        if header_line is not None:
+            parsed_lines.insert(0, header_line)
+        headers, values = _sample_arrays(parsed_lines, delimiter, has_header, quote_aware=quote_seen)
     ranges: dict[str, Any] = {}
     nan_fractions: dict[str, Any] = {}
+    categories: dict[str, Any] = {}
     for index, name in enumerate(headers):
         if index >= values.shape[1]:
             continue
@@ -202,13 +286,18 @@ def _chunked_member_scan(
         except (ValueError, TypeError):
             converted = np.full(numeric.shape, np.nan, dtype=np.float64)
         finite = converted[np.isfinite(converted)]
+        if not finite.size:
+            tokens,counts=np.unique(np.char.strip(column),return_counts=True)
+            categories[name]={str(token):int(count) for token,count in zip(tokens,counts) if token and len(tokens)<=64}
         ranges[name] = {
             "minimum": tagged(float(np.min(finite)) if finite.size else None, f"sampled({len(selected)}/{max(1, math.ceil(member.file_size / CHUNK_SIZE))})"),
             "maximum": tagged(float(np.max(finite)) if finite.size else None, f"sampled({len(selected)}/{max(1, math.ceil(member.file_size / CHUNK_SIZE))})"),
         }
         nan_fractions[name] = tagged(float(np.mean(~np.isfinite(converted))) if converted.size else None,
                                      f"sampled({len(selected)}/{max(1, math.ceil(member.file_size / CHUNK_SIZE))})")
-    timestamps = _timestamp_summary(headers, values, delimiter, segment_starts)
+    sample_depth=f"sampled({len(selected)}/{max(1, math.ceil(member.file_size / CHUNK_SIZE))})"
+    timestamps = _timestamp_summary(headers, values, delimiter, segment_starts, sample_depth, timestamp_reference_date)
+    glucose_metrics=_sampled_glucose_metrics(headers,values,timestamps,sample_depth,timestamp_reference_date)
     if runtime_capture is not None:
         runtime_capture.append({"bytes": min(CHUNK_SIZE, byte_count), "seconds": first_read_seconds or 0.0})
     return {
@@ -222,8 +311,11 @@ def _chunked_member_scan(
         "sample_fraction_chunks": tagged(len(selected) / max(1, chunk_index), "exact"),
         "sampled_headers": headers,
         "sampled_value_ranges": ranges,
+        "sampled_categorical_values": {name:{token:tagged(count,sample_depth) for token,count in counts.items()} for name,counts in categories.items()},
         "sampled_nan_fraction": nan_fractions,
         "sampled_timestamp_summary": timestamps,
+        "sampled_timestamp_tokens": timestamps.get("sampled_tokens", []),
+        "sampled_glucose_metrics": glucose_metrics,
         "decompression_passes": tagged(1, "exact"),
     }
 
@@ -233,7 +325,10 @@ def combine_date_time(date_values: Iterable[str], time_values: Iterable[str]) ->
     combined = [f"{date} {clock}" for date, clock in zip(date_values, time_values)]
     fmt = "unknown"
     if combined:
-        for candidate in ("%Y-%m-%d %H:%M:%S", "%m/%d/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S"):
+        for candidate in ("%Y-%m-%d %H:%M:%S.%f", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
+                          "%m/%d/%Y %H:%M:%S.%f", "%m/%d/%Y %H:%M:%S",
+                          "%d/%m/%Y %H:%M:%S.%f", "%d/%m/%Y %H:%M:%S",
+                          "%m/%d/%Y %H:%M", "%d/%m/%Y %H:%M"):
             try:
                 datetime.strptime(combined[0], candidate)
                 fmt = candidate
@@ -244,7 +339,8 @@ def combine_date_time(date_values: Iterable[str], time_values: Iterable[str]) ->
 
 
 def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
-                       segment_starts: list[int] | None = None) -> dict[str, Any]:
+                       segment_starts: list[int] | None = None, sample_depth: str = "unknown",
+                       reference_date: str | None = None) -> dict[str, Any]:
     segment_starts = segment_starts or []
     normalized = [name.casefold().strip() for name in headers]
     date_idx = next((i for i, name in enumerate(normalized) if name == "date"), None)
@@ -254,62 +350,100 @@ def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
         clocks = values[:, time_idx].astype(str).tolist()
         combined, fmt = combine_date_time(dates, clocks)
         parsed = np.array(combined, dtype="datetime64[ns]")
+        clock_sample=clocks[0].strip(); fraction_match=re.search(r"\.(\d+)",clock_sample)
+        resolution=(10.0**(-len(fraction_match.group(1)))) if fraction_match else (60.0 if re.fullmatch(r"\d{2}:\d{2}",clock_sample) else 1.0)
         monotonic = bool(np.all(np.diff(parsed.astype("int64")) >= 0))
         deltas = np.diff(parsed.astype("int64")) / 1_000_000_000
         if segment_starts:
             deltas[np.asarray([start - 1 for start in segment_starts if start > 0], dtype=int)] = np.nan
         deltas = deltas[np.isfinite(deltas)]
         positive = deltas[deltas > 0]
-        interval = float(np.median(positive)) if positive.size else None
+        interval = _regression_interval(parsed.astype("int64"),segment_starts) or (float(np.median(positive)) if positive.size else None)
         return {"columns": [headers[date_idx], headers[time_idx]], "combined": True,
                 "parse_format": fmt, "timezone": "unspecified",
-                "monotonic": tagged(monotonic, "sampled(timestamp rows)"),
-                "estimated_sample_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                "start": str(parsed[0]), "end": str(parsed[-1]),
+                "sampled_tokens": [f"{dates[i]} {clocks[i]}" for i in range(min(8,len(dates)))],
+                "timestamp_resolution_seconds": tagged(resolution,sample_depth),
+                "timestamps_quantized": tagged(True,sample_depth),
+                "monotonic": tagged(monotonic, sample_depth),
+                "estimated_sample_interval_seconds": tagged(interval, sample_depth),
                 "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
-                "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
-                "duration_seconds": tagged(float((parsed[-1] - parsed[0]).astype("timedelta64[ns]").astype("int64") / 1e9) if len(parsed) > 1 else None, "sampled(timestamp rows)")}
+                "rate_hz": tagged(1 / interval if interval else None, sample_depth),
+                "duration_seconds": tagged(float((parsed[-1] - parsed[0]).astype("timedelta64[ns]").astype("int64") / 1e9) if len(parsed) > 1 else None, sample_depth)}
     index = next((i for i, name in enumerate(normalized) if "time" in name or "timestamp" in name), None)
     if index is not None and index < values.shape[1]:
         col = np.char.strip(values[:, index].astype(str))
         # Calendar timestamps are common in glucose/wearable exports; treat
         # these as absolute calendar fields, but do not assign a timezone.
         datetime_formats = (
+            "%Y:%m:%d %H:%M:%S.%f", "%Y:%m:%d %H:%M:%S",
             "%Y-%m-%d %H:%M:%S.%f%z", "%Y-%m-%d %H:%M:%S%z",
             "%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%S%z",
             "%Y-%m-%d %H:%M:%S.%f", "%Y-%m-%d %H:%M:%S",
             "%Y-%m-%dT%H:%M:%S.%f", "%Y-%m-%dT%H:%M:%S",
-            "%m/%d/%Y %H:%M:%S", "%m/%d/%Y %H:%M:%S.%f",
-            "%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S.%f",
+            "%d/%m/%Y %H:%M:%S.%f", "%d/%m/%Y %H:%M:%S",
+            "%m/%d/%Y %H:%M:%S.%f", "%m/%d/%Y %H:%M:%S",
         )
         parse_format = None
         if col.size:
             first_value = str(col[0]).strip()
+            matching_formats=[]
             for candidate in datetime_formats:
                 try:
                     datetime.strptime(first_value, candidate)
-                    parse_format = candidate
-                    break
+                    if reference_date:
+                        if datetime.strptime(first_value,candidate).date().isoformat()==reference_date:
+                            matching_formats.append(candidate)
+                    else:
+                        matching_formats.append(candidate)
                 except ValueError:
                     continue
+            if len(matching_formats)==1:
+                parse_format=matching_formats[0]
+            elif len(matching_formats)>1 and reference_date:
+                parse_format=matching_formats[0]
+            elif matching_formats and not reference_date:
+                # Ambiguous slash dates are left unresolved until a file or
+                # folder date provides independent evidence for the ordering.
+                if not ("/" in first_value and len(matching_formats)>1):
+                    parse_format=matching_formats[0]
         if parse_format is not None:
             try:
-                parsed = np.asarray(col.tolist(), dtype="datetime64[ns]")
+                if parse_format.startswith("%Y:%m:%d"):
+                    parts=np.char.partition(col," "); datepart=np.char.replace(parts[:,0],":","-"); clock=parts[:,2]
+                    parsed=np.asarray(datepart+"T"+clock,dtype="datetime64[ns]")
+                elif parse_format.startswith("%d/%m/%Y"):
+                    parts=np.char.partition(col," "); datepart=parts[:,0]; clock=parts[:,2]
+                    iso=np.char.slice(datepart,6,10)+"-"+np.char.slice(datepart,3,5)+"-"+np.char.slice(datepart,0,2)+"T"+clock
+                    parsed=np.asarray(iso,dtype="datetime64[ns]")
+                elif parse_format.startswith("%m/%d/%Y"):
+                    parts=np.char.partition(col," "); datepart=parts[:,0]; clock=parts[:,2]
+                    iso=np.char.slice(datepart,6,10)+"-"+np.char.slice(datepart,0,2)+"-"+np.char.slice(datepart,3,5)+"T"+clock
+                    parsed=np.asarray(iso,dtype="datetime64[ns]")
+                else:
+                    parsed = np.asarray(col.tolist(), dtype="datetime64[ns]")
+                fraction_match=re.search(r"\.(\d+)",str(col[0]).strip())
+                resolution=(10.0**(-len(fraction_match.group(1)))) if fraction_match else 1.0
                 parsed_ns = parsed.astype("int64")
                 deltas = np.diff(parsed_ns).astype(np.float64) / 1_000_000_000
                 if segment_starts:
                     deltas[np.asarray([start - 1 for start in segment_starts if start > 0], dtype=int)] = np.nan
                 deltas = deltas[np.isfinite(deltas)]
                 positive = deltas[deltas > 0]
-                interval = float(np.median(positive)) if positive.size else None
+                interval = _regression_interval(parsed_ns,segment_starts) or (float(np.median(positive)) if positive.size else None)
                 duration = float((parsed[-1] - parsed[0]).astype("timedelta64[ns]").astype("int64") / 1e9) if len(parsed) > 1 else None
                 return {"column": headers[index], "convention": "absolute calendar timestamp",
                         "parse_format": parse_format, "timezone": "unspecified",
-                        "estimated_sample_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                        "start": str(parsed[0]), "end": str(parsed[-1]),
+                        "sampled_tokens": col[:min(8,len(col))].tolist(),
+                        "timestamp_resolution_seconds": tagged(resolution,sample_depth),
+                        "timestamps_quantized": tagged(True,sample_depth),
+                        "estimated_sample_interval_seconds": tagged(interval, sample_depth),
                         "rate_estimator": "linear fit of timestamp against sample index",
-                        "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
-                        "duration_seconds": tagged(duration, "sampled(timestamp rows)"),
+                        "rate_hz": tagged(1 / interval if interval else None, sample_depth),
+                        "duration_seconds": tagged(duration, sample_depth),
                         "gap_count": tagged(int(np.sum(deltas > 1.5 * interval)) if interval else 0,
-                                            "sampled(timestamp rows)")}
+                                            sample_depth)}
             except (ValueError, TypeError, OverflowError):
                 pass
         try:
@@ -324,15 +458,21 @@ def _timestamp_summary(headers: list[str], values: np.ndarray, delimiter: str,
                       for left, right in zip(starts, starts[1:]) if right-left >= 3]
             interval = float(np.median(slopes)) if slopes else (float(np.median(positive)) if positive.size else None)
             return {"column": headers[index], "parse_format": "float seconds", "timezone": "unspecified",
-                    "estimated_sample_interval_seconds": tagged(interval, "sampled(timestamp rows)"),
+                    "start": tagged(float(numeric[0]) if numeric.size else None,sample_depth),
+                    "end": tagged(float(numeric[-1]) if numeric.size else None,sample_depth),
+                    "sampled_tokens": col[:min(8,len(col))].tolist(),
+                    "estimated_sample_interval_seconds": tagged(interval, sample_depth),
                     "rate_estimator": "linear fit of timestamp against sample index within contiguous sampled segments",
-                    "rate_hz": tagged(1 / interval if interval else None, "sampled(timestamp rows)"),
-                    "duration_seconds": tagged(float(numeric[-1] - numeric[0]) if numeric.size > 1 else None, "sampled(timestamp rows)"),
+                    "rate_hz": tagged(1 / interval if interval else None, sample_depth),
+                    "duration_seconds": tagged(float(numeric[-1] - numeric[0]) if numeric.size > 1 else None, sample_depth),
                     "gap_count": tagged(int(np.sum(deltas > 1.5 * interval)) if interval else 0,
-                                         "sampled(timestamp rows)")}
+                                         sample_depth)}
         except ValueError:
             pass
-    return {"convention": "not available in sampled columns", "timezone": "unspecified", "parse_format": "unknown"}
+    time_idx=next((i for i,name in enumerate(normalized) if name in {"time","timestamp","datetime"}),None)
+    raw_tokens=[] if time_idx is None or values.size==0 else np.char.strip(values[:min(8,len(values)),time_idx].astype(str)).tolist()
+    return {"convention": "not available in sampled columns", "timezone": "unspecified", "parse_format": "unknown",
+            "sampled_tokens": raw_tokens}
 
 
 class Progress:
