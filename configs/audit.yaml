@@ -8,3 +8,8 @@ a2a:
   small_quoted_csv_max_bytes: 16777216
   max_projected_seconds: 1200
   sample_seed: 0
+a2d:
+  workers: 1
+  chunk_size_bytes: 1048576
+  max_projected_seconds: 1200
+  sample_seed: 0
