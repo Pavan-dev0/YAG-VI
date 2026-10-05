@@ -12,7 +12,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: pretraining and physiological supervision
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -28,7 +28,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: pretraining and physiological supervision
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -44,7 +44,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: "volunteers of diverse profile; no diagnosis stated (captured evidence: reports/audit/MHEALTH.json)"
     provisional_role: pretraining and physiological supervision
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -60,7 +60,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: "ICU cohort (captured evidence: reports/audit/BIDMC.json)"
     provisional_role: physiological supervision
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -76,7 +76,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: glucose-linked
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -92,7 +92,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: glucose-linked
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -108,7 +108,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: glucose-linked
     notes: RAW archives only; processed archives intentionally not downloaded. Registry role is provisional and requires A2 confirmation.
 
@@ -126,7 +126,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: glucose-linked
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -142,7 +142,7 @@ datasets:
     minimum_payload_file_count: 1
     minimum_payload_total_bytes: 1
     integrity_status: verified_by_raw_manifest
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: glucose-linked
     notes: Registry role is provisional and requires A2 confirmation.
 
@@ -155,7 +155,7 @@ datasets:
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: metadata_only
     integrity_status: verified_by_raw_manifest_metadata_files_only
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: registry only
     notes: Metadata CSVs only. Waveform data must not be processed.
 
@@ -168,7 +168,7 @@ datasets:
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: excluded_controlled_access_unavailable
     integrity_status: not_assessed_excluded_by_access_policy
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: excluded
     notes: Controlled-access and unavailable. Do not process or use unofficial copies.
 
@@ -181,6 +181,6 @@ datasets:
     licence_or_data_use: "not found in dataset folder: verify manually"
     access_status: excluded_controlled_access_unavailable
     integrity_status: not_assessed_excluded_by_access_policy
-    population: to be filled by A2
+    population: not established by local documentation
     provisional_role: excluded
     notes: Controlled-access and unavailable. Do not process or use unofficial copies.

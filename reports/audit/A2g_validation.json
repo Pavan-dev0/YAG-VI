@@ -1,0 +1,43 @@
+{
+  "channel_count": 2133,
+  "checks": {
+    "all_channel_rates_depth_tagged": true,
+    "all_original_markers_match_current_manifest": true,
+    "documentation_matrix_supported_or_unknown": true,
+    "markdown_numeric_claims_tagged": true,
+    "no_sampled_measurement_marked_exact": true,
+    "role_table_covers_12_audited_and_registry_statuses": true,
+    "summary_has_eight_datasets": true,
+    "summary_modality_values_match_authoritative_json": true
+  },
+  "documentation_matrix_rows": 17,
+  "marker_hashes_matching": 8,
+  "mislabelled_sampled_rate_count": 0,
+  "role_rows": [
+    "BIDMC",
+    "MHEALTH",
+    "CGMacros",
+    "PPG-DaLiA",
+    "WESAD",
+    "BIG_IDEAs",
+    "D1NAMO",
+    "PhysioCGM",
+    "HUPA-UCM",
+    "VitalDB",
+    "OhioT1DM",
+    "DiaTrend"
+  ],
+  "sampled_channel_rates_checked": 31,
+  "status": "PASS",
+  "summary_datasets": [
+    "BIDMC",
+    "MHEALTH",
+    "CGMacros",
+    "PPG-DaLiA",
+    "WESAD",
+    "BIG_IDEAs",
+    "D1NAMO",
+    "PhysioCGM"
+  ],
+  "untagged_numeric_examples": {}
+}

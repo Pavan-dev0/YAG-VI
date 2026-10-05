@@ -1,0 +1,275 @@
+{
+  "a3_started": false,
+  "correction_made": null,
+  "current_scanner": {
+    "base_checkpoint": "4a0c118fbaee170456ee9dd1b2782b2949fd6d5d",
+    "comparison_scan_elapsed_seconds": {
+      "depth": "exact",
+      "value": 10.786083594000957
+    },
+    "current_result_sha256": "4f9b1c046ecd7e29d96038fb0c420b4e8195c9dc43a8bf79b4867238575bc90d",
+    "current_result_status": "complete",
+    "implementation_sha256": "b4bcc3543f625ae318f2b9fe1291eaf00b13327223cd4eee35e5866e427be963",
+    "shared_core_version": "sha256:b4bcc3543f625ae318f2b9fe1291eaf00b13327223cd4eee35e5866e427be963",
+    "uncommitted_scanner_changes_present": true
+  },
+  "dataset": "BIDMC",
+  "difference_counts": {
+    "aggregate_sampled_modal_rate_list_field_differences": {
+      "depth": "exact",
+      "value": 52
+    },
+    "by_root": {
+      "channels": {
+        "depth": "exact",
+        "value": 281
+      },
+      "sampled_modal_rates_hz_by_stream_kind": {
+        "depth": "exact",
+        "value": 52
+      },
+      "streams": {
+        "depth": "exact",
+        "value": 1378
+      }
+    },
+    "channel_empirical_rate_value_differences": {
+      "depth": "exact",
+      "value": 276
+    },
+    "channel_sampled_rate_list_length_differences": {
+      "depth": "exact",
+      "value": 5
+    },
+    "stream_depth_tag_differences": {
+      "depth": "exact",
+      "value": 424
+    },
+    "stream_fields_absent_from_stored_report": {
+      "depth": "exact",
+      "value": 848
+    },
+    "stream_sampled_interval_or_rate_value_differences": {
+      "depth": "exact",
+      "value": 106
+    },
+    "total_field_differences": {
+      "depth": "exact",
+      "value": 1711
+    }
+  },
+  "later_shared_core_reconciliation": {
+    "BIDMC_rerun_after_fix": false,
+    "corrected_datasets": [
+      "CGMacros",
+      "D1NAMO"
+    ],
+    "correction": "gap-aware median-positive-delta estimator; regression segmented at gaps/regressions; integer nanosecond subtraction before float conversion",
+    "current_shared_core_version": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4",
+    "reason_BIDMC_not_rerun": "User directed reuse of the completed BIDMC result; the identified fix affects timestamp-gap estimation and BIDMC comparison evidence showed no sampled gaps in the relevant timestamp streams.",
+    "regression_tests": [
+      "calendar timestamp gap retains 60-second cadence and reports gap",
+      "quantized high-rate timestamp gap retains 125 Hz estimate and reports gap"
+    ],
+    "responsible_code_path": "src/yagvi/tools/a2a.py::_timestamp_summary -> _sampled_interval",
+    "separate_scanner_issue_found": "calendar timestamp intervals with missed observations were estimated across gaps, depressing modal cadence and hiding gaps"
+  },
+  "measurement_comparison": {
+    "current_sessions": {
+      "depth": "unknown",
+      "value": null
+    },
+    "current_signal_rate_cluster_hz": {
+      "depth": "header-derived",
+      "value": 125.0
+    },
+    "current_subjects": {
+      "depth": "unknown",
+      "value": null
+    },
+    "current_unique_hours_by_stream_kind": {
+      "numerics": {
+        "depth": "sampled(first/last timestamps)",
+        "value": 7.066666666666666
+      },
+      "signals": {
+        "depth": "sampled(first/last timestamps)",
+        "value": 7.066666666666666
+      }
+    },
+    "interpretation": "Current sampled signal rates cluster around the header-declared 125 Hz rate. Channel rate deltas are sub-microhertz-scale floating-point differences; they do not indicate a changed modality or rate class. No tolerance rule was applied.",
+    "maximum_absolute_channel_rate_delta_hz": {
+      "depth": "sampled",
+      "value": 7.16120794663766e-07
+    },
+    "stored_sessions": {
+      "depth": "unknown",
+      "value": null
+    },
+    "stored_subjects": {
+      "depth": "unknown",
+      "value": null
+    },
+    "stored_unique_hours_by_stream_kind": {
+      "numerics": {
+        "depth": "sampled(first/last timestamps)",
+        "value": 7.066666666666666
+      },
+      "signals": {
+        "depth": "sampled(first/last timestamps)",
+        "value": 7.066666666666666
+      }
+    }
+  },
+  "other_datasets_rerun": false,
+  "phase": "A2g",
+  "physiocgm_rerun": false,
+  "raw_data_modified": false,
+  "reconciliation": {
+    "basis": "The stored report was generated at an earlier source commit and lacks sampled output fields emitted by the scanner at the A2f checkpoint. Current and stored subject/session/hour totals agree; the additional sampled rate fields are near the documented/header rate, with small parser precision deltas. The old report is preserved.",
+    "remaining_blocker": "A2g remains stopped pending explicit audit-history reconciliation. Do not proceed to MHEALTH, CGMacros, or D1NAMO until the A2g process handles this confirmed stale audit.",
+    "state": "STALE AUDIT CONFIRMED"
+  },
+  "representative_differences": [
+    {
+      "field": "channels.ABP.empirical_timestamp_rates_hz_by_stream_kind.signals[0].value",
+      "new": {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999898860949
+      },
+      "old": {
+        "depth": "sampled(timestamp rows)",
+        "value": 124.99999891163125
+      }
+    },
+    {
+      "field": "channels.AVR.empirical_timestamp_rates_hz_by_stream_kind.signals.length",
+      "new": {
+        "depth": "exact",
+        "value": 47
+      },
+      "old": {
+        "depth": "exact",
+        "value": 46
+      }
+    },
+    {
+      "field": "streams[0].sampled_timestamp_summary.rate_hz.value",
+      "new": {
+        "depth": "sampled(4/4)",
+        "value": 124.99999956793191
+      },
+      "old": {
+        "depth": "sampled(timestamp rows)",
+        "value": 125.00000017794382
+      }
+    },
+    {
+      "field": "streams[0].sampled_timestamp_summary.duration_seconds.depth",
+      "new": "sampled(4/4)",
+      "old": "sampled(timestamp rows)"
+    },
+    {
+      "field": "streams[0].sampled_timestamp_tokens",
+      "new": [
+        "0.0",
+        "0.008",
+        "0.016",
+        "0.024",
+        "0.032",
+        "0.04",
+        "0.048",
+        "0.056"
+      ],
+      "old": {
+        "state": "missing"
+      }
+    }
+  ],
+  "rerun_result": {
+    "result_status": "complete",
+    "reused_existing_current_core_bidmc_scan": true,
+    "runtime_gate_seconds": {
+      "depth": "exact",
+      "value": 1200
+    },
+    "runtime_seconds": {
+      "depth": "exact",
+      "value": 10.786083594000957
+    },
+    "stored_report_and_marker_overwritten": false
+  },
+  "responsible_code_paths": [
+    {
+      "cause": "Current report emits expanded sampled fields and uses the changed fixed-window buffering path.",
+      "path": "src/yagvi/tools/a2a.py::_chunked_member_scan"
+    },
+    {
+      "cause": "The modified line-boundary handling retains complete sampled rows across read blocks.",
+      "path": "src/yagvi/tools/a2a.py::_lines_for_parse"
+    },
+    {
+      "cause": "The added numeric loadtxt fast path returns numeric arrays and changes low-order float representation versus the prior string/genfromtxt path.",
+      "path": "src/yagvi/tools/a2a.py::_sample_arrays"
+    },
+    {
+      "cause": "Numeric ndarray handling computes timestamp intervals and rates from those numeric values.",
+      "path": "src/yagvi/tools/a2a.py::_timestamp_summary"
+    }
+  ],
+  "root_cause_class": "C: stored audit is stale relative to the current shared scanner; comparison also counts missing schema fields and exact floating-point differences as field changes",
+  "staleness_evidence": {
+    "current_base_commit": "4a0c118fbaee170456ee9dd1b2782b2949fd6d5d",
+    "current_base_scanner_contains_output_fields_absent_from_stored_report": [
+      "sampled_categorical_values",
+      "sampled_timestamp_tokens",
+      "sampled_glucose_metrics",
+      "sampled_timestamp_summary.start",
+      "sampled_timestamp_summary.end"
+    ],
+    "stored_report_provenance_commit": "f1cda76fde353ff93783d40f1af27761389095be",
+    "stored_report_runner_version": "a2a-framework-9",
+    "version_label_limitation": "The unchanged audit_code_version string does not encode source identity. The stored provenance commit and current implementation provide the relevant version evidence."
+  },
+  "status": "stale_audit_confirmed",
+  "stored_audit": {
+    "done_marker_manifest_hash": "f7368f21ca93a954506fc8f614c60b5d4e031d619da2418979888dfcc7f4670c",
+    "runner_version": "a2a-framework-9",
+    "stored_report_provenance_commit": "f1cda76fde353ff93783d40f1af27761389095be",
+    "stored_report_sha256": "c4fcd9ca95968f340af2750f193c1ef4392828c537cfa31eabc9458da2e880fa",
+    "stored_run_fields": {
+      "dataset_id": "bidmc",
+      "sessions": {
+        "depth": "unknown",
+        "value": null
+      },
+      "status": "complete",
+      "subjects": {
+        "depth": "unknown",
+        "value": null
+      },
+      "unique_recording_hours_by_stream_kind": {
+        "numerics": {
+          "depth": "sampled(first/last timestamps)",
+          "value": 7.066666666666666
+        },
+        "signals": {
+          "depth": "sampled(first/last timestamps)",
+          "value": 7.066666666666666
+        }
+      }
+    }
+  },
+  "tests": {
+    "command": "pytest -q tests/test_a2a.py",
+    "failed": {
+      "depth": "exact",
+      "value": 0
+    },
+    "passed": {
+      "depth": "exact",
+      "value": 16
+    },
+    "warning": "One expected NumPy ConversionWarning in the ragged-row tolerant-fallback test."
+  }
+}

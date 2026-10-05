@@ -1,0 +1,17 @@
+{
+  "config_hash": "3a3bc75e68dcdf234f461e76073c108e63f2066ce5a69106d7ac9b4ce7dc7dc5",
+  "git_commit": "4a0c118fbaee170456ee9dd1b2782b2949fd6d5d",
+  "input_hashes": {
+    "baseline_BIDMC_report": "c4fcd9ca95968f340af2750f193c1ef4392828c537cfa31eabc9458da2e880fa",
+    "raw_manifest": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "recomputed_BIDMC_report": "4f9b1c046ecd7e29d96038fb0c420b4e8195c9dc43a8bf79b4867238575bc90d",
+    "registry": "58017180d89df1e43f77e2e972a7bcb3ed0f0fb2e6f5701f4dcc324921ffa86b",
+    "shared_a2a_implementation": "b4bcc3543f625ae318f2b9fe1291eaf00b13327223cd4eee35e5866e427be963"
+  },
+  "seed": 0,
+  "timestamp": "2026-10-05T03:50:30.832124+00:00",
+  "tool_versions": {
+    "PyYAML": "6.0.3",
+    "python": "3.14.6"
+  }
+}

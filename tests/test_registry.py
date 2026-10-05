@@ -26,7 +26,7 @@ class DatasetRegistryTests(unittest.TestCase):
             *EXCLUDED_IDS,
         })
 
-    def test_validator_rejects_population_or_role_drift(self) -> None:
+    def test_validator_rejects_uncited_population_or_role_drift(self) -> None:
         registry = load_registry()
         broken = {**registry, "datasets": [dict(item) for item in registry["datasets"]]}
         broken["datasets"][0]["population"] = "inferred value"

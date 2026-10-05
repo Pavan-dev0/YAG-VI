@@ -1,13 +1,14 @@
 {
-  "config_hash": "cc2a1c548b6c0e982d298db61cdcb2392e41adbeb083005e862b927d7c0db04c",
-  "git_commit": "f1cda76fde353ff93783d40f1af27761389095be",
+  "artifact_sha256": "a2f40e0aee8f8f0ab69ccffba8805b72c9564a6389d17de7fe5ed0c1544735bc",
+  "deterministic_content": true,
+  "generated_at_utc": "2026-10-05T05:28:22Z",
   "input_hashes": {
-    "/home/argus/Documents/PES_EARLY/ProJ/MAIN_PROJ/Yag_Vi/data/manifests/raw_manifest.json": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010"
+    "data/manifests/raw_manifest.json": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "reports/audit/BIDMC.json": "c4fcd9ca95968f340af2750f193c1ef4392828c537cfa31eabc9458da2e880fa",
+    "reports/audit/MHEALTH.json": "4bd809e22bd16ff840faa06a39b73e07cedb5c6416c41bcd0f75a7cbd1087a70",
+    "src/yagvi/registry.py": "71558a16d91ffbdbd7a2ea0499b0a7459726d762c4c51cbc0ce1e02d75e6c9e2"
   },
+  "raw_manifest_sha256": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
   "seed": 0,
-  "timestamp": "2026-10-03T18:38:32.584357+00:00",
-  "tool_versions": {
-    "PyYAML": "6.0.3",
-    "python": "3.14.6"
-  }
+  "shared_core_version": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4"
 }

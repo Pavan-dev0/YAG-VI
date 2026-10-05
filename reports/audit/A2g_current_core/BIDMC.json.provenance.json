@@ -1,0 +1,19 @@
+{
+  "artifact_sha256": "4f9b1c046ecd7e29d96038fb0c420b4e8195c9dc43a8bf79b4867238575bc90d",
+  "base_checkpoint": "4a0c118fbaee170456ee9dd1b2782b2949fd6d5d",
+  "deterministic_content": true,
+  "final_core_change_assessment": "The final interval-estimator fix addresses timestamp-gap and precision handling. BIDMC result contains no sampled gap intervals affected by the fix; user instruction prohibits rerunning BIDMC. The completed comparison result is retained against checkpoint 4a0c118.",
+  "final_shared_core_version_for_A2g": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4",
+  "generated_at_utc": "2026-10-05T05:28:22Z",
+  "input_hashes": {
+    "configs/audit.yaml": "f034027c13b7db33f199f972dbf04c88751501cf4e8f75a2921e71c63496e9c4",
+    "data/manifests/raw_manifest.json": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "src/yagvi/tools/a2a.py": "4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4"
+  },
+  "raw_manifest_sha256": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+  "run_elapsed_seconds": 10.786083594000957,
+  "seed": 0,
+  "shared_core_version": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4",
+  "shared_core_version_at_scan": "sha256:b4bcc3543f625ae318f2b9fe1291eaf00b13327223cd4eee35e5866e427be963",
+  "source_artifact": "/tmp/a2g_BIDMC_recomputed.json"
+}

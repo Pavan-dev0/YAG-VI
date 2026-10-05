@@ -1,0 +1,27 @@
+{
+  "artifact_sha256": "3396d3238809ea283bc1412a9ac2542a78470f6c4a1db5f2df765fa8ad2c2f7f",
+  "dataset_elapsed_seconds": {
+    "depth": "exact",
+    "value": 4.794083
+  },
+  "deterministic_content": true,
+  "generated_at_utc": "2026-10-05T05:28:22Z",
+  "git_commit": "4a0c118fbaee170456ee9dd1b2782b2949fd6d5d",
+  "input_hashes": {
+    "configs/audit.yaml": "f034027c13b7db33f199f972dbf04c88751501cf4e8f75a2921e71c63496e9c4",
+    "data/manifests/raw_manifest.json": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "src/yagvi/tools/a2a.py": "4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4"
+  },
+  "raw_manifest_sha256": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+  "runtime_projection_seconds": {
+    "depth": "sampled(projection)",
+    "value": 3.5779339251024203
+  },
+  "seed": 0,
+  "shared_core_version": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4",
+  "timestamp": "2026-10-05T04:31:37.677701+00:00",
+  "tool_versions": {
+    "PyYAML": "6.0.3",
+    "python": "3.14.6"
+  }
+}

@@ -118,7 +118,7 @@ Stage A — Data engineering
 
 A0  Repository/environment/raw protection       TODO
 A1  Dataset registry/provenance                 TODO
-A2  Raw data audit                              TODO
+A2  Raw data audit                              COMPLETE — PASS (`reports/gates/A2.md`; final A2g consolidation and final-core BIDMC reconciliation passed)
 A3  Canonical representation                    TODO
 A4  Streaming adapters                          TODO
 A5  Data quality / SQI                          TODO

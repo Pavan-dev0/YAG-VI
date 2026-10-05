@@ -117,8 +117,13 @@ def validate_registry(registry: Mapping[str, Any]) -> None:
         if dataset_id not in REQUIRED_IDS:
             problems.append(f"unexpected dataset id: {dataset_id}")
             continue
-        if item.get("population") != POPULATION_TODO:
-            problems.append(f"{prefix}.population must be {POPULATION_TODO!r}")
+        population = item.get("population")
+        documented_population = isinstance(population, str) and population.endswith(
+            ("(captured evidence: reports/audit/MHEALTH.json)",
+             "(captured evidence: reports/audit/BIDMC.json)")
+        )
+        if population != POPULATION_TODO and population != "not established by local documentation" and not documented_population:
+            problems.append(f"{prefix}.population must be the A2 placeholder, an explicit unknown, or a cited A2 evidence value")
         if item.get("provisional_role") != EXPECTED_ROLES[dataset_id]:
             problems.append(f"{prefix}.provisional_role does not match the A1 contract")
         if item.get("access_status") != ACCESS_BY_ID[dataset_id]:
@@ -246,7 +251,7 @@ def render_registry_report(
     rows = [
         "# YAG-VI dataset registry",
         "",
-        "This report is rendered from `configs/dataset_registry.yaml`. Roles are provisional; population is intentionally deferred to A2.",
+        "This report is rendered from `configs/dataset_registry.yaml`. Roles remain provisional; population fields reflect A2 captured evidence or explicitly remain not established.",
         "",
         "| Dataset | Version | Raw path (relative to `raw_root`) | Access | Payload | Payload files / bytes | Integrity | Provisional role | Manifest files |",
         "|---|---|---|---|---|---:|---|---|---:|",

@@ -1,0 +1,23 @@
+{
+  "artifact_sha256": "fbbea474347d21bd55647a934c25f2be3bf6aea14a31202ba5ab1b1b31c6d426",
+  "config_hash": "3a3bc75e68dcdf234f461e76073c108e63f2066ce5a69106d7ac9b4ce7dc7dc5",
+  "generated_at_utc": "2026-10-05T05:57:28Z",
+  "git_commit": "4a0c118fbaee170456ee9dd1b2782b2949fd6d5d",
+  "input_hashes": {
+    "configs/audit.yaml": "f034027c13b7db33f199f972dbf04c88751501cf4e8f75a2921e71c63496e9c4",
+    "configs/dataset_registry.yaml": "a2f40e0aee8f8f0ab69ccffba8805b72c9564a6389d17de7fe5ed0c1544735bc",
+    "data/manifests/raw_manifest.json": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "reports/audit/A2g_BIDMC_final_core_reconciliation.json": "d57d4dcb548a040f29f7fce2283bdd404a236c026c0c195da8dce5a80d3428b1",
+    "reports/audit/A2g_BIDMC_final_core_reconciliation.md": "fbbea474347d21bd55647a934c25f2be3bf6aea14a31202ba5ab1b1b31c6d426",
+    "reports/audit/A2g_current_core/BIDMC.final_core.json": "f6333c3176dc5621bf8d78639c61ea9716c59fd85af4f9f45817034996ea50f3",
+    "reports/audit/A2g_current_core/BIDMC.json": "4f9b1c046ecd7e29d96038fb0c420b4e8195c9dc43a8bf79b4867238575bc90d",
+    "reports/audit/BIDMC.json": "c4fcd9ca95968f340af2750f193c1ef4392828c537cfa31eabc9458da2e880fa",
+    "src/yagvi/tools/a2a.py": "4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4"
+  },
+  "seed": 0,
+  "timestamp": "2026-10-05T05:52:51.775090+00:00",
+  "tool_versions": {
+    "PyYAML": "6.0.3",
+    "python": "3.14.6"
+  }
+}

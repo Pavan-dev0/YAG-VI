@@ -1,0 +1,196 @@
+{
+  "a3_started": false,
+  "code_path": {
+    "bidmc_call_path": "_audit_dataset(\"bidmc\") -> _archive_reports -> _chunked_member_scan -> _timestamp_summary; BIDMC CSVs expose numeric Time [s], selected as timestamp and passed to _sampled_interval(prefer_regression=True).",
+    "conclusion": "BIDMC is affected by the changed estimator; rerun was required and completed.",
+    "fix": "src/yagvi/tools/a2a.py::_timestamp_summary -> _sampled_interval"
+  },
+  "comparison_with_historical_audit": {
+    "classification": "Historical report remains stale in schema/sampling details; final scan preserves exact row totals, WFDB row-count reconciliation, recording count, sampled stream hours and rate class. Sampled numeric differences are recorded without tolerance or historical overwrite.",
+    "exact_invariants_match": {
+      "per_file_exact_csv_row_counts": true,
+      "raw_manifest_hash": true,
+      "recording_count": true,
+      "unique_hours_by_modality": true,
+      "wfdb_declared_rates": true,
+      "wfdb_row_count_reconciliation": true
+    },
+    "historical_artifact_preserved": true,
+    "historical_artifact_sha256": "c4fcd9ca95968f340af2750f193c1ef4392828c537cfa31eabc9458da2e880fa",
+    "prior_stale_audit_difference_artifact": "A2g_BIDMC_scientific_differences.json"
+  },
+  "comparison_with_previous_current_core": {
+    "all_differences_are_sampled_rate_or_interval_values_or_exact_list_membership": true,
+    "classification": "Sampled numeric rate/interval estimates changed at low floating-point precision; ten exact-list membership entries disappeared because the recomputed sampled estimates are no longer distinct exact float values. These exact serialized differences are preserved; no tolerance or rounding was applied. No gap-count, exact inventory, exact row-count, WFDB reconciliation, duration, or rate-class change was found.",
+    "field_difference_count": {
+      "depth": "exact",
+      "value": 404
+    },
+    "gap_count_values_changed": {
+      "depth": "exact",
+      "value": 0
+    },
+    "list_membership_difference_count": {
+      "depth": "exact",
+      "value": 10
+    },
+    "max_absolute_numeric_delta": {
+      "depth": "sampled(timestamp rows)",
+      "value": 2.4174883606065123e-07
+    },
+    "numeric_difference_count": {
+      "depth": "exact",
+      "value": 394
+    },
+    "other_field_difference_count": {
+      "depth": "exact",
+      "value": 0
+    },
+    "summary_comparison": {
+      "recordings": {
+        "equal": true,
+        "final_core": {
+          "depth": "exact",
+          "value": 53
+        },
+        "previous": {
+          "depth": "exact",
+          "value": 53
+        }
+      },
+      "sample_count_reconciliation_summary": {
+        "equal": true,
+        "final_core": {
+          "all_csv_rows_match_wfdb_sig_len": {
+            "depth": "exact",
+            "value": true
+          },
+          "recordings_compared": {
+            "depth": "exact",
+            "value": 53
+          }
+        },
+        "previous": {
+          "all_csv_rows_match_wfdb_sig_len": {
+            "depth": "exact",
+            "value": true
+          },
+          "recordings_compared": {
+            "depth": "exact",
+            "value": 53
+          }
+        }
+      },
+      "status": {
+        "equal": true,
+        "final_core": "complete",
+        "previous": "complete"
+      },
+      "timestamp_convention": {
+        "equal": true,
+        "final_core": "CSV Time [s] values are relative seconds; timezone is unspecified. This was determined from the CSV header and sampled numeric deltas.",
+        "previous": "CSV Time [s] values are relative seconds; timezone is unspecified. This was determined from the CSV header and sampled numeric deltas."
+      },
+      "total_csv_rows": {
+        "equal": true,
+        "final_core": {
+          "depth": "exact",
+          "value": 3212941
+        },
+        "previous": {
+          "depth": "exact",
+          "value": 3212941
+        }
+      },
+      "unique_recording_hours_by_stream_kind": {
+        "equal": true,
+        "final_core": {
+          "numerics": {
+            "depth": "sampled(first/last timestamps)",
+            "value": 7.066666666666666
+          },
+          "signals": {
+            "depth": "sampled(first/last timestamps)",
+            "value": 7.066666666666666
+          }
+        },
+        "previous": {
+          "numerics": {
+            "depth": "sampled(first/last timestamps)",
+            "value": 7.066666666666666
+          },
+          "signals": {
+            "depth": "sampled(first/last timestamps)",
+            "value": 7.066666666666666
+          }
+        }
+      }
+    }
+  },
+  "dataset": "BIDMC",
+  "final_scan": {
+    "csv_rows": {
+      "depth": "exact",
+      "value": 3212941
+    },
+    "elapsed_seconds": {
+      "depth": "exact",
+      "value": 13.30720321500121
+    },
+    "final_core_artifact": "A2g_current_core/BIDMC.final_core.json",
+    "recordings": {
+      "depth": "exact",
+      "value": 53
+    },
+    "result_sha256": "f6333c3176dc5621bf8d78639c61ea9716c59fd85af4f9f45817034996ea50f3",
+    "status": "complete",
+    "stream_count": {
+      "depth": "exact",
+      "value": 159
+    }
+  },
+  "method": "Final shared-core scan compared field-by-field with the preserved historical audit and pre-fix current-core scan. No tolerance applied.",
+  "provenance": {
+    "audit_code_version": "a2a-framework-9",
+    "final_shared_core_version": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4",
+    "input_sha256": {
+      "audit_config": "f034027c13b7db33f199f972dbf04c88751501cf4e8f75a2921e71c63496e9c4",
+      "final_core_code": "4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4",
+      "final_current_core": "f6333c3176dc5621bf8d78639c61ea9716c59fd85af4f9f45817034996ea50f3",
+      "historical_bidmc": "c4fcd9ca95968f340af2750f193c1ef4392828c537cfa31eabc9458da2e880fa",
+      "previous_current_core": "4f9b1c046ecd7e29d96038fb0c420b4e8195c9dc43a8bf79b4867238575bc90d",
+      "raw_manifest": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+      "registry": "a2f40e0aee8f8f0ab69ccffba8805b72c9564a6389d17de7fe5ed0c1544735bc"
+    },
+    "raw_manifest_sha256": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "seed": {
+      "depth": "exact",
+      "value": 0
+    }
+  },
+  "raw_data_modified": false,
+  "reconciliation_status": "FINAL_CORE_RECONCILED",
+  "runtime_projection": {
+    "limit_seconds": {
+      "depth": "exact",
+      "value": 1200
+    },
+    "measured_throughput_MB_s": {
+      "depth": "exact",
+      "value": 10.520980278033347
+    },
+    "projected_seconds": {
+      "depth": "exact",
+      "value": 14.573565005167099
+    },
+    "sample_elapsed_seconds": {
+      "depth": "exact",
+      "value": 0.3405740629968932
+    },
+    "sample_member": "bidmc-ppg-and-respiration-dataset-1.0.0/bidmc_csv/bidmc_08_Signals.csv",
+    "sample_uncompressed_bytes": {
+      "depth": "exact",
+      "value": 3583173
+    }
+  }
+}

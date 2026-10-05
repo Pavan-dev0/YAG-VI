@@ -1,0 +1,16 @@
+{
+  "artifact_sha256": "b2f95ec07d6dfc31bf8759a08a374c726878196fb83cfef9db230c4d7e9a8a29",
+  "deterministic_content": true,
+  "generated_at_utc": "2026-10-05T05:57:27Z",
+  "input_hashes": {
+    "configs/audit.yaml": "f034027c13b7db33f199f972dbf04c88751501cf4e8f75a2921e71c63496e9c4",
+    "data/manifests/raw_manifest.json": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+    "reports/audit/A2g_BIDMC_final_core_reconciliation.json": "d57d4dcb548a040f29f7fce2283bdd404a236c026c0c195da8dce5a80d3428b1",
+    "reports/audit/A2g_BIDMC_final_core_reconciliation.md": "fbbea474347d21bd55647a934c25f2be3bf6aea14a31202ba5ab1b1b31c6d426",
+    "reports/audit/A2g_current_core/BIDMC.final_core.json": "f6333c3176dc5621bf8d78639c61ea9716c59fd85af4f9f45817034996ea50f3",
+    "src/yagvi/tools/a2a.py": "4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4"
+  },
+  "raw_manifest_sha256": "b4234db46d6f84d31ff03aa70291df4c153c44f6652d8cb43300a5215010f010",
+  "seed": 0,
+  "shared_core_version": "sha256:4c3a340088f51f1ed846a30eeb50e918b80b5dc94993aa4b046c0a1afd746df4"
+}
