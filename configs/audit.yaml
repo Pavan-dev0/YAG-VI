@@ -19,3 +19,13 @@ a2e:
   small_quoted_csv_max_bytes: 16777216
   max_projected_seconds: 1200
   sample_seed: 0
+a2f:
+  workers: 2
+  chunk_size_bytes: 1048576
+  read_chunk_size_bytes: 8388608
+  small_quoted_csv_max_bytes: 16777216
+  max_projected_seconds: 1200
+  sample_seed: 0
+  pilot_target_bytes: 5000000000
+  pilot_max_seconds: 120
+  pilot_review_band_seconds: 1080

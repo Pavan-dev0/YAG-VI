@@ -126,7 +126,9 @@ R10. Workers.
 
 Dataset-level parallelism is allowed because results are persisted per dataset.
 
-Within a dataset, process archives sequentially.
+Within a dataset, process archives sequentially by default. A2f has a narrow exception for the PhysioCGM RAW archive audit: it may process different complete archives concurrently with a configured limit of at most eight workers. Two workers are the preferred starting point; four may be selected only when real calibration shows a material additional gain and the two-worker live projection does not support the hard runtime gate. Five to eight workers may be enabled only after lower worker counts' real live projections still exceed the hard gate and a bounded real-member calibration shows a material gain within the RAM budget. One worker owns an archive handle and processes that archive's members sequentially; no archive handle or member stream is shared between workers. The exception is limited to A2f and does not permit concurrency in other phases.
+
+For this exception, each worker streams members and sends actual lifecycle evidence to one coordinator. The coordinator alone writes the R4 SQLite journal, heartbeat, and final reports. Completion still requires EOF, exact uncompressed byte count, and successful ZIP CRC validation. The central-directory inventory determines archive assignment and member order. Final records are sorted by archive and member before aggregation. Work queues and worker results remain bounded so members and archive contents are not accumulated in memory.
 
 Make worker count a configuration value.
 

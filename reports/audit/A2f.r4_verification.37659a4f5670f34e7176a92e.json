@@ -1,0 +1,16 @@
+{
+  "audit_id": "physiocgm",
+  "completed_rows": 3327,
+  "duplicate_groups": 0,
+  "errors": [],
+  "expected_rows": 3327,
+  "inventory_errors": [],
+  "inventory_verified": true,
+  "journal_rows": 3327,
+  "missing": [],
+  "ok": true,
+  "population_hash": "ba5b3b3f6a844111312b74092b65e9d6605ca162dd0643247ea8a31a8b4739d5",
+  "run_id": "37659a4f5670f34e7176a92e",
+  "unexpected": [],
+  "unique_rows": 3327
+}
