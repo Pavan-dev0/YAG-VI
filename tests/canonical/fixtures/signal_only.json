@@ -1,0 +1,57 @@
+{
+  "channels": [
+    {
+      "M_i": 1,
+      "dataset_source": "synthetic_ppg",
+      "derived": false,
+      "device": null,
+      "modality": "ppg",
+      "name": "synthetic_ppg",
+      "placement": null,
+      "rate_class": "fixed",
+      "rate_depth_tag": "synthetic",
+      "rate_hz": 10.0,
+      "shard_ref": {
+        "timestamps_path": null,
+        "values_path": "shards/signal-only-values.npy"
+      },
+      "units_canonical": "mV",
+      "units_original": "mV"
+    }
+  ],
+  "context_tracks": [],
+  "dataset_id": "ppg_dalia",
+  "glucose_tracks": [],
+  "labels": [
+    {
+      "cadence_hz": 1.0,
+      "depth_tag": "synthetic",
+      "label_map": {},
+      "name": "synthetic_integer_label",
+      "shard_ref": {
+        "timestamps_path": null,
+        "values_path": "shards/labels-values.npy"
+      },
+      "source": "hand-built fixture",
+      "units": "code"
+    }
+  ],
+  "population_tags": [],
+  "provenance": {
+    "adapter_version": "synthetic-fixture",
+    "audit_done_marker_hash": "synthetic-audit-hash",
+    "core_version": "synthetic-core",
+    "created_at": "2000-01-01T00:00:00Z",
+    "git_commit": "synthetic",
+    "raw_manifest_entry_hash": "synthetic-raw-hash",
+    "schema_version": "1.0.0",
+    "seed": 0
+  },
+  "quality_tracks": [],
+  "record_id": "ppg_dalia:subject-signal:session-1",
+  "record_type": "signal_only",
+  "schema_version": "1.0.0",
+  "session_id": "session-1",
+  "subject_id": "subject-signal",
+  "timestamps_origin": "derived:header_rate"
+}

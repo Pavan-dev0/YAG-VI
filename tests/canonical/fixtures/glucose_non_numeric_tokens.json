@@ -1,0 +1,42 @@
+{
+  "channels": [],
+  "context_tracks": [],
+  "dataset_id": "ppg_dalia",
+  "glucose_tracks": [
+    {
+      "cadence_description": "synthetic fixture cadence",
+      "device": null,
+      "non_numeric_tokens": [
+        "Low",
+        "High"
+      ],
+      "shard_ref": {
+        "timestamps_path": "shards/tokens-timestamps.npy",
+        "values_path": "shards/tokens-values.npy"
+      },
+      "source_type": "unknown",
+      "timestamps_origin": "absolute_local_unverified",
+      "units_canonical": null,
+      "units_original": null
+    }
+  ],
+  "labels": [],
+  "population_tags": [],
+  "provenance": {
+    "adapter_version": "synthetic-fixture",
+    "audit_done_marker_hash": "synthetic-audit-hash",
+    "core_version": "synthetic-core",
+    "created_at": "2000-01-01T00:00:00Z",
+    "git_commit": "synthetic",
+    "raw_manifest_entry_hash": "synthetic-raw-hash",
+    "schema_version": "1.0.0",
+    "seed": 0
+  },
+  "quality_tracks": [],
+  "record_id": "ppg_dalia:subject-tokens:session-1",
+  "record_type": "glucose_only",
+  "schema_version": "1.0.0",
+  "session_id": "session-1",
+  "subject_id": "subject-tokens",
+  "timestamps_origin": "derived:header_rate"
+}

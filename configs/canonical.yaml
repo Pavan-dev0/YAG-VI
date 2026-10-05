@@ -1,0 +1,3 @@
+storage:
+  format: npy
+  max_shard_bytes: 268435456
