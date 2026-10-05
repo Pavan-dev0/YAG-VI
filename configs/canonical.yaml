@@ -1,3 +1,11 @@
+schema_version: "2.0.0"
 storage:
   format: npy
   max_shard_bytes: 268435456
+  max_shard_bytes_scope: grouped_npy_files_including_headers
+  dtypes:
+    continuous_values: "<f8"
+    timestamps: "<f8"
+    integer_codes: "<i8"
+    binary_flags: "|b1"
+    string_values: numpy_fixed_width_unicode

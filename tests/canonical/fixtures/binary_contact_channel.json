@@ -1,0 +1,97 @@
+{
+  "channels": [
+    {
+      "M_i": 1,
+      "dataset_source": "synthetic binary contact fixture",
+      "derived": false,
+      "device": null,
+      "modality": "contact",
+      "name": "contact_flag",
+      "placement": null,
+      "rate_class": "fixed",
+      "rate_depth_tag": "synthetic",
+      "rate_hz": 10.0,
+      "shard_ref": {
+        "shards": [
+          {
+            "index": 0,
+            "length": 5,
+            "nbytes": 133,
+            "start": 0,
+            "timestamps_path": null,
+            "values_path": "shards/v2-contact-flag-000000-values.npy"
+          },
+          {
+            "index": 1,
+            "length": 5,
+            "nbytes": 133,
+            "start": 5,
+            "timestamps_path": null,
+            "values_path": "shards/v2-contact-flag-000001-values.npy"
+          }
+        ],
+        "storage_format": "npy",
+        "timestamps_dtype": null,
+        "total_length": 10,
+        "values_dtype": "|b1"
+      },
+      "units_canonical": null,
+      "units_original": null
+    }
+  ],
+  "context_tracks": [],
+  "dataset_id": "mhealth",
+  "glucose_tracks": [],
+  "labels": [
+    {
+      "cadence_hz": 1.0,
+      "depth_tag": "synthetic",
+      "label_map": {},
+      "name": "synthetic_integer_label",
+      "shard_ref": {
+        "shards": [
+          {
+            "index": 0,
+            "length": 5,
+            "nbytes": 168,
+            "start": 0,
+            "timestamps_path": null,
+            "values_path": "shards/v2-signal_only-labels-0-000000-values.npy"
+          },
+          {
+            "index": 1,
+            "length": 5,
+            "nbytes": 168,
+            "start": 5,
+            "timestamps_path": null,
+            "values_path": "shards/v2-signal_only-labels-0-000001-values.npy"
+          }
+        ],
+        "storage_format": "npy",
+        "timestamps_dtype": null,
+        "total_length": 10,
+        "values_dtype": "<i8"
+      },
+      "source": "hand-built fixture",
+      "units": "code"
+    }
+  ],
+  "population_tags": [],
+  "provenance": {
+    "adapter_version": "synthetic-fixture",
+    "audit_done_marker_hash": "synthetic-audit-hash",
+    "core_version": "synthetic-core",
+    "created_at": "2000-01-01T00:00:00Z",
+    "git_commit": "synthetic",
+    "raw_manifest_entry_hash": "synthetic-fixture-only",
+    "schema_version": "2.0.0",
+    "seed": 0
+  },
+  "quality_tracks": [],
+  "record_id": "mhealth:SyntheticContact:01",
+  "record_type": "signal_only",
+  "schema_version": "2.0.0",
+  "session_id": "01",
+  "subject_id": "SyntheticContact",
+  "timestamps_origin": "derived:header_rate"
+}

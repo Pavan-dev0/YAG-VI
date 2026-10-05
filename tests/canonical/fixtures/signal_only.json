@@ -12,8 +12,28 @@
       "rate_depth_tag": "synthetic",
       "rate_hz": 10.0,
       "shard_ref": {
-        "timestamps_path": null,
-        "values_path": "shards/signal-only-values.npy"
+        "shards": [
+          {
+            "index": 0,
+            "length": 5,
+            "nbytes": 168,
+            "start": 0,
+            "timestamps_path": null,
+            "values_path": "shards/v2-signal_only-channels-0-000000-values.npy"
+          },
+          {
+            "index": 1,
+            "length": 5,
+            "nbytes": 168,
+            "start": 5,
+            "timestamps_path": null,
+            "values_path": "shards/v2-signal_only-channels-0-000001-values.npy"
+          }
+        ],
+        "storage_format": "npy",
+        "timestamps_dtype": null,
+        "total_length": 10,
+        "values_dtype": "<f8"
       },
       "units_canonical": "mV",
       "units_original": "mV"
@@ -29,8 +49,28 @@
       "label_map": {},
       "name": "synthetic_integer_label",
       "shard_ref": {
-        "timestamps_path": null,
-        "values_path": "shards/labels-values.npy"
+        "shards": [
+          {
+            "index": 0,
+            "length": 5,
+            "nbytes": 168,
+            "start": 0,
+            "timestamps_path": null,
+            "values_path": "shards/v2-signal_only-labels-0-000000-values.npy"
+          },
+          {
+            "index": 1,
+            "length": 5,
+            "nbytes": 168,
+            "start": 5,
+            "timestamps_path": null,
+            "values_path": "shards/v2-signal_only-labels-0-000001-values.npy"
+          }
+        ],
+        "storage_format": "npy",
+        "timestamps_dtype": null,
+        "total_length": 10,
+        "values_dtype": "<i8"
       },
       "source": "hand-built fixture",
       "units": "code"
@@ -44,13 +84,13 @@
     "created_at": "2000-01-01T00:00:00Z",
     "git_commit": "synthetic",
     "raw_manifest_entry_hash": "synthetic-raw-hash",
-    "schema_version": "1.0.0",
+    "schema_version": "2.0.0",
     "seed": 0
   },
   "quality_tracks": [],
   "record_id": "ppg_dalia:subject-signal:session-1",
   "record_type": "signal_only",
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "session_id": "session-1",
   "subject_id": "subject-signal",
   "timestamps_origin": "derived:header_rate"

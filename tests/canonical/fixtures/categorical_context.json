@@ -1,0 +1,58 @@
+{
+  "channels": [],
+  "context_tracks": [
+    {
+      "metadata": {
+        "event_kind": "synthetic"
+      },
+      "name": "synthetic categorical context",
+      "shard_ref": {
+        "shards": [
+          {
+            "index": 0,
+            "length": 5,
+            "nbytes": 376,
+            "start": 0,
+            "timestamps_path": "shards/v2-categorical-context-000000-timestamps.npy",
+            "values_path": "shards/v2-categorical-context-000000-values.npy"
+          },
+          {
+            "index": 1,
+            "length": 5,
+            "nbytes": 376,
+            "start": 5,
+            "timestamps_path": "shards/v2-categorical-context-000001-timestamps.npy",
+            "values_path": "shards/v2-categorical-context-000001-values.npy"
+          }
+        ],
+        "storage_format": "npy",
+        "timestamps_dtype": "<f8",
+        "total_length": 10,
+        "values_dtype": "<U4"
+      },
+      "source": "hand-built fixture",
+      "timestamps_origin": "absolute_utc"
+    }
+  ],
+  "dataset_id": "ppg_dalia",
+  "glucose_tracks": [],
+  "labels": [],
+  "population_tags": [],
+  "provenance": {
+    "adapter_version": "synthetic-fixture",
+    "audit_done_marker_hash": "synthetic-audit-hash",
+    "core_version": "synthetic-core",
+    "created_at": "2000-01-01T00:00:00Z",
+    "git_commit": "synthetic",
+    "raw_manifest_entry_hash": "synthetic-raw-hash",
+    "schema_version": "2.0.0",
+    "seed": 0
+  },
+  "quality_tracks": [],
+  "record_id": "ppg_dalia:subject-context:session-1",
+  "record_type": "context_only",
+  "schema_version": "2.0.0",
+  "session_id": "session-1",
+  "subject_id": "subject-context",
+  "timestamps_origin": "derived:header_rate"
+}

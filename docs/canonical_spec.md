@@ -4,7 +4,7 @@ This document is the immutable A3 representation contract for canonical metadata
 
 ## 1. Schema version
 
-The A3 canonical schema version is **`1.0.0`**. This literal is locked and immutable for A3 and appears in `src/yagvi/canonical/schema.py`. Any incompatible contract change requires a later, explicitly reviewed schema version; A4 may not revise this contract in place.
+The amended A3 canonical schema version is **`2.0.0`**. This literal is locked and immutable for the amended contract and appears in `src/yagvi/canonical/schema.py` and `configs/canonical.yaml`. Version 2.0.0 supersedes the incompatible 1.0.0 single-shard representation; validators for 2.0.0 reject legacy single-file shard references.
 
 ## 2. Record types
 
@@ -43,13 +43,46 @@ Each entry in `channels` contains all fields below. Unknown or undocumented fact
 | `device` | string or `null` | Documented device only; null if unknown. |
 | `derived` | boolean | Whether the source/audit explicitly identifies the channel as derived. |
 | `M_i` | integer exactly `0` or `1` | Session-level channel availability (section 6). Booleans are not accepted as integers here. |
-| `shard_ref` | object or `null` | `{ "values_path": string, "timestamps_path": string|null }`; paths are relative to the configured dataset canonical root. Both paths name `.npy` files. A null timestamps path means sample time is represented by documented native-rate metadata or the track contract does not require a separate timestamp array. |
+| `shard_ref` | object or `null` | Under schema 2.0.0, one logical channel has one shard reference containing one or more ordered immutable shard groups. Its exact structure and invariants are defined below. |
+
+The exact `shard_ref` object is:
+
+```json
+{
+  "storage_format": "npy",
+  "values_dtype": "<f8",
+  "timestamps_dtype": null,
+  "total_length": 10,
+  "shards": [
+    {
+      "index": 0,
+      "start": 0,
+      "length": 6,
+      "values_path": "shards/sub-01/ses-01/ppg/000000-values.npy",
+      "timestamps_path": null,
+      "nbytes": 176
+    },
+    {
+      "index": 1,
+      "start": 6,
+      "length": 4,
+      "values_path": "shards/sub-01/ses-01/ppg/000001-values.npy",
+      "timestamps_path": null,
+      "nbytes": 160
+    }
+  ]
+}
+```
+
+The example byte counts are illustrative. The object contains exactly `storage_format`, `values_dtype`, `timestamps_dtype`, `total_length`, and `shards`. `storage_format` is exactly `npy`. `values_dtype` is one canonical dtype for all value shards in the logical track. `timestamps_dtype` is `<f8` when timestamps are present and null otherwise. `total_length` is positive and equals the sum of all shard lengths. `shards` is a non-empty list for an available track. Each shard object contains exactly `index`, `start`, `length`, `values_path`, `timestamps_path`, and `nbytes`. Indices are zero-based, contiguous, and ordered. `start` is the zero-based logical offset; the first is zero and each next start is the previous start plus its length. Lengths are positive. Values and timestamps in a group have the same one-dimensional length. Paths are unique within their respective value/timestamp roles, relative `.npy` paths under the dataset canonical root. `nbytes` is the exact sum of the on-disk sizes of that group's referenced `.npy` files, including NumPy headers. Paths and files are checked as described in section 18. A null timestamps path is allowed only where the track contract permits implicit native-rate timing.
+
+The A3 dtype policy is frozen: continuous physiological values and numeric glucose values use little-endian float64 (`<f8`); POSIX timestamps use `<f8`; integer label and categorical/event codes use little-endian int64 (`<i8`); binary flags use NumPy bool (`|b1`); string categorical/event values use fixed-width NumPy Unicode (`<U<n>`), where `n` is the maximum Unicode code-point width for that logical track. The boolean channel representation applies to explicitly binary contact flags; other physiological signal channels use `<f8`. One values dtype is used throughout a logical track. Mixed types are not allowed. Integer labels remain integers, strings remain strings, and no category-code mapping is invented. The validator may inspect `.npy` headers for dtype, shape, and dimension without reading array values.
 
 Rate consistency: `event_based` requires `rate_hz: null`; `fixed` and `low_rate_summary` require positive finite rates. A2 contains channels whose rate is genuinely unknown, so A3 explicitly permits `rate_class: unknown` with `rate_hz: null`. This is a necessary exception to a literal “null iff event-based” rule: forcing an unknown-rate channel into either event-based or a fabricated numeric rate would change the evidence. `unknown` does not mean event-based.
 
 ## 6. M_i semantics
 
-`M_i = 0` means the modality/channel is entirely absent for that session and requires `shard_ref: null`. `M_i = 1` means the modality/channel exists for the session and requires a valid values shard. `M_i = 1` does not guarantee continuity or quality. Per-window `M_i(t)` is not defined by A3; per-window availability belongs to downstream processing/A5 as specified by architecture review. Missing modalities are never represented by fake zero-valued signal arrays.
+`M_i = 0` means the modality/channel is entirely absent for that session and requires `shard_ref: null`. `M_i = 1` means the modality/channel exists for the session and requires a valid non-empty multi-shard reference whose total length is positive. `M_i = 1` does not guarantee continuity or quality. Per-window `M_i(t)` is not defined by A3; per-window availability belongs to downstream processing/A5 as specified by architecture review. Missing modalities are never represented by fake zero-valued signal arrays.
 
 ## 7. quality_tracks
 
@@ -57,7 +90,7 @@ Rate consistency: `event_based` requires `rate_hz: null`; `fixed` and `low_rate_
 
 ## 8. Label-track schema
 
-Each `labels` entry contains exactly these fields: `name` (non-empty string), `units` (string or null), `cadence_hz` (positive finite number or null), `source` (non-empty string), `depth_tag` (string or null), and `shard_ref` (valid shard reference). The value array is referenced by `shard_ref.values_path`; a separate timestamp path is optional and not required by the A3 label contract. WESAD retains raw integer label codes. `label_map` is optional metadata on the label-track entry and maps stringified integer codes to documented descriptions only when evidence exists. The A2 evidence says WESAD's integer-to-condition mapping is unknown; its label_map must therefore remain empty or absent until supported. `label_map` is metadata, not signal/label-array data. A4 must never convert WESAD label codes into strings in the data array.
+Each `labels` entry contains exactly these fields: `name` (non-empty string), `units` (string or null), `cadence_hz` (positive finite number or null), `source` (non-empty string), `depth_tag` (string or null), and `shard_ref` (the section 5 multi-shard structure). A separate timestamp shard is optional and not required by the A3 label contract. WESAD retains raw integer label codes in `<i8`. `label_map` is optional metadata on the label-track entry and maps stringified integer codes to documented descriptions only when evidence exists. The A2 evidence says WESAD's integer-to-condition mapping is unknown; its label_map must therefore remain empty or absent until supported. `label_map` is metadata, not signal/label-array data. A4 must never convert WESAD label codes into strings in the data array.
 
 ## 9. PPG-DaLiA reference HR
 
@@ -65,15 +98,15 @@ Reference-HR cadence is **0.5 Hz**, one dataset-provided reference value per two
 
 ## 10. Glucose-track schema
 
-Each `glucose_tracks` entry contains: `source_type` (`cgm`, `fingerstick`, `lab`, or `unknown`), `device` (string or null), `units_original` (string or null), `units_canonical` (known symbol or null when unresolved), `cadence_description` (string or null), `timestamps_origin` (one of section 16's exact vocabulary), `non_numeric_tokens` (list of strings), and `shard_ref` (valid shard reference). `shard_ref` must contain both an existing `.npy` values file and an existing `.npy` timestamps file; timestamps are float64 POSIX seconds and remain source truth. Non-numeric tokens such as `Low`/`High` are preserved separately in event metadata and are never coerced into NaN; numeric measurements remain numeric arrays. CGM lag is not corrected by A3 or A4; policy belongs to E1.
+Each `glucose_tracks` entry contains: `source_type` (`cgm`, `fingerstick`, `lab`, or `unknown`), `device` (string or null), `units_original` (string or null), `units_canonical` (known symbol or null when unresolved), `cadence_description` (string or null), `timestamps_origin` (one of section 16's exact vocabulary), `non_numeric_events` (list of preserved event objects), and `shard_ref` (the section 5 multi-shard structure). Glucose values are numeric `<f8`; timestamps are `<f8` POSIX seconds, required in every shard group, and remain source truth. Each `non_numeric_events` entry contains exactly `source_index` (nonnegative zero-based integer source-row position), `timestamp_posix` (finite POSIX seconds), and `token` (the exact original non-empty string token). Events retain source order and are never coerced into NaN or inserted into the numeric glucose arrays. `source_index` preserves their order relative to the source stream. CGM lag is not corrected by A3 or A4; policy belongs to E1.
 
 ## 11. Context-track schema
 
-Context tracks describe information that is neither a signal, label, nor glucose track, such as meal logs, activity annotations, and contextual event annotations. Each entry contains `name` (non-empty string), `source` (non-empty string), `timestamps_origin` (section 16 vocabulary), `shard_ref` (valid shard reference), and optional `metadata` object. Preserve source semantics and do not invent transformations.
+Context tracks describe information that is neither a signal, label, nor glucose track, such as meal logs, activity annotations, and contextual event annotations. Each entry contains `name` (non-empty string), `source` (non-empty string), `timestamps_origin` (section 16 vocabulary), `shard_ref` (the section 5 multi-shard structure with timestamps required), and optional `metadata` object. Categorical text values use the frozen fixed-width Unicode dtype. Preserve source semantics and do not invent transformations.
 
 ## 12. Provenance
 
-The provenance object has exactly these fields (no extensions in schema version `1.0.0`):
+The provenance object has exactly these fields (no extensions in schema version `2.0.0`):
 
 ```yaml
 provenance:
@@ -127,9 +160,9 @@ Resampling is prohibited in A3 and A4. Each channel is retained at its native ra
 
 ## 18. Storage and chunking
 
-Canonical signal data are stored as separate NumPy `.npy` shard files. An individual shard has a fixed shape and is immutable after finalization; `.npy` itself is not appendable. Before finalization, A4 may incrementally fill a pre-sized shard with `open_memmap`; it must not extend a finalized shard. NumPy memory mapping (`mmap_mode="r"`) enables bounded slice reads without loading a shard into RAM. Successive immutable shards provide collection-level appendability: add a new shard and leave finalized shards unchanged. A later PyTorch Dataset/DataLoader can consume memory-mapped slices; PyTorch was not installed or exercised in A3. NumPy is already a project dependency (environment version 2.5.2); Zarr and HDF5/h5py are absent, so no dependency is added. `configs/canonical.yaml` defines `MAX_SHARD_BYTES = 268435456` bytes (256 MiB) by default.
+Canonical signal and track data are stored as fixed-shape NumPy `.npy` shard groups. An individual `.npy` file is immutable after finalization; `.npy` itself is not appendable. Collection-level appendability means creating additional immutable shard files, not appending to or rewriting an existing finalized file. The `nbytes` value for a shard group is the combined on-disk size of its `.npy` files, including NumPy headers. This combined size must be at most `MAX_SHARD_BYTES = 268435456` bytes (256 MiB) by default. The setting is in `configs/canonical.yaml` with scope `grouped_npy_files_including_headers`. NumPy memory mapping (`mmap_mode="r"`) enables bounded slice reads without loading a shard into RAM. A later PyTorch Dataset/DataLoader can consume memory-mapped slices; PyTorch was not installed or exercised in A3. NumPy is already a project dependency (environment version 2.5.2); Zarr and HDF5/h5py are absent, so no dependency is added.
 
-Canonical data root: `data/canonical/<dataset_id>/`. Shards are stored under `data/canonical/<dataset_id>/shards/<subject_id>/<session_id>/<channel-or-track>/<shard-index>-<array-role>.npy`. The `shard_ref` structure is `{ "values_path": "relative/path.npy", "timestamps_path": null | "relative/path.npy" }`, relative to the configured dataset root; glucose/context/event tracks require an existing timestamp file, while labels and fixed-rate signals may omit it. Metadata envelope path is exactly `data/canonical/<dataset_id>/<record_id>.json`; colons in record_id are preserved in the Linux filename. The validator resolves refs under `configs/paths.yaml`'s canonical root and dataset ID. Tests may set `YAGVI_CANONICAL_DATASET_ROOT` to an explicit fixture root. Canonical shard writer/rotation behavior is deferred to A4. A4 must enforce `MAX_SHARD_BYTES` when producing real canonical output. A3 validates that the configuration contains a positive integer limit; it does not enforce shard sizes or implement a writer.
+Canonical data root: `data/canonical/<dataset_id>/`. Shards are stored under `data/canonical/<dataset_id>/shards/<subject_id>/<session_id>/<channel-or-track>/<six-digit-index>-<array-role>.npy`. A shard group contains the values file and its timestamp file when required; its `nbytes` is their combined actual file size including headers. Every group must fit under the configured 256 MiB cap. The shard-reference JSON structure and contiguous index/offset rules are defined in section 5. Shard paths are relative to the configured dataset root; glucose, context, and event-based channels require timestamps, while labels and fixed-rate signals may omit them. Metadata envelope path is exactly `data/canonical/<dataset_id>/<record_id>.json`; colons in record_id are preserved in the Linux filename. The validator resolves refs under `configs/paths.yaml`'s canonical root and dataset ID. Tests may set `YAGVI_CANONICAL_DATASET_ROOT` to an explicit fixture root. A3 defines the contract only. A4 owns streaming writes, rotation, atomic finalization, size-limit enforcement, and the rule never to rewrite finalized shards. A3 validates synthetic files and the declared grouped-size contract; it does not implement a production writer or real-data rotation.
 
 ## 19. Transformations allowed in A3
 
@@ -150,7 +183,7 @@ Only: defining unit-conversion rules; defining the canonical schema and schema v
 
 ## 21. Memory constraint
 
-This is a schema invariant. The validator operates on metadata envelopes only and must not load full signal arrays. Shard access is chunked/memory-mapped. No operation in A3 may require loading an entire dataset into RAM. The design respects the project's 8 GB RAM environment.
+This is a schema invariant. The validator operates on metadata envelopes, may use filesystem stat calls, and may read `.npy` headers for dtype/shape validation. It must never load array values or full signal arrays. Shard access is chunked/memory-mapped. No operation in A3 may require loading an entire dataset into RAM. The design respects the project's 8 GB RAM environment.
 
 ## A3 consistency resolutions and carried unknowns
 
@@ -163,4 +196,4 @@ The A2 unknowns marked as needed before A3 are addressed explicitly rather than 
 - D1NAMO glucose units/device/timezone remain unknown; preserve source values/timestamps and leave unresolved metadata null.
 - Population unknowns remain empty `population_tags`.
 
-Consistency choices: `quality_tracks` is an empty list placeholder; A5 defines future entries as a versioned downstream extension. `shard_ref` always refers to explicit `.npy` value/timestamp files. Track timestamp origins use only the three frozen tokens in section 16. Record type uses the explicit signal-channel predicate and the track invariants in section 2. Unknown rates have their own `unknown` class, explicitly relaxing a literal event-only null-rate equivalence to preserve A2 evidence. Unknown unit claims are null, not a pseudo-unit. Schema version `1.0.0` is locked. The public validator uses the configured canonical dataset root; canonical records do not carry private path helper fields.
+Consistency choices: `quality_tracks` is an empty list placeholder; A5 defines future entries as a versioned downstream extension. Every available logical channel/track has one multi-shard `shard_ref` using the frozen dtype and byte-accounting rules. Track timestamp origins use only the three frozen tokens in section 16. Record type uses the explicit signal-channel predicate and the track invariants in section 2. Unknown rates have their own `unknown` class, explicitly relaxing a literal event-only null-rate equivalence to preserve A2 evidence. Unknown unit claims are null, not a pseudo-unit. Schema version `2.0.0` is locked and rejects v1.0.0 single-file references. The public validator uses the configured canonical dataset root; canonical records do not carry private path helper fields.

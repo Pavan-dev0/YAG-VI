@@ -12,8 +12,28 @@
       "rate_depth_tag": "synthetic",
       "rate_hz": null,
       "shard_ref": {
-        "timestamps_path": "shards/event-timestamps.npy",
-        "values_path": "shards/event-values.npy"
+        "shards": [
+          {
+            "index": 0,
+            "length": 5,
+            "nbytes": 336,
+            "start": 0,
+            "timestamps_path": "shards/v2-event_based_channel-channels-0-000000-timestamps.npy",
+            "values_path": "shards/v2-event_based_channel-channels-0-000000-values.npy"
+          },
+          {
+            "index": 1,
+            "length": 5,
+            "nbytes": 336,
+            "start": 5,
+            "timestamps_path": "shards/v2-event_based_channel-channels-0-000001-timestamps.npy",
+            "values_path": "shards/v2-event_based_channel-channels-0-000001-values.npy"
+          }
+        ],
+        "storage_format": "npy",
+        "timestamps_dtype": "<f8",
+        "total_length": 10,
+        "values_dtype": "<f8"
       },
       "units_canonical": "s",
       "units_original": "s"
@@ -31,13 +51,13 @@
     "created_at": "2000-01-01T00:00:00Z",
     "git_commit": "synthetic",
     "raw_manifest_entry_hash": "synthetic-raw-hash",
-    "schema_version": "1.0.0",
+    "schema_version": "2.0.0",
     "seed": 0
   },
   "quality_tracks": [],
   "record_id": "ppg_dalia:subject-event:session-1",
   "record_type": "signal_only",
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "session_id": "session-1",
   "subject_id": "subject-event",
   "timestamps_origin": "derived:header_rate"
